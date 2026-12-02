@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="56.75px" width="212.2px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 106.1, 28.5)">
+    <path d="M-80.65 13.05 L-80.7 13.5 Q-80.7 17.1 -87.9 17.1 L-88.3 17.1 Q-95.05 17.9 -97.7 11.5 -99.8 6.45 -100.7 1.1 L-101.1 -0.95 -101.35 -2.9 -105.7 -17.8 -105.8 -18.05 -106.1 -19.9 -105.8 -21.75 Q-105.0 -24.05 -102.2 -25.9 -98.2 -28.5 -92.25 -28.5 -85.4 -28.5 -74.2 -23.05 -63.0 -17.65 -53.7 -17.65 -46.0 -17.65 -32.8 -22.75 -19.6 -27.9 -9.65 -27.9 -0.95 -27.9 12.95 -22.75 26.9 -17.65 32.55 -17.65 37.4 -17.65 41.85 -19.35 44.55 -20.35 50.05 -23.05 62.0 -28.5 79.2 -28.5 108.7 -28.5 105.85 -14.5 L105.65 -13.65 105.0 -7.65 Q104.5 -4.4 103.9 -2.5 103.3 -0.65 102.8 3.35 102.3 7.35 102.35 9.6 102.4 11.95 100.55 13.4 L99.85 14.0 Q97.6 15.05 93.3 15.05 L91.9 15.05 91.25 15.05 88.15 15.15 88.1 15.15 86.05 15.25 82.05 15.65 77.95 16.25 77.25 16.65 77.1 17.8 Q78.8 20.5 81.5 19.4 L82.05 19.05 82.9 18.7 Q85.25 17.65 85.8 17.65 L87.35 17.8 Q88.25 17.95 89.35 19.15 L90.05 20.45 90.35 20.95 Q91.35 23.15 90.6 24.8 89.8 26.4 86.2 27.55 82.6 28.6 80.9 28.05 L78.45 27.4 77.4 27.05 77.15 26.6 76.7 25.75 76.75 24.65 77.9 24.6 Q78.35 24.65 78.65 24.95 L78.8 25.15 79.5 25.65 Q82.95 26.1 86.15 24.75 L86.65 24.6 86.85 24.65 87.65 24.2 Q88.45 23.6 88.35 23.1 L88.0 21.8 Q87.75 21.0 85.25 21.35 79.5 22.95 78.6 22.75 L77.55 22.45 76.95 22.2 Q75.8 21.85 74.2 20.7 L73.6 20.2 72.75 18.95 Q72.5 15.85 74.85 13.75 L75.8 13.0 75.9 12.95 Q78.1 11.95 81.9 11.45 L92.9 10.75 Q97.9 10.85 97.15 7.85 96.35 4.85 91.85 5.55 87.3 6.2 85.6 6.75 L81.9 7.95 71.45 10.7 70.5 10.95 Q48.25 16.55 41.7 16.55 29.8 16.55 13.2 11.45 -3.45 6.3 -13.2 6.3 -20.1 6.3 -28.8 9.4 -37.45 12.5 -48.35 12.5 -55.05 12.5 -68.0 8.0 -77.95 4.55 -81.6 3.75 L-85.0 3.1 Q-86.1 2.9 -87.3 3.1 L-88.3 3.3 Q-95.4 6.35 -92.35 13.15 L-91.45 14.6 Q-90.85 15.2 -88.2 15.25 L-84.25 14.85 Q-82.85 14.4 -83.0 12.2 -83.15 11.0 -86.6 9.3 L-86.6 8.45 -84.45 8.0 -84.15 8.0 -84.05 8.0 -84.0 8.0 -83.75 8.05 -83.6 8.05 -83.4 8.1 Q-81.05 8.8 -80.6 12.75 L-80.65 13.05" fill="url(#gradient0)" fill-rule="evenodd" stroke="none"/>
+    <path d="M90.15 20.35 L90.35 20.95 90.05 20.45 90.15 20.35 M-80.55 12.75 L-80.55 12.8 -80.6 12.75 -80.6 12.8 -80.6 12.75 -80.55 12.75" fill="#e0c252" fill-rule="evenodd" stroke="none"/>
+    <path d="M-80.6 12.8 L-80.55 12.95 -80.65 13.05 -80.6 12.75 -80.6 12.8" fill="#eacb9d" fill-rule="evenodd" stroke="none"/>
+    <path d="M-86.6 8.45 L-86.6 9.3 Q-83.15 11.0 -83.0 12.2 -82.85 14.4 -84.25 14.85 L-88.2 15.25 Q-90.85 15.2 -91.45 14.6 L-92.35 13.15 Q-95.4 6.35 -88.3 3.3 L-87.3 3.1 -86.6 8.45" fill="url(#gradient1)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-81.6 3.75 Q-80.55 6.1 -80.55 12.75 L-80.6 12.75 Q-81.05 8.8 -83.4 8.1 L-83.6 8.05 -83.75 8.05 -84.0 8.0 -84.05 8.0 -84.15 8.0 -84.45 8.0 -86.6 8.45 -87.3 3.1 Q-86.1 2.9 -85.0 3.1 L-81.6 3.75" fill="url(#gradient2)" fill-rule="evenodd" stroke="none"/>
+    <path d="M72.75 18.95 L70.5 10.95 71.45 10.7 81.9 7.95 85.6 6.75 Q87.3 6.2 91.85 5.55 96.35 4.85 97.15 7.85 97.9 10.85 92.9 10.75 L81.9 11.45 Q78.1 11.95 75.9 12.95 L75.8 13.0 74.85 13.75 Q72.5 15.85 72.75 18.95" fill="url(#gradient3)" fill-rule="evenodd" stroke="none"/>
+    <path d="M76.75 24.65 L76.95 22.2 77.55 22.45 78.6 22.75 Q79.5 22.95 85.25 21.35 87.75 21.0 88.0 21.8 L88.35 23.1 Q88.45 23.6 87.65 24.2 L86.85 24.65 86.65 24.6 86.15 24.75 Q82.95 26.1 79.5 25.65 L78.8 25.15 78.65 24.95 Q78.35 24.65 77.9 24.6 L76.75 24.65" fill="url(#gradient4)" fill-rule="evenodd" stroke="none"/>
+    <path d="M88.15 15.15 L89.7 19.2 90.15 20.35 90.05 20.45 89.35 19.15 Q88.25 17.95 87.35 17.8 L85.8 17.65 Q85.25 17.65 82.9 18.7 L82.05 19.05 81.5 19.4 Q78.8 20.5 77.1 17.8 L77.25 16.65 77.95 16.25 82.05 15.65 86.05 15.25 88.1 15.15 88.15 15.15" fill="url(#gradient5)" fill-rule="evenodd" stroke="none"/>
+    <path d="M17.35 -14.3 L19.4 -13.2 Q21.65 -11.9 22.55 -9.45 24.05 -5.5 23.5 -1.3 L16.85 -4.0 17.25 1.6 18.05 -2.9 23.45 -0.7 23.25 2.7 Q23.05 5.75 20.15 6.2 17.65 6.05 15.55 4.7 12.0 2.35 11.55 -1.8 11.1 -6.25 11.5 -10.65 12.0 -16.05 17.35 -14.3 M17.45 -10.45 L17.1 -9.95 Q16.95 -9.5 16.95 -8.8 16.95 -8.1 17.1 -7.6 17.25 -7.15 17.45 -7.15 L17.8 -7.6 17.95 -8.8 17.8 -9.95 17.45 -10.45" fill="url(#gradient6)" fill-rule="evenodd" stroke="none"/>
+    <path d="M3.6 -14.85 L2.75 -14.85 2.75 -11.9 3.6 -11.9 3.6 -14.85 M0.55 -18.1 Q6.3 -19.1 8.85 -13.85 L9.35 -6.9 2.7 -8.7 3.25 -3.6 3.95 -7.95 9.35 -6.3 9.3 -3.25 Q9.15 -1.15 7.2 -0.3 4.45 0.75 1.65 -0.3 -2.15 -1.65 -2.8 -5.7 -3.6 -10.4 -2.4 -15.35 -1.85 -17.75 0.55 -18.1" fill="url(#gradient7)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-72.8 -5.4 L-72.8 -5.15 -72.65 -2.1 -72.65 -2.0 -72.7 0.7 -78.45 1.35 -78.45 -18.75 -72.55 -18.05 -72.6 -16.6 Q-70.6 -18.35 -68.45 -17.05 -66.3 -15.8 -66.1 -13.7 L-65.95 -12.2 -71.75 -12.2 -71.5 -13.95 -71.7 -14.4 -72.55 -14.55 -72.75 -7.85 -72.75 -7.25 -72.8 -5.8 -72.8 -5.4 M-71.9 -8.05 L-71.85 -11.05 -71.5 -8.65 Q-71.35 -7.95 -71.9 -8.05" fill="url(#gradient8)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-22.7 -13.5 L-21.65 -13.9 -20.85 -17.2 -14.65 -20.55 -14.65 -17.35 -16.8 -16.3 -16.85 -15.95 -14.65 -16.4 -14.65 -13.3 -15.85 -12.95 -15.85 0.45 -21.65 2.05 -21.65 -10.9 -22.7 -10.55 -22.7 -13.5" fill="url(#gradient9)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-7.2 -18.55 L-7.35 -16.2 -6.8 -17.3 Q-5.9 -18.75 -4.1 -19.05 L-4.15 -12.5 -6.35 -12.0 -7.05 -10.95 -7.2 -1.05 -12.95 -0.15 -12.95 -17.35 -7.2 -18.55" fill="url(#gradient10)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-65.95 -12.2 L-65.6 -8.6 Q-65.4 -6.45 -66.55 -4.75 -67.8 -3.7 -69.3 -4.0 L-70.6 -4.4 -71.15 -4.7 Q-72.1 -5.4 -72.55 -6.3 L-71.95 -7.15 -71.9 -8.05 Q-71.35 -7.95 -71.5 -8.65 L-71.85 -11.05 -71.75 -12.2 -65.95 -12.2 M-72.8 -5.8 L-72.65 -6.2 -72.8 -5.4 -72.8 -5.8" fill="url(#gradient11)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-63.85 -17.85 L-57.95 -15.45 -57.95 4.1 -63.85 2.45 -63.85 -17.85" fill="url(#gradient12)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-55.65 -9.5 L-53.75 -10.7 Q-49.5 -10.8 -45.85 -8.45 -44.5 -7.65 -44.3 -6.05 -43.4 0.05 -43.9 6.25 L-49.5 5.45 -49.6 4.5 -49.7 4.75 Q-51.6 5.7 -53.5 4.45 -57.65 1.6 -55.5 -3.35 L-51.1 -4.0 -56.15 -5.55 -55.65 -9.5 M-51.45 -4.25 Q-51.0 -3.95 -50.4 -3.95 -49.8 -3.95 -49.35 -4.25 -48.9 -4.6 -48.9 -5.1 -48.9 -5.6 -49.35 -5.9 -49.8 -6.25 -50.4 -6.25 L-51.45 -5.9 Q-51.9 -5.6 -51.9 -5.1 -51.9 -4.6 -51.45 -4.25 M-49.65 -1.6 L-50.55 -0.65 Q-50.95 0.7 -50.6 2.05 L-50.4 2.35 -49.85 2.5 -49.65 -1.6" fill="url(#gradient13)" fill-rule="evenodd" stroke="none"/>
+    <path d="M34.1 -11.2 L39.95 -10.6 39.95 -9.2 Q41.9 -12.05 45.15 -10.25 46.1 -9.7 46.15 -8.65 46.55 0.3 45.85 9.15 L40.05 9.85 40.25 -6.8 39.0 9.85 33.3 9.1 34.1 -11.2" fill="url(#gradient14)" fill-rule="evenodd" stroke="none"/>
+    <path d="M55.6 -9.0 Q55.1 -9.25 55.0 -8.75 54.1 -3.7 54.25 1.5 L54.6 3.25 Q55.5 3.1 55.5 1.9 55.55 -2.75 55.9 -7.35 55.95 -8.3 55.6 -9.0 M56.85 -13.35 Q58.25 -13.6 59.35 -12.95 60.15 -12.55 60.4 -11.75 62.1 -6.1 60.8 0.0 59.75 5.1 54.85 7.25 52.4 8.3 50.1 7.55 48.95 6.85 48.8 5.45 48.15 -1.15 49.5 -7.8 51.6 -12.5 56.85 -13.35" fill="url(#gradient15)" fill-rule="evenodd" stroke="none"/>
+    <path d="M63.55 -15.65 L68.55 -17.3 69.4 -8.0 70.4 -17.85 75.2 -19.05 75.95 -9.25 77.05 -19.35 82.1 -19.8 79.9 -2.05 73.7 -0.9 72.85 -8.95 71.9 -0.35 65.55 2.05 63.55 -15.65" fill="url(#gradient16)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-36.8 -1.65 L-36.05 -11.65 -30.8 -12.95 Q-31.45 -5.3 -33.0 2.1 -33.55 4.6 -36.0 5.15 -38.95 6.0 -42.15 5.85 L-42.15 3.05 -40.3 2.9 -43.35 -11.2 -38.1 -11.35 -36.8 -1.65" fill="url(#gradient17)" fill-rule="evenodd" stroke="none"/>
+  </g>
+  <defs>
+    <linearGradient gradientTransform="matrix(0.1295, 0.0, 0.0, 0.0348, 0.0, 0.0)" gradientUnits="userSpaceOnUse" id="gradient0" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#f0e4aa"/>
+      <stop offset="0.25882352941176473" stop-color="#ead37f"/>
+      <stop offset="0.47843137254901963" stop-color="#f3ecbb"/>
+      <stop offset="0.6784313725490196" stop-color="#ead27b"/>
+      <stop offset="1.0" stop-color="#f3ecba"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0045, -0.0012, 0.0019, 0.0072, -87.65, 9.5)" gradientUnits="userSpaceOnUse" id="gradient1" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#e0c252"/>
+      <stop offset="1.0" stop-color="#805311"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0109, 0.0, 0.0, 0.006, -78.25, 7.5)" gradientUnits="userSpaceOnUse" id="gradient2" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#e0c252"/>
+      <stop offset="1.0" stop-color="#805311"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0154, -0.0041, 0.0013, 0.005, 84.2, 11.7)" gradientUnits="userSpaceOnUse" id="gradient3" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#e0c252"/>
+      <stop offset="1.0" stop-color="#805311"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0029, -8.0E-4, 7.0E-4, 0.0028, 83.35, 22.75)" gradientUnits="userSpaceOnUse" id="gradient4" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#e0c252"/>
+      <stop offset="1.0" stop-color="#805311"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(-0.0054, 0.0014, -0.0011, -0.004, 83.25, 18.7)" gradientUnits="userSpaceOnUse" id="gradient5" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#e0c252"/>
+      <stop offset="1.0" stop-color="#805311"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, 0.6, 1.6)" gradientUnits="userSpaceOnUse" id="gradient6" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, 0.1, 1.6)" gradientUnits="userSpaceOnUse" id="gradient7" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -5.9, 1.6)" gradientUnits="userSpaceOnUse" id="gradient8" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -1.4, 1.6)" gradientUnits="userSpaceOnUse" id="gradient9" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -0.4, 1.6)" gradientUnits="userSpaceOnUse" id="gradient10" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -5.9, -2.6)" gradientUnits="userSpaceOnUse" id="gradient11" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -5.4, 2.85)" gradientUnits="userSpaceOnUse" id="gradient12" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -4.9, 2.1)" gradientUnits="userSpaceOnUse" id="gradient13" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, 4.6, -0.4)" gradientUnits="userSpaceOnUse" id="gradient14" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, 5.6, 0.6)" gradientUnits="userSpaceOnUse" id="gradient15" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, 7.1, 0.6)" gradientUnits="userSpaceOnUse" id="gradient16" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.1067, 0.0, 0.0, 0.0135, -4.9, -0.4)" gradientUnits="userSpaceOnUse" id="gradient17" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#9f851c"/>
+      <stop offset="0.25882352941176473" stop-color="#645313"/>
+      <stop offset="0.47843137254901963" stop-color="#91781a"/>
+      <stop offset="0.7372549019607844" stop-color="#4f420f"/>
+      <stop offset="1.0" stop-color="#897218"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -29,13 +29,13 @@
   function gameRows(g, f) {  // une plateforme (CaféJeux…) déplie ses sous-jeux quand elle est choisie
     const open = s.game === g.id;
     const rows = [row(g.name, f.games[g.id] || 0, open && !s.sub,
-      () => update({ game: open && !s.sub ? '' : g.id, sub: '', coll: '' }),
+      () => update({ sec: '', game: open && !s.sub ? '' : g.id, sub: '', coll: '' }),
       g.parts ? `platform${open ? ' open' : ''}` : null)];
     if (!g.parts || !open) return rows;
     const subs = (g.root ? [{ id: '-', name: g.root.name }] : []).concat(g.parts);
     for (const p of subs) {
       rows.push(row(p.name, f.subs[`${g.id}|${p.id}`] || 0, s.sub === p.id,
-        () => update({ game: g.id, sub: s.sub === p.id ? '' : p.id, coll: '' }), 'sub'));
+        () => update({ sec: '', game: g.id, sub: s.sub === p.id ? '' : p.id, coll: '' }), 'sub'));
     }
     return rows;
   }
@@ -44,13 +44,24 @@
 
   function renderSide(f) {
     const total = Object.values(f.games).reduce((a, b) => a + b, 0);
-    $('f-games').replaceChildren(
-      row('Tous', total, !s.game, () => update({ game: '', sub: '', coll: '' })),
-      ...MT.catalog.games.flatMap((g) => gameRows(g, f)));
+    $('f-games').replaceChildren(  // une section (archive, hors archive) : titre cliquable, puis ses jeux
+      row('Tous', total, !s.game && !s.sec, () => update({ sec: '', game: '', sub: '', coll: '' })),
+      ...Object.entries(MT.SECTIONS).flatMap(([key, label]) => {
+        const games = MT.catalog.games.filter((g) => MT.sectionOf(g) === key);
+        if (!games.length) return [];
+        const n = games.reduce((a, g) => a + (f.games[g.id] || 0), 0);
+        return [row(label, n, s.sec === key && !s.game,
+          () => update({ sec: s.sec === key && !s.game ? '' : key, game: '', sub: '', coll: '' }), 'section'),
+        ...games.flatMap((g) => gameRows(g, f))];
+      }));
     const game = MT.catalog.games.find((g) => g.id === s.game);
     $('f-game-info').replaceChildren(...(game ? [
       el('p', { text: `${game.summary} (${game.year})` }),
       el('ul', {}, game.notes.map((note) => el('li', { text: note }))),
+    ] : s.sec && s.sec !== 'archive' ? [
+      el('p', { text: 'Hors de l’archive officielle : copies que la Wayback Machine (archive.org) a gardées des '
+        + 'fichiers servis par les sites de Motion Twin, sous licence Motion Twin (Tower Quest : Carpe Ludem et '
+        + 'Motion Twin), pas CC BY-NC-SA.' }),
     ] : []));
 
     $('f-types').replaceChildren(...Object.entries(MT.TYPES).filter(([t]) => usedTypes.has(t)).map(([t, def]) =>
@@ -66,7 +77,7 @@
 
     const blocks = [];
     for (const g of MT.catalog.games) {
-      if (s.game && s.game !== g.id) continue;
+      if ((s.game && s.game !== g.id) || (s.sec && MT.sectionOf(g) !== s.sec)) continue;
       const colls = Object.entries(f.colls).filter(([key]) => key.startsWith(`${g.id}|`))
         .sort(([a], [b]) => a.localeCompare(b, 'fr'));
       if (!colls.length) continue;
@@ -103,6 +114,7 @@
   });
   $('sort').addEventListener('change', (e) => update({ sort: e.target.value }));
   $('anim-only').addEventListener('change', (e) => update({ anim: e.target.checked }));
+  $('no-shapes').addEventListener('change', (e) => update({ noShapes: e.target.checked }));
   $('thumb').addEventListener('input', (e) => {
     s.thumb = +e.target.value;
     document.documentElement.style.setProperty('--thumb', `${s.thumb}px`);
@@ -124,14 +136,26 @@
   $('scrim').addEventListener('click', () => side(false));
 
   const c = MT.catalog;
+  const part = (inside) => {  // archive officielle ou hors archive : nombre de ressources et jeux
+    const games = c.games.filter((g) => (MT.sectionOf(g) === 'archive') === inside);
+    const ids = new Set(games.map((g) => g.id));
+    const n = c.items.filter((i) => ids.has(i.g)).length.toLocaleString('fr-FR');
+    return ` · ${n} ressources · ${games.map((g) => g.name).join(', ')}`;
+  };
   $('source-line').replaceChildren('Archive officielle ',
     el('a', { href: c.repo, target: '_blank', rel: 'noopener', text: 'motion-twin/WebGamesArchives' }),
-    ` · ${c.items.length.toLocaleString('fr-FR')} ressources · ${c.games.map((g) => g.name).join(', ')}`);
+    part(true), el('br'), 'Hors archive (archive.org)', part(false));
   $('licence').replaceChildren(
     el('strong', { text: 'Licence' }), el('br'),
     'Ressources © Motion Twin, publiées sous ',
     el('a', { href: c.license.url, target: '_blank', rel: 'noopener', text: c.license.name }),
     ' : attribution, pas d\'usage commercial, partage dans les mêmes conditions.',
+    ...[...new Set(c.games.filter((g) => g.license).map((g) => g.license.name))].flatMap((name) => {
+      const games = c.games.filter((g) => g.license && g.license.name === name);  // hors archive, par licence
+      const holder = games[0].license.holder || 'Motion Twin';
+      return [el('br'), el('br'), `Hors archive (${games.map((g) => g.name).join(', ')}) : copies d'archive.org, `
+        + `© ${holder}, sous ${name.replace(/^Licence/, 'licence')} et non sous CC BY-NC-SA.`];
+    }),
     el('br'), el('br'),
     `Généré le ${c.generated}` + (c.commit ? ` depuis le commit ${c.commit.slice(0, 7)}.` : '.'));
 
@@ -144,6 +168,7 @@
     $('q').value = s.q;
     $('sort').value = s.sort;
     $('anim-only').checked = s.anim;
+    $('no-shapes').checked = s.noShapes;
     update();
     const index = wanted ? results.findIndex((item) => item.i === wanted) : -1;
     if (index >= 0) openAt(index);

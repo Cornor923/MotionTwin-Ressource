@@ -4,8 +4,8 @@ Ressources d'origine : (c) Motion Twin, CC BY-NC-SA 4.0
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 Source : https://github.com/motion-twin/WebGamesArchives
 (commit 8b8e2f202e1fa8cdf1d96e4140dad0cba458054e, dossiers Mush/, Alphabounce/,
-KadoKado/Games/Alphabounce/, Galaxy55/, Hordes/, TeacherStory/, Rockfaller/, MonsterHotel/, Uppercup/, Dinoparc/, LaBourinette/, SkyWar/, Dinocard/, CafeJeux/, Muxxu/Kube/, Muxxu/Kingdom/, Muxxu/Hotel/, Muxxu/Intrusion/,
-Muxxu/LaBrute/, Muxxu/Odyssey/, Muxxu/Snake/)
+KadoKado/Games/Alphabounce/, Galaxy55/, Hordes/, TeacherStory/, Rockfaller/, MonsterHotel/, Uppercup/, Dinoparc/, LaBourinette/, SkyWar/, Dinocard/, DinoRPG/, Hammerfest/, Miniville/, Socrate/, CafeJeux/, Muxxu/Kube/, Muxxu/Kingdom/, Muxxu/Hotel/, Muxxu/Intrusion/,
+Muxxu/LaBrute/, Muxxu/Odyssey/, Muxxu/Snake/ ; TwinoidGoals/ pour les noms des récompenses)
 
 - Les fichiers de l'archive elle-même ne sont pas copiés dans ce dépôt : `python tools/rebuild.py --fetch` les récupère
   dans sources/ (ignoré par git).
@@ -13,6 +13,15 @@ Muxxu/LaBrute/, Muxxu/Odyssey/, Muxxu/Snake/)
   planches d'animation en WebP sans perte),
   formes exportées en SVG, bitmaps extraits des SWF, images des animations GraphicsGale (.gal) décodées.
   Ils sont modifiés (format, rendu) et restent (c) Motion Twin, sous la même licence.
+
+Exception : extra/ (catégories « hors archive » de la page : icônes Twinoid dans extra/twinoid/, jeux et site de
+Motion Twin absents de l'archive dans extra/<jeu>/) contient des fichiers qui ne sont pas dans l'archive : copies
+que la Wayback Machine (https://web.archive.org) a gardées des fichiers servis par les sites de Motion Twin (adresse
+d'origine et date de capture de chacun dans extra/<jeu>/sources.json), ainsi que les fichiers que la page en tire
+dans gen/. Ils restent (c) Motion Twin, sous licence Motion Twin (extra/towerquest/ : Tower Quest, (c) Carpe Ludem,
+développeur, et Motion Twin, éditeur) : ils ne sont pas couverts par la licence CC BY-NC-SA 4.0 de l'archive ni par
+celle de ce dépôt, et aucune licence libre publiée pour ces fichiers n'a été trouvée. Ils sont montrés dans le même
+cadre non commercial, avec crédit à leurs ayants droit, et seraient retirés sur demande.
 
 Ce dépôt (page de visualisation, scripts, documentation, catalogue, fichiers dérivés) est distribué sous la même
 licence, CC BY-NC-SA 4.0 (texte complet dans LICENSE) : pas d'usage commercial, crédit à Motion Twin, partage dans les

@@ -1,0 +1,22 @@
+[
+{
+"url": "http://img.monlapin.net:80/swf/box_kk.swf?sid=5e8ef8323e4b7a4da4852392c7625b4a",
+"capture": "20051225215255",
+"raison": "pas de copie sur archive.org (HTTP 404)"
+},
+{
+"url": "http://img.monlapin.net:80/swf/cadre.swf?sid=457feb5e907e03f70bd7f27948723bbb",
+"capture": "20051210230648",
+"raison": "pas de copie sur archive.org (HTTP 404)"
+},
+{
+"url": "http://monlapin.net/favicon.ico",
+"capture": "20181117104838",
+"raison": "copie qui n'est ni une image, ni un SWF, ni un son (page d'erreur archivée)"
+},
+{
+"url": "http://www.miconejo.net/favicon.ico",
+"capture": "20160112182707",
+"raison": "copie qui n'est ni une image, ni un SWF, ni un son (page d'erreur archivée)"
+}
+]

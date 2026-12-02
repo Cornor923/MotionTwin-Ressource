@@ -21,6 +21,10 @@ traitement, choix et formats, ajout d'un jeu, limites et dépannage.
   (`archive_commit`) : `rebuild.py` revient toujours à ce commit, même si l'archive bouge.
 - Ce dépôt reprend la même licence (comme Galaxy55) ; `tools/flash/` reste sous AGPL-3.0 (repris de kadokadeo).
   Voir `NOTICE`.
+- Seule exception à « tout vient de l'archive » : le **hors archive** (§5.10), icônes Twinoid et jeux absents de
+  l'archive, copiés depuis la Wayback Machine (archive.org) qui a gardé les fichiers servis par les sites de Motion
+  Twin. Ces fichiers sont sous licence Motion Twin, pas sous la licence de l'archive (`NOTICE`, ligne « Licence » de
+  chaque fiche, `license` du jeu dans `games.json`).
 
 ## 3. Prérequis
 
@@ -117,6 +121,13 @@ Ce qu'on y trouve :
   `game.swf` (réunion de `_anims`, `_gfx`, `_sounds`, `_ending` et `_editor`, symboles renumérotés), `_code.swf` et
   `_loadercode.swf` (code seul, non rendus), cinq `.fla` binaires (`gfx.fla`, `sounds.fla`…), le code AS2
   (`class/`) et les niveaux en XML.
+- Miniville (2007) : `arts/` (grande illustration de la ville, logo et son `.fla`), `client/fla` (quatre versions du
+  `.fla` du jeu), `client/swf/gfx.swf` et `client.swf` (le même avec le code ; cinq clips différents, `variant_of`).
+- Socrate (2005, l'oracle de la Socratomancie) : `8ball.fla` (la boule et ses animations), le motif de fond
+  (`motif/`), le code AS1 de l'oracle et ses phrases.
+- TwinoidGoals : les succès Twinoid de vingt jeux (`goals.xml` par langue, deux bases CastleDB), soit des textes et
+  les adresses des icônes sur les sites des jeux. Aucune image dans le dossier (celles de Monster Hotel sont dans le
+  dossier du jeu) : rien à montrer.
 
 ### 5.2 Inventaire des SWF
 
@@ -222,8 +233,9 @@ Dédoublonnage :
 - images : pixels décodés identiques (RGBA + taille) → une seule fiche, les autres chemins dans `dup` ;
 - bitmaps de SWF : identiques à une image de l'archive de même taille à 1 près en alpha prémultiplié (Flash stocke
   l'alpha prémultiplié, FFDec le défait avec un autre arrondi) → doublon (12 des 13 bitmaps de Mush) ;
-- formes SVG : fichier identique → dans le même SWF, numéros listés sous « Formes identiques » ; dans un autre SWF,
-  doublon ;
+- formes SVG : fichier identique aux numéros près (motif `PatternID_<forme>_…` et `ffdec:fill-bitmapId` d'un
+  remplissage bitmap, dont l'image est dans le SVG : un dessin renuméroté d'une version à l'autre) → dans le même SWF,
+  numéros listés sous « Formes identiques » ; dans un autre SWF, doublon ;
 - formes dégénérées (largeur ou hauteur nulle) et clips entièrement vides (repère AS3 `Sharepoint__` de Mush) ignorés ;
 - miniature d'un clip : sa première image non vide.
 
@@ -399,7 +411,107 @@ Doublons : un symbole au rendu identique à un autre, un bitmap ou un son identi
 un doublon (« Aussi dans l'archive ») ; un symbole du même nom qu'un clip ou une forme d'un SWF du jeu est relié à
 celui-ci (« Même nom dans »), sans être fusionné, les deux rendus étant différents.
 
-### 5.10 La page
+### 5.10 Hors archive : icônes Twinoid et jeux absents (`wayback.py`, `twinoid_icons.py`, `extra/`)
+
+Ce que l'archive Motion Twin n'a pas, la Wayback Machine l'a souvent gardé à l'adresse d'origine. Chaque ensemble est
+un jeu `local` de `games.json` (dossier `extra/<id>` du dépôt au lieu de l'archive), avec `license` : sous licence
+Motion Twin, pas sous CC BY-NC-SA (ligne « Licence » de la fiche, attribution copiée en conséquence, mention dans le
+pied de page). Les fichiers sont versionnés dans le dépôt : ils ne sont dans aucune archive à récupérer. Dans la page,
+ils restent à part de l'archive : la liste des jeux a une section « Archive Motion Twin », puis trois sections hors
+archive (`section` de `games.json`) : « Twinoid » (icônes et pictos), « Jeux absents de l'archive » et « Motion Twin »
+(site, publicités) ; un titre de section filtre toute la section (`#section=…`). L'en-tête compte à part l'archive
+officielle et le hors archive, et le pied de page donne la licence de chaque ensemble.
+
+Téléchargement commun (`wayback.py`) : chaque fichier tel que servi (`web.archive.org/web/<date>id_/<adresse>`, sans
+la barre d'archive.org), trois requêtes à la fois et une seconde entre deux pour chacune (archive.org refuse les
+connexions un moment quand on va plus vite) ; une copie qui n'est ni une image, ni un SWF, ni un son (page d'erreur
+archivée) est écartée ; un fichier déjà présent n'est pas refait. `sources.json` : chemin -> adresse d'origine et
+date de capture ; `failed.json` : échecs du dernier passage (adresse, capture, raison : pas de copie sur archive.org,
+copie qui n'est pas un fichier, refus d'archive.org à relancer), retentés en relançant la même commande. Un relevé
+qu'archive.org a refusé n'écrit pas de `captures.json` : `--discover` ne refait que ceux qui manquent (`--force` pour
+tout refaire). Rangement : `extra/<id>/<site>/<chemin>` (site sans « www. » ni port, chemin sans paramètres ; une
+image relayée par le proxy de Twinoid, `data.twinoid.com/proxy/<site>/…`, est rendue à son site ; un fichier servi
+sans extension de média prend celle de son type MIME, `frutiparc.com/ad.php` → `ad.php.gif`, pour que le catalogue le
+lise).
+
+Versions : une même adresse a souvent servi plusieurs dessins au fil des années (portraits de l'équipe refaits,
+logos des jeux, boutons, icônes corrigées). Le relevé demande à l'API CDX chaque contenu différent
+(`collapse=digest` : empreinte de la capture). Cette requête fusionne aussi deux adresses voisines au contenu
+identique (`destroyer27.png` et `destroyer28.png`) : une seconde requête (`collapse=urlkey`, première capture de chaque
+adresse) les garde toutes. La première capture garde le nom du fichier, chaque contenu suivant
+est rangé à côté sous `<nom>@<date>.<ext>` (date et heure si deux le même jour ; `with_versions`). Deux versions aux
+pixels identiques (fichier réenregistré) n'en font qu'une dans le catalogue (« Aussi dans »). Icônes Twinoid :
+`twinoid_icons.py --versions` (un relevé par dossier, ajouté à `captures.json`, nom de la récompense repris).
+
+**Icônes Twinoid** (`twinoid_icons.py`, `extra/twinoid/<jeu>/<site>/<chemin>`) : récompenses et pictos, smileys des
+forums, interface de Twinoid, de Muxxu et des jeux. `TwinoidGoals` n'a que les listes de succès (noms, descriptions,
+nom de fichier de chaque icône) et les adresses des smileys. Adresses :
+- relevées avec l'API CDX d'archive.org (`web.archive.org/cdx/search/cdx`, captures d'images en 200, une par adresse)
+  sous les dossiers d'icônes des sites (`<jeu>/img/icons/…`, `gfx/forum/smiley/…`), `muxxu.com/img`,
+  `twinoid.com/img`, `data.twinoid.com/img` et le proxy de Twinoid (qui relayait les icônes de tous les jeux dans
+  toutes leurs langues : Die2Nite, Zombinoia, El Bruto, MyBrute…) ;
+- complétées par les pages archivées de **Pictoid** (`pictoid.fr`, 2014-2016), classement des pictos de tous les
+  jeux Twinoid : chaque page affichait les icônes directement depuis les serveurs officiels, ce qui donne leurs
+  adresses exactes (1 352 des 1 355 retrouvées) ; pour Arkadeo, seuls les fichiers que Pictoid cite sont repris ;
+- écartés : badges des boutiques d'applications (App Store, Google Play, Amazon), logos de réseaux sociaux
+  (Facebook, Google+, Twitter, RSS), drapeaux de pays génériques, pixel transparent, badge « Haxe powered » de la
+  barre Twinoid (`THIRD_PARTY` de `wayback.py`, appliqué à `captures.json` à chaque lancement). Gardées à la
+  demande de l'utilisateur, pour l'instant : les photos de l'équipe dans ses locaux de la page « À propos » de Twinoid
+  (`img/apropos/`), alors que celles du site de Motion Twin sont écartées.
+`captures.json` liste les captures retenues ; `names.json` donne le nom et la description de chaque récompense, lus
+dans les listes de succès balise par balise (certaines ne sont pas du XML valide). Un sous-jeu par jeu.
+
+**Jeux absents de l'archive** (`SETS` de `wayback.py`, `extra/<id>/<site>/<chemin>`) : Frutiparc, Mon Lapin (créé par
+Seb33, repris par Motion Twin en 2004), Naturalchimie (et Naturalchemist), Pioupiouz, Popotamo, CroqueMonster, Studio
+Quiz, Hyperliner, Antiville, Carapass, Conquisla, Fever, Majority, MotionBall 2, Mini Troopers (quatre serveurs),
+Arkadeo, Street Writer, Braziball, Drakarnage, Tower Quest et le site de Motion Twin. Jeux trouvés dans la liste de
+Wikipédia (article Motion Twin) ; Tower Quest, développé par Carpe Ludem et édité par Motion Twin (Muxxu, 2011), est
+repris à la demande de l'utilisateur avec sa licence propre (`license.holder` dans `games.json` : « © Carpe Ludem /
+Motion Twin ») : icône de son site, bannières de Muxxu (retirées des icônes Twinoid) et vignette des actualités de
+Motion Twin (retirée du site), avant 2023 (page de fermeture : logo de Motion Twin seul) ; towerquest.com n'a jamais été
+son site (d'autres sociétés en 2004 et à partir de 2013). `python tools/wayback.py --discover` relève, domaine par
+domaine (sous-domaines compris) ou dossier par dossier (adresse avec un `/`), les captures en 200 d'images, de SWF et
+de sons :
+- les captures d'avant 2021 : la fin de Flash ; plusieurs domaines ont changé de mains
+  depuis (antiville.com, déjà à quelqu'un d'autre avant le jeu, n'est pas relevé) ; dates propres à un ensemble
+  (`since`, `until`) quand le domaine n'était pas à Motion Twin avant ou après : Mon Lapin depuis la reprise
+  (30 novembre 2004), Carapass depuis 2008 (avant, carapass.com et carapass.fr servaient le logiciel d'une autre
+  société), Conquisla avant 2010 (domaine repris ensuite, page d'erreur de Cloudflare) ;
+- sans les envois des membres : images envoyées (`imgup.motion-twin.com`, `usrimg`), pages des membres
+  (sous-domaines de Frutiparc et de Mini Troopers : seuls les sites et leurs serveurs `data.`, `img.`, `swf.` sont
+  gardés), billets de blog des membres (`wp-content`), pièces jointes des listes de diffusion ;
+- sans les éléments tiers (`THIRD_PARTY`, polices SVG comme Font Awesome comprises, logos des sites partenaires, photos
+  des lots de concours : un jouet du commerce pour Naturalchimie, icônes des listes de dossiers d'Apache sous `/icons/`,
+  badges « Get Firefox », logos de navigateurs, badges « Haxe powered » et du W3C, logos de YouTube, d'Android et
+  d'Apple) ; motion-twin.com : site, `data.`, support, presse, publicités (`pub.`, `aquapub.`) et PHPTAL seulement, pas
+  la boutique (drapeaux, moyens de paiement), le SVN ni les listes ; dans le blog et les divers (`MT_SITE`, tri image
+  par image) : pas les photos (locaux, salons, équipe, objets, carnets de croquis photographiés), les passages à la
+  télé, la revue de presse, les logos, jeux et livres d'autres sociétés (festivals Web Flash et du Jeu Vidéo, médias,
+  Haxe, Neko, Totoro, artbook de Café Salé), ni les sites partenaires (le wiki de fans
+  Twinpedia, Formula Wan, Prizee, Pet-iz, Mon Zoo, même ceux auxquels Motion Twin a contribué). MyMiniCity, version
+  anglaise de Miniville, est bien de Motion Twin. Gardés à la demande de l'utilisateur : les portraits de l'équipe
+  (pixel art, et dessins de 2007 sauf une photo et un portrait d'Einstein), les visuels de produits dérivés (badges,
+  sac, t-shirt, jeu de plateau), les papertoys (filigrane Motion Twin) et le Kube de Noël 2010 ; ailleurs : les photos
+  des lapins et des objets de Mon Lapin (certaines retouchées avec des marques inventées : Twinuts, Lapinou) et les
+  drapeaux du choix de langue d'Antiville ;
+- une même image sur le site et sur son serveur `data.` est gardée une fois ; une adresse déjà relevée pour Twinoid
+  n'est pas reprise ;
+- chaque version de chaque adresse (voir plus haut).
+Un filtre ajouté après coup (`THIRD_PARTY`, `exclude`, `hosts`) s'applique aux relevés existants avec
+`wayback.py --refilter`, sans repasser par archive.org (un relevé complet prend plusieurs heures). Les SWF d'un jeu
+`local` passent dans la chaîne comme ceux de l'archive (`swf_entries` : tous ceux du dossier, sans liste à tenir dans
+`games.json`) : exports FFDec, clips rendus, formes, bitmaps, sons. Une version suivante (`<nom>@<date>.swf`) est
+traitée comme une version de travail (`variant_of`) : seuls ses clips différents de la première (`swf_diff.py`) sont
+rendus, mais elle a ses propres exports et garde ses formes, bitmaps et sons, dédoublonnés (`version`). Les trois
+versions du client de Studio Quiz, sans clip différent, passent ainsi en quelques secondes au lieu de deux heures et
+demie de rendu chacune.
+
+Catalogue : collection = site et dossier d'origine ; la fiche donne la licence, l'adresse d'origine, la date de
+capture (et la description d'une récompense), avec un lien vers la copie d'archive.org. Un fichier identique à une
+ressource déjà vue (archive Motion Twin ou jeu précédent de `games.json`) n'est pas répété : il est noté sur la fiche
+de celle-ci (« Aussi dans l'archive : <jeu> : <copie> »).
+
+### 5.11 La page
 
 `index.html` + `viewer/` : scripts classiques sans module ni dépendance (fonctionne aussi en `file://`), espace de noms
 `MT`.
@@ -458,6 +570,7 @@ rendu » ; la solution de kadokadeo est de faire rendre ce clip image par image 
 | `games[].collections` | préfixe de chemin → nom de collection |
 | `games[].parts`, `root_part` | jeux d'une plateforme (`id`, `name`, `path`) ; nom des ressources hors de ces jeux |
 | `games[].fetch` | sous-dossiers à récupérer au lieu de tout `folder` (KadoKado : `KadoKado/Games/Alphabounce`) |
+| `games[].local`, `license`, `section` | hors archive (§5.10) : dossier `extra/<id>`, licence propre, section de la liste des jeux (`twinoid`, `jeux`, `site`) |
 
 ## 8. `catalog.js`
 
@@ -504,6 +617,7 @@ d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` caden
 - SkyWar : `web/www/gfx/flags/` (141 drapeaux de pays et 104 emblèmes d'organisations : ONU, OTAN, Croix-Rouge,
   anneaux olympiques…), jeux d'icônes génériques d'un tiers, pas des dessins de Motion Twin.
 - Dinocard : rien d'exclu ; `client/swf/code.swf` et `client/fla/portrait/portrait.swf` n'ont que du code (non rendus).
+- Miniville, Socrate : rien d'exclu. TwinoidGoals : pas de ressource graphique (textes et adresses d'icônes).
 - Hammerfest : rien d'exclu (`fondSonic.png` est une texture de briques dessinée par Motion Twin).
 - DinoRPG : rien d'exclu. Quelques PNJ et monstres parodient des personnages connus (Monstre en spaghettis volant…) :
   dessins de Motion Twin, gardés.
@@ -550,7 +664,9 @@ des décors, chaque image étant un fond entier), `build_catalog.py` environ 2 �
 planches d'animation en WebP sans perte (§5.6) : 19 992 ressources, `catalog.js` 11 Mo, `gen/` 264 Mo (Odyssey
 130 Mo, Hordes 71 Mo) ; planches d'animation des dix premiers jeux 65,7 Mo au lieu de 112,9 Mo en PNG (Odyssey
 47,7 Mo au lieu de 84 Mo), une seule planche reste en PNG ; `build_catalog.py` environ 13 minutes. Le premier
-encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de minutes ; ensuite le cache sert.
+encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de minutes ; ensuite le cache sert. Avec
+le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
+(planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz).
 
 ## 13. Historique
 
@@ -628,7 +744,7 @@ La Ferme, Marbils, Opalus, Pâturage, Power 4, Trigolo, Utopiz). Bandas et Marbi
 différentes, sont rendus à part. 2 487 ressources ; 22 479 en tout, `gen/` 317 Mo (CaféJeux 76 Mo, dont 23,5 Mo pour
 le clip `mcGradient` du Hordes de CaféJeux : 64 images d'un dégradé plein écran).
 
-**2026-11-16** — plateformes : CaféJeux et KadoKado rangent leurs jeux en sous-lignes (`parts`, §5.10, §7) ;
+**2026-11-16** — plateformes : CaféJeux et KadoKado rangent leurs jeux en sous-lignes (`parts`, §5.11, §7) ;
 l'Alphabounce de KadoKado passe sous KadoKado (seul ce dossier est récupéré, `fetch`). Année de CaféJeux corrigée
 d'après le README de l'archive (2007).
 
@@ -697,3 +813,26 @@ octet pour octet à un son déjà présent devient un doublon, aussi pour les so
 bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans données) est ignoré. 4 917 ressources
 (426 images, 212 clips, 4 244 formes et symboles dont 57 animés, 35 sons) ; 50 866 en tout, `gen/` 1 006 Mo
 (Hammerfest 63 Mo), `catalog.js` 28 Mo.
+
+**2026-11-30** — Miniville, Socrate et hors archive :
+1. Miniville (dossier `Miniville/` : illustration de la ville, logo, `.fla` du jeu, `gfx.swf` et `client.swf` en
+   version de travail) et Socrate (dossier `Socrate/` : la boule de `8ball.fla` et ses animations, motif de fond).
+   Rien d'exclu. 1 355 et 70 ressources. Année de DinoRPG corrigée d'après la liste de Wikipédia (2007). Case « Sans
+   formes » dans la barre d'outils : masque les formes des SWF et les symboles des `.fla` (`#formes=0`).
+2. Hors archive (§5.10), copies d'archive.org sous licence Motion Twin rangées dans `extra/` : icônes Twinoid
+   (récompenses, pictos, smileys, interface ; 1 642 fiches, les icônes déjà dans l'archive n'y sont que notées),
+   dix-neuf jeux absents de l'archive, Tower Quest (licence Carpe Ludem / Motion Twin) et le site de Motion Twin ;
+   chaque version de chaque adresse (`<nom>@<date>`). Tri du matériel tiers image par image (§5.10, §9) ; les fichiers
+   servis sans extension de média prennent celle de leur type MIME.
+3. Page : la liste des jeux sépare l'archive officielle des trois sections hors archive (Twinoid, jeux absents, site
+   de Motion Twin ; `#section=…`), l'en-tête les compte à part, le pied de page donne la licence de chaque ensemble ;
+   les longues adresses des collections passent à la ligne au lieu d'élargir le volet.
+4. SWF des jeux hors archive : une version suivante ne rend que ses clips différents (`variant_of` + `version`) ;
+   empreinte des formes SVG sans les numéros de motif et de bitmap : un dessin renuméroté devient un doublon, aussi
+   dans l'archive (Hammerfest −201 formes, `game.swf` reprenant `_gfx.swf` ; Teacher Story −113 ; Hordes −55,
+   `desert.swf` ; Studio Quiz −122). Catalogue : un doublon venu d'une planche sans jeu (`by_hash`) ne fait plus
+   échouer la construction ; un bitmap ou un son au nom brouillé par l'obfuscateur (« 25_=[H%16… », Studio Quiz,
+   Mini Troopers) est écrit sous son seul numéro, et la page encode « % », « # » et « ? » des chemins
+   (`Hchain3D#.mp3` de Monster Hotel ne se chargeait pas). 51 884 ressources dans l'archive, 14 368 hors archive,
+   66 252 en tout ; `gen/` 1 241 Mo
+   (hors archive 283 Mo, dont Studio Quiz 142 Mo de planches d'animation), `extra/` 113 Mo, `catalog.js` 36 Mo.

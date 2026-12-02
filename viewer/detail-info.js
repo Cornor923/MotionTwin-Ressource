@@ -47,6 +47,14 @@ MT.detailInfo = (item, $) => {
     rows.push(['Calque GIMP', `${x.layer} · position ${x.offset.join(', ')} · opacité ${Math.round(x.opacity / 2.55)} %`
       + (x.visible ? '' : ' · masqué')]);
   }
+  if (x.desc) rows.push(['Récompense', x.desc]);
+  if (game.license) rows.push(['Licence', game.license.note || game.license.name]);
+  if (x.origin) {
+    const c = x.capture;
+    const date = `${c.slice(6, 8)}/${c.slice(4, 6)}/${c.slice(0, 4)}`;
+    rows.push(['Adresse d\'origine', x.origin]);
+    rows.push(['Copie', `Wayback Machine (archive.org), capture du ${date}`]);
+  }
   if (x.md5) {
     rows.push(['Banque d\'images', `${item.p.split('#')[0]} (CastleDB)`]);
     if (x.uses && x.uses.length) rows.push(['Utilisée par', x.uses.join(', ')]);
@@ -77,7 +85,8 @@ MT.detailInfo = (item, $) => {
       rows.push(['Son du même nom', el('a', { href: `#res=${encodeURIComponent(x.snd_id)}`, text: x.snd_name })]);
     }
   }
-  rows.push(['Archive', el('a', { href: item.u, target: '_blank', rel: 'noopener', text: x.swf || x.sheet || item.p })]);
+  rows.push(['Archive', el('a', { href: item.u, target: '_blank', rel: 'noopener',
+    text: x.origin ? 'copie sur archive.org' : x.swf || x.sheet || item.p })]);
   $('d-meta').replaceChildren(...rows.flatMap(([k, v]) => [el('dt', { text: k }), el('dd', {}, v)]));
 
   const ext = item.s.slice(item.s.lastIndexOf('.'));

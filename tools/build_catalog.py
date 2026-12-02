@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'flash'))
-import audio, cdb_images, fla_items, gal, models, parts, presets, sheets, swf_items, xcf
+import audio, cdb_images, fla_items, gal, models, parts, presets, sheets, swf_items, wayback, xcf
 
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 GEN = os.path.join(ROOT, 'gen')
@@ -41,6 +41,9 @@ def collection(game, path):
     for prefix in game['collections']:
         if (path == prefix or path.startswith(prefix + '/')) and len(prefix) > len(best):
             best = prefix
+    if not best and game.get('local'):  # [<jeu>/]<site>/<dossier> : collection = site et dossier d'origine
+        folder = os.path.dirname(path)
+        return (folder.split('/', 1)[-1] if game.get('parts') else folder) or 'Racine'
     return game['collections'][best] if best else os.path.dirname(path) or 'Racine'
 
 
@@ -53,11 +56,20 @@ def words(*parts):
     return sorted({w.lower() for w in out})
 
 
+SEEN = {}  # empreinte des pixels -> ressource, tous jeux confondus (pour les jeux `local`)
+
+
 class Game:
     def __init__(self, cfg, archive, repo):
         self.cfg = cfg
         self.base = os.path.join(archive, cfg['folder'])
         self.repo = repo
+        self.origin, self.names = {}, {}
+        if cfg.get('local'):  # dossier du dépôt hors de l'archive : copies d'archive.org (wayback.py)
+            self.base = os.path.join(ROOT, cfg['local'])
+            self.origin = json.load(open(os.path.join(self.base, 'sources.json'), encoding='utf-8'))
+            names = os.path.join(self.base, 'names.json')  # noms des récompenses (Twinoid)
+            self.names = json.load(open(names, encoding='utf-8')) if os.path.exists(names) else {}
         self.items = []
         self.by_hash = {}
         self.by_size = {}
@@ -65,6 +77,9 @@ class Game:
         self.svg_seen = {}  # empreinte d'un SVG -> ressource
 
     def source_url(self, path):
+        o = self.origin.get(path.split('#')[0])
+        if o:  # copie de la Wayback Machine
+            return 'https://web.archive.org/web/%s/%s' % (o['capture'], o['url'])
         return '%s/blob/main/%s/%s' % (self.repo, self.cfg['folder'], path)
 
     def excluded(self, path):
@@ -76,10 +91,14 @@ class Game:
         item['i'] = '%s:%s' % (self.cfg['id'], item['i'])
         if phash:
             first = self.by_hash.get(phash)
+            if first is None and self.cfg.get('local'):  # déjà dans l'archive Motion Twin (autre jeu)
+                first = SEEN.get(phash)
             if first is not None:
-                first.setdefault('dup', []).append(item['p'])
+                same = first.get('g', item['g']) == item['g']  # by_hash : ce jeu (entrées sans `g` comprises)
+                first.setdefault('dup', []).append(item['p'] if same else '%s : %s' % (self.cfg['name'], item['u']))
                 return
             self.by_hash[phash] = item
+            SEEN.setdefault(phash, item)
         self.items.append(item)
 
     def scan(self):
@@ -119,6 +138,11 @@ class Game:
         t = 'gif' if n > 1 else 'img'
         item = dict(i=path, t=t, n=os.path.splitext(os.path.basename(path))[0], s=rel(full), p=path, w=w, h=h,
                     f=n, z=os.path.getsize(full), fmt=os.path.splitext(path)[1][1:].upper(), u=self.source_url(path))
+        if path in self.origin:  # copie d'archive.org : adresse d'origine, date de capture, nom de la récompense
+            o, named = self.origin[path], self.names.get(path, {})
+            item['x'] = dict(origin=o['url'], capture=o['capture'], **({'desc': named['d']} if named.get('d') else {}))
+            if named.get('n'):
+                item['n'] = named['n']
         if path.lower().endswith('.tga'):  # le navigateur ne lit pas le TGA : copie PNG, fichier d'origine en `o`
             out = os.path.join(GEN, self.cfg['id'], 'conv', path + '.png')
             os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -157,7 +181,8 @@ def main():
         sheets.add_sheets(g, sys.modules[__name__])
         for extra in (models.add_models, cdb_images.add):  # modèles 3D, banques d'images CastleDB
             extra(g, sys.modules[__name__])
-        for entry in gcfg.get('swf', []):
+        swfs = wayback.swf_entries(gcfg)
+        for entry in swfs:
             swf_items.add_swf(g, entry, sys.modules[__name__])
         fla_items.add_fla(g, sys.modules[__name__])
         sheets.finish(g)
@@ -167,7 +192,8 @@ def main():
         parts.assign(gcfg, g.items)
         games.append(dict(id=gcfg['id'], name=gcfg['name'], year=gcfg['year'], folder=gcfg['folder'],
                           summary=gcfg['summary'], notes=gcfg.get('notes', []), count=len(g.items),
-                          swf=[dict(file=e['file'], also=e.get('also', [])) for e in gcfg.get('swf', [])],
+                          swf=[dict(file=e['file'], also=e.get('also', [])) for e in swfs],
+                          **{k: gcfg[k] for k in ('license', 'section') if k in gcfg},  # hors archive
                           **parts.summary(gcfg, g.items)))
         items += g.items
         print('  %d ressources %s' % (len(g.items), dict(collections.Counter(it['t'] for it in g.items))))

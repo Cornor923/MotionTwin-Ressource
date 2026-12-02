@@ -1103,7 +1103,7 @@
     {
       "id": "dinorpg",
       "name": "DinoRPG",
-      "year": 2008,
+      "year": 2007,
       "folder": "DinoRPG",
       "summary": "Jeu de rôle en ligne : élever et faire combattre ses dinoz à travers Dinoland.",
       "notes": [
@@ -1176,6 +1176,47 @@
         "swf/introDesert.swf": "Introduction, désert (SWF)",
         "swf/loader.swf": "Chargement (SWF)",
         "swf/_loader.swf": "Chargement (SWF de travail)"
+      }
+    },
+    {
+      "id": "miniville",
+      "name": "Miniville",
+      "year": 2007,
+      "folder": "Miniville",
+      "summary": "Petite ville à faire grandir en partageant son lien : chaque visite y ajoute des habitants.",
+      "notes": [
+        "client.swf reprend gfx.swf avec le code du jeu : seuls ses clips différents apparaissent.",
+        "Pas de son dans l'archive."
+      ],
+      "scan": [
+        "arts"
+      ],
+      "swf": [
+        {"file": "client/swf/gfx.swf", "work": "miniville/gfx"},
+        {"file": "client/swf/client.swf", "work": "miniville/client", "variant_of": "client/swf/gfx.swf"}
+      ],
+      "collections": {
+        "arts": "Illustrations",
+        "client/fla": "Jeu",
+        "client/swf/gfx.swf": "Jeu (SWF)",
+        "client/swf/client.swf": "Jeu, client complet (SWF)"
+      }
+    },
+    {
+      "id": "socrate",
+      "name": "Socrate",
+      "year": 2005,
+      "folder": "Socrate",
+      "summary": "L'oracle de la Socratomancie : Socrate répond à toutes les questions qu'on lui pose.",
+      "notes": [
+        "Seulement la source de l'oracle (8ball.fla) et son motif de fond : ni SWF ni son dans l'archive."
+      ],
+      "scan": [
+        "motif"
+      ],
+      "collections": {
+        "motif": "Motif de fond",
+        "8ball.fla": "Oracle"
       }
     },
     {
@@ -1293,6 +1334,429 @@
         "Games/Alphabounce/swf/game.swf": "Alphabounce (game.swf)",
         "Games/Alphabounce/swf/gfx.swf": "Alphabounce · version de travail (gfx.swf)"
       }
+    },
+    {
+      "id": "twinoid",
+      "name": "Twinoid",
+      "year": 2011,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/twinoid",
+      "section": "twinoid",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Icônes de Twinoid, de Muxxu et des jeux (récompenses, pictos, smileys des forums, interface), absentes de l'archive Motion Twin : copies des sites de Motion Twin gardées par la Wayback Machine (archive.org).",
+      "notes": [
+        "Seule source extérieure à l'archive Motion Twin : chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie d'archive.org.",
+        "Adresses relevées sur les sites (dossiers d'icônes) et sur les pages archivées de Pictoid, le classement des pictos de tous les jeux Twinoid ; noms et descriptions des récompenses tirés des listes de succès de l'archive (TwinoidGoals). Une icône redessinée garde chacune de ses versions (<nom>@<date>), avec le nom de sa récompense.",
+        "Badges des boutiques d'applications, logos de réseaux sociaux et drapeaux génériques écartés ; une icône déjà présente dans l'archive Motion Twin est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "root_part": "Autres sites",
+      "parts": [
+        {"id": "twinoid", "name": "Twinoid", "path": "twinoid"},
+        {"id": "muxxu", "name": "Muxxu", "path": "muxxu"},
+        {"id": "hordes", "name": "Hordes", "path": "hordes"},
+        {"id": "dinorpg", "name": "DinoRPG", "path": "dinorpg"},
+        {"id": "mush", "name": "Mush", "path": "mush"},
+        {"id": "teacherstory", "name": "Teacher Story", "path": "teacherstory"},
+        {"id": "alphabounce", "name": "Alphabounce", "path": "alphabounce"},
+        {"id": "kadokado", "name": "KadoKado", "path": "kadokado"},
+        {"id": "naturalchimie2", "name": "Naturalchimie 2", "path": "naturalchimie2"},
+        {"id": "arkadeo", "name": "Arkadeo", "path": "arkadeo"},
+        {"id": "snake", "name": "Snake", "path": "snake"},
+        {"id": "odyssey", "name": "Odyssey", "path": "odyssey"},
+        {"id": "fever", "name": "Fever", "path": "fever"},
+        {"id": "kingdom", "name": "Kingdom", "path": "kingdom"},
+        {"id": "studioquiz", "name": "Studio Quiz", "path": "studioquiz"},
+        {"id": "croquemotel", "name": "CroqueMotel", "path": "croquemotel"},
+        {"id": "motionball2", "name": "MotionBall 2", "path": "motionball2"},
+        {"id": "kube", "name": "Kube", "path": "kube"},
+        {"id": "intrusion", "name": "Intrusion", "path": "intrusion"},
+        {"id": "labrute", "name": "La Brute", "path": "labrute"},
+        {"id": "majority", "name": "Majority", "path": "majority"},
+        {"id": "uppercup", "name": "Uppercup Football", "path": "uppercup"}
+      ],
+      "collections": {}
+    },
+    {
+      "id": "frutiparc",
+      "name": "Frutiparc",
+      "year": 2002,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/frutiparc",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Frutiparc (Boimp! à l'origine), premier portail de jeux de Motion Twin : interface du site, smileys, Frutibouilles (avatars en SWF).",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "monlapin",
+      "name": "Mon Lapin",
+      "year": 2004,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/monlapin",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Mon Lapin, jeu d'élevage de lapins créé par Seb33 et repris par Motion Twin en 2004 : interface, forum, captures (versions française et espagnole, Mi Conejo).",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Créé par Seb33, repris et exploité par Motion Twin à partir du 30 novembre 2004."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "naturalchimie",
+      "name": "Naturalchimie",
+      "year": 2005,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/naturalchimie",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Naturalchimie (V1 2005, V2 2010), jeu de réflexion d'alchimie : interface, inventaire, ingrédients, écoles, SWF du jeu (versions française et anglaise, Naturalchemist).",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "pioupiouz",
+      "name": "Pioupiouz",
+      "year": 2006,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/pioupiouz",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Pioupiouz, jeu de réflexion et de création de niveaux : interface, cartes, menus, niveaux, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "popotamo",
+      "name": "Popotamo",
+      "year": 2006,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/popotamo",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Popotamo, jeu de lettres multijoueur : interface, plateau, options, récompenses, ligues, smileys (versions française et anglaise).",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "croquemonster",
+      "name": "CroqueMonster",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/croquemonster",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "CroqueMonster, jeu de gestion d'une agence de monstres : interface, icônes, illustrations, actualités, forum, support, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "studioquiz",
+      "name": "Studio Quiz",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/studioquiz",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Studio Quiz, jeu de quiz multijoueur (version Muxxu de 2011) : interface et SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "hyperliner",
+      "name": "Hyperliner",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/hyperliner",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Hyperliner, courses futuristes au tour par tour : interface, icônes, titres, captures, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "antiville",
+      "name": "Antiville",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/antiville",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Antiville, l'envers de Miniville (détruire les mini-villes) : icônes et images du jeu, servies par chaque ville.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "carapass",
+      "name": "Carapass",
+      "year": 2008,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/carapass",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Carapass, billard qui faisait gagner des MT-Pass : interface, captures, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "conquisla",
+      "name": "Conquisla",
+      "year": 2008,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/conquisla",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Conquisla, jeu de stratégie multijoueur (2008-2011) : images du site.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "fever",
+      "name": "Fever",
+      "year": 2009,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/fever",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Fever!, aventure en 104 mini-jeux sur Muxxu : interface, icônes, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "majority",
+      "name": "Majority",
+      "year": 2010,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/majority",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Majority, jeu de questions où il faut penser comme la majorité (Muxxu) : interface.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "motionball2",
+      "name": "MotionBall 2",
+      "year": 2011,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/motionball2",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "MotionBall 2, jeu de réflexion (Muxxu) : interface, Fruticard, SWF du jeu.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "minitroopers",
+      "name": "Mini Troopers",
+      "year": 2011,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/minitroopers",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Mini Troopers, gestion d'une armée de petits soldats : interface, boutons, SWF du jeu (serveurs français, anglais, allemand et espagnol).",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "arkadeo",
+      "name": "Arkadeo",
+      "year": 2013,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/arkadeo",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Arkadeo, portail de mini-jeux de Twinoid : interface du site, images des jeux et des ligues, SWF.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "streetwriter",
+      "name": "Street Writer",
+      "year": 2014,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/streetwriter",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Street Writer, successeur de Popotamo : interface, icônes, captures.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "braziball",
+      "name": "Braziball",
+      "year": 2014,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/braziball",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Braziball Puzzle !, jeu mobile de puzzle et de football : images du site.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "drakarnage",
+      "name": "Drakarnage",
+      "year": 2015,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/drakarnage",
+      "section": "jeux",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Drakarnage Viking Wrestling, suite spirituelle de La Brute (bêta de 2015) : images du site.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "towerquest",
+      "name": "Tower Quest",
+      "year": 2011,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/towerquest",
+      "section": "jeux",
+      "license": {"name": "Licence Carpe Ludem / Motion Twin", "holder": "Carpe Ludem / Motion Twin", "note": "© Carpe Ludem (développeur) et Motion Twin (éditeur), hors archive : copie d'archive.org, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Tower Quest, tower defense multijoueur développé par Carpe Ludem et édité par Motion Twin sur Muxxu (2011) : icône du site, bannières de Muxxu et vignette des actualités de Motion Twin.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par towerquest.muxxu.com, data.muxxu.com (bannières) et data.motion-twin.com (vignette des actualités), gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Développé par Carpe Ludem, édité par Motion Twin : ni licence Motion Twin seule, ni CC BY-NC-SA 4.0.",
+        "Peu de fichiers capturés : les pages du jeu demandaient une connexion. Écartés : towerquest.com, jamais le site du jeu (d'autres sociétés en 2004 et à partir de 2013), et la page de fermeture de 2023 (logo de Motion Twin seul).",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), de 2011 à 2022 ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "motiontwin",
+      "name": "Motion Twin (site)",
+      "year": 2001,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/motiontwin",
+      "section": "site",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Site de Motion Twin : logos et captures des jeux, icônes des sites, actualités, blog, support, dossier de presse, publicités, portraits en pixel art de l'équipe.",
+      "notes": [
+        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
     }
   ]
 }

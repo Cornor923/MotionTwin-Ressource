@@ -7,6 +7,7 @@ usage : python tools/rebuild.py [--fetch] [--force]
 Sans option :
 - ajoute les dossiers des jeux au sparse checkout de l'archive (sources/WebGamesArchives, commit `archive_commit`) ;
 - exporte chaque SWF avec FFDec (formes PNG zoom 4 et SVG, bitmaps, sons), comme prepare_game.sh de kadokadeo ;
+  jeux `local` hors archive : tous les SWF de leur dossier extra/ ;
 - rend les clips exportés (render_symbols.py) ; une entrée `variant_of` ne rend que ses clips différents ;
 - écrit catalog.js et gen/ (build_catalog.py).
 env : MT_WORK (exports et rendus, défaut ~/motiontwin-assets-work),
@@ -17,6 +18,8 @@ Python 3.11+ avec numpy et Pillow (requirements.txt).
 import glob, json, os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import wayback  # noqa: E402
 ROOT = os.path.dirname(HERE)
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 TOOLS = os.environ.get('FFDEC_TOOLS', os.path.join(ROOT, '.tools'))
@@ -87,7 +90,8 @@ def prepare_swf(game_dir, entry, entries):
         shutil.copy(swf, os.path.join(work, 'src.swf'))
         redrawn = subprocess.run(PY + [os.path.join(HERE, 'swf_diff.py'), '--shapes', os.path.join(pwork, 'src.swf'), swf],
                                  check=True, capture_output=True, text=True).stdout.strip()
-        if redrawn:  # formes redessinées ou renumérotées : exports propres à cette version
+        if redrawn or entry.get('version'):  # formes redessinées ou renumérotées, version d'un jeu hors archive
+            # (bitmaps et sons aussi) : exports propres à cette version
             if not os.path.isdir(os.path.join(work, 'shp4')):
                 ffdec_export(swf, work)
         else:
@@ -115,8 +119,10 @@ def main():
     if '--fetch' in sys.argv:
         return
     for game in cfg['games']:
-        for entry in game.get('swf', []):
-            prepare_swf(os.path.join(path, game['folder']), entry, game['swf'])
+        entries = wayback.swf_entries(game)  # jeu `local` (hors archive) : tous les SWF de son dossier
+        base = os.path.join(ROOT, game['local']) if game.get('local') else os.path.join(path, game['folder'])
+        for entry in entries:
+            prepare_swf(base, entry, entries)
     run(*PY, os.path.join(HERE, 'build_catalog.py'))
 
 

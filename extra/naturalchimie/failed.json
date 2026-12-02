@@ -1,0 +1,27 @@
+[
+{
+"url": "http://classic.naturalchimie.com/gfx/school/3_miniLogo.gif",
+"capture": "20160531130027",
+"raison": "pas de copie sur archive.org (HTTP 404)"
+},
+{
+"url": "http://data.naturalchimie.com/img/inventory/tpjz.png",
+"capture": "20140529153353",
+"raison": "pas de copie sur archive.org (HTTP 404)"
+},
+{
+"url": "http://data.naturalchimie.com/img/inventory/tpska.png",
+"capture": "20140529153353",
+"raison": "pas de copie sur archive.org (HTTP 404)"
+},
+{
+"url": "http://www.naturalchimie.com/swf/game.swf",
+"capture": "20080511155420",
+"raison": "refus d'archive.org (IncompleteRead(130747 bytes read, 62253 more expected)), à relancer"
+},
+{
+"url": "http://www.naturalchimie.com/swf/loader.fr.swf",
+"capture": "20080509070047",
+"raison": "refus d'archive.org (IncompleteRead(130725 bytes read, 2905 more expected)), à relancer"
+}
+]

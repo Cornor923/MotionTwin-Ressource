@@ -65,6 +65,14 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
   les morceaux ; `marks` peut lister des rectangles qui ne contiennent que des repères (Teacher Story).
 - Découpes lues dans le code d'un jeu : `slices_from` de games.json -> registre `SLICES` de `sheets.py` (Mush :
   `mush.py`, tiles.xml et Data.hx/Data.ods ; Galaxy55 : `galaxy55.py`).
+- Hors archive : seule source extérieure à l'archive, `extra/` (versionné) : icônes Twinoid (`tools/twinoid_icons.py`)
+  et jeux absents (`tools/wayback.py`, `SETS`), copies d'archive.org (`captures.json` -> fichiers, `sources.json`) ;
+  jeux `local` de games.json avec `license` (licence Motion Twin, pas CC ; `holder` pour un autre ayant droit : Tower
+  Quest, de Carpe Ludem, dont les fichiers sont retirés des icônes Twinoid et du site). Ne rien y ajouter qui ne
+  vienne pas d'un serveur de Motion Twin ; écarter envois des membres, badges, logos de réseaux sociaux et de sites
+  partenaires. Versions : `<nom>@<date>` (4e champ de `captures.json`) ; filtre modifié : `wayback.py
+  --refilter`. archive.org refuse les connexions si on va trop vite : trois requêtes à la fois au plus,
+  téléchargements en arrière-plan.
 - `.fla` : XFL lus par `xfl.py` ; binaires par `tools/fla_decoder/` (MIT, ne pas modifier) corrigé à l'import par
   `fla_patch.py` (formes, instances), `fla_archive.py` (numéros MFC, calques, bitmaps posés) et `fla_filters.py`
   (filtres) ; dans les deux cas symboles composés (`fla_compose.py`), animés image par image (`fla_timeline.py`,

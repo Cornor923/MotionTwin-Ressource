@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="20.0px" width="600.0px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)">
+    <pattern height="20" id="PatternID_188_1" overflow="visible" patternTransform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)" patternUnits="userSpaceOnUse" viewBox="0 0 600 20" width="600">
+      <image height="20" style="image-rendering:optimizeSpeed; image-rendering:pixelated" width="600" xlink:href="data:image/PNG;base64,iVBORw0KGgoAAAANSUhEUgAAAlgAAAAUCAIAAADeAdS1AAABA0lEQVR4Xu3TW0rEQBAF0NqTy3EJKj5QFJ8TV6A7FhQ/bBKZDNqppM75LNLU7dskjgGgsDgBgMLiFAAKizMAKCzOAaCwuCSzi3bAJ720OjYytWpq/n/6bxzXP8ePjf3Xr9tIX3EFAIXFNQAUFjcAUFjcAkBhcQcAhcU9ABQWj3M9tIMcksZqrCNlOcmfJXm8MVkiZ8nBl7TvEU8AUFg8A0BhsSOZl3bwq3lfA6P8SH0l6zuG/ezaAXtL0N0BEQ44Mhx6Kr0s15rIMTEG9hOvsA5DO0gpZcqFQi20dh2Uk0m8d/DWDhY0J8ucb/kr22h9G7fYlLxP8p0sb8IF9SkljgCgsA+PeVKOTZiNTAAAAABJRU5ErkJggg=="/>
+    </pattern>
+    <path d="M600.0 20.0 L0.0 20.0 0.0 0.0 600.0 0.0 600.0 20.0" ffdec:fill-bitmapId="187" fill-rule="evenodd" style="fill:url(#PatternID_188_1)"/>
+    <path d="M596.0 6.95 L596.0 13.95 478.0 13.95 478.0 6.95 596.0 6.95" fill="#232323" fill-rule="evenodd" stroke="none"/>
+    <path d="M596.0 5.95 L596.0 6.95 478.0 6.95 478.0 5.95 596.0 5.95 M596.0 13.95 L596.0 15.0 478.0 15.0 478.0 13.95 596.0 13.95" fill="#191919" fill-rule="evenodd" stroke="none"/>
+    <path d="M478.0 5.95 L478.0 4.0 596.0 4.0 596.0 5.95 478.0 5.95" fill="#000000" fill-rule="evenodd" stroke="none"/>
+    <path d="M596.0 6.95 L596.0 5.95 596.0 4.0 478.0 4.0 478.0 5.95 478.0 6.95 478.0 13.95 478.0 15.0 596.0 15.0 596.0 13.95 596.0 6.95 M597.0 16.0 L477.0 16.0 477.0 3.0 597.0 3.0 597.0 16.0" fill="url(#gradient0)" fill-rule="evenodd" stroke="none"/>
+  </g>
+  <defs>
+    <linearGradient gradientTransform="matrix(0.0, 0.0081, -0.0732, 0.0, 537.0, 10.0)" gradientUnits="userSpaceOnUse" id="gradient0" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#333333"/>
+      <stop offset="1.0" stop-color="#b4b4b4"/>
+    </linearGradient>
+  </defs>
+</svg>

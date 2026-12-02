@@ -1,19 +1,29 @@
 // État des filtres, facettes avec compteurs, tri, et synchronisation avec l'adresse (#…).
-MT.state = { q: '', game: '', sub: '', types: new Set(), coll: '', sort: 'coll', anim: false, bg: 'checker', thumb: 136 };
+MT.state = { q: '', sec: '', game: '', sub: '', types: new Set(), coll: '', sort: 'coll', anim: false, noShapes: false, bg: 'checker',
+  thumb: 136 };
+
+// sections de la liste des jeux : l'archive, puis le hors archive (copies d'archive.org, `section` de games.json)
+MT.SECTIONS = { archive: 'Archive Motion Twin', twinoid: 'Hors archive · Twinoid',
+  jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin' };
+MT.sectionOf = (game) => game.section || 'archive';
 
 MT.prepare = () => {
   const order = Object.fromEntries(MT.catalog.games.map((g, i) => [g.id, i]));
+  const sections = Object.fromEntries(MT.catalog.games.map((g) => [g.id, MT.sectionOf(g)]));
   const partOrder = Object.fromEntries(MT.catalog.games.flatMap((g) => (g.parts || []).map((p, i) => [`${g.id}|${p.id}`, i])));
   MT.items = MT.catalog.items;
   MT.items.forEach((item, index) => {
     item._i = index;
     item._g = order[item.g];
+    item._sec = sections[item.g];
     item._sg = item.sg ? partOrder[`${item.g}|${item.sg}`] : -1;
     item._q = MT.fold([item.n, item.p, item.c, (item.k || []).join(' '), (item.dup || []).join(' ')].join(' '));
     item._area = (item.w || 0) * (item.h || 0) / MT.renderScale(item) ** 2;
     item._snd = item.t === 'snd' ? 1 : 0;  // tri par taille : les sons après les images, rangés par durée
     item._dur = item.dur || 0;
     item._anim = (item.f || 1) > 1;
+    // chemin -> adresse : « % », « # », « ? » d'un nom de fichier de l'archive (Hchain3D#.mp3 de Monster Hotel)
+    for (const k of ['s', 'sh', 'o']) if (item[k]) item[k] = item[k].replace(/[%#?]/g, encodeURIComponent);
   });
 };
 
@@ -23,11 +33,13 @@ const subKeys = (item) => [item.sg || '-', ...(item.sgx || [])].map((k) => `${it
 
 MT.matches = (item, skip) => {
   const s = MT.state;
+  if (skip !== 'game' && s.sec && item._sec !== s.sec) return false;
   if (skip !== 'game' && s.game && item.g !== s.game) return false;
   if (skip !== 'game' && s.sub && !subKeys(item).includes(`${s.game}|${s.sub}`)) return false;
   if (skip !== 'type' && s.types.size && !s.types.has(item.t)) return false;
   if (skip !== 'coll' && s.coll && collKey(item) !== s.coll) return false;
   if (s.anim && !item._anim) return false;
+  if (s.noShapes && item.t === 'svg') return false;
   if (s.q) {
     for (const word of MT.fold(s.q).split(/\s+/)) {
       if (word && !item._q.includes(word)) return false;
@@ -70,12 +82,14 @@ MT.writeHash = (itemId) => {
   const s = MT.state;
   const params = new URLSearchParams();
   if (s.q) params.set('q', s.q);
+  if (s.sec) params.set('section', s.sec);
   if (s.game) params.set('jeu', s.game);
   if (s.game && s.sub) params.set('sous', s.sub);
   if (s.types.size) params.set('type', [...s.types].join(','));
   if (s.coll) params.set('coll', s.coll);
   if (s.sort !== 'coll') params.set('tri', s.sort);
   if (s.anim) params.set('animes', '1');
+  if (s.noShapes) params.set('formes', '0');
   if (itemId) params.set('res', itemId);
   const hash = params.toString();
   history.replaceState(null, '', hash ? `#${hash}` : location.pathname + location.search);
@@ -85,11 +99,13 @@ MT.readHash = () => {
   const params = new URLSearchParams(location.hash.slice(1));
   const s = MT.state;
   s.q = params.get('q') || '';
+  s.sec = MT.SECTIONS[params.get('section')] ? params.get('section') : '';
   s.game = params.get('jeu') || '';
   s.sub = (s.game && params.get('sous')) || '';
   s.types = new Set((params.get('type') || '').split(',').filter((t) => MT.TYPES[t]));
   s.coll = params.get('coll') || '';
   s.sort = MT.SORTS[params.get('tri')] ? params.get('tri') : 'coll';
   s.anim = params.get('animes') === '1';
+  s.noShapes = params.get('formes') === '0';
   return params.get('res');
 };

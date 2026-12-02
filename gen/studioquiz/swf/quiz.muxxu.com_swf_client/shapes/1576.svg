@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="50.0px" width="182.95px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)">
+    <path d="M0.0 11.9 L0.0 4.55 Q0.15 1.6 2.25 0.55 3.45 -0.05 5.25 0.0 L43.05 0.0 177.9 0.0 Q179.55 0.0 180.7 0.6 182.9 1.7 182.95 4.9 L182.95 11.9 146.95 11.9 51.1 11.9 37.0 11.9 0.0 11.9" fill="#e6e6e6" fill-rule="evenodd" stroke="none"/>
+    <path d="M0.0 11.9 L37.0 11.9 37.0 25.05 0.0 25.05 0.0 35.05 0.0 11.9" fill="url(#gradient0)" fill-rule="evenodd" stroke="none"/>
+    <path d="M146.95 11.9 L182.95 11.9 182.95 25.05 182.95 35.05 182.95 45.1 182.9 46.1 Q182.55 48.35 180.85 49.3 179.8 49.85 178.25 49.95 L176.75 50.0 4.95 50.0 Q3.2 49.95 2.1 49.35 0.4 48.35 0.05 46.1 L0.0 45.4 0.0 35.05 0.0 25.05 37.0 25.05 51.1 25.05 146.95 25.05 146.95 11.9" fill="url(#gradient1)" fill-rule="evenodd" stroke="none"/>
+    <path d="M51.1 11.9 L146.95 11.9 146.95 25.05 51.1 25.05 51.1 11.9" fill="url(#gradient2)" fill-rule="evenodd" stroke="none"/>
+    <path d="M37.0 11.9 L51.1 11.9 51.1 25.05 37.0 25.05 37.0 11.9" fill="url(#gradient3)" fill-rule="evenodd" stroke="none"/>
+  </g>
+  <defs>
+    <linearGradient gradientTransform="matrix(0.0, 0.0275, -0.1361, 0.0, 111.5, 34.5)" gradientUnits="userSpaceOnUse" id="gradient0" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#b2b2b2"/>
+      <stop offset="1.0" stop-color="#e6e6e6"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0, 0.0275, -0.1361, 0.0, 71.5, 34.5)" gradientUnits="userSpaceOnUse" id="gradient1" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#b2b2b2"/>
+      <stop offset="1.0" stop-color="#e6e6e6"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0, 0.0275, -0.3832, 0.0, 4.5, 34.5)" gradientUnits="userSpaceOnUse" id="gradient2" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#b2b2b2"/>
+      <stop offset="1.0" stop-color="#e6e6e6"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0, 0.0275, -0.3832, 0.0, 229.7, 34.5)" gradientUnits="userSpaceOnUse" id="gradient3" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#b2b2b2"/>
+      <stop offset="1.0" stop-color="#e6e6e6"/>
+    </linearGradient>
+  </defs>
+</svg>

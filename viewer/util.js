@@ -91,6 +91,8 @@ MT.loadImage = (src) => new Promise((resolve, reject) => {
 });
 
 MT.attribution = (item) => {
-  const lic = MT.catalog.license;
-  return `« ${item.n} » – ${MT.gameName(item.g, item.sg)}, © Motion Twin (${item.u}) – ${lic.name} ${lic.url}`;
+  const own = MT.catalog.games.find((g) => g.id === item.g).license;  // hors archive : licence propre au jeu
+  const lic = own ? own.name : `${MT.catalog.license.name} ${MT.catalog.license.url}`;
+  const holder = (own && own.holder) || 'Motion Twin';
+  return `« ${item.n} » – ${MT.gameName(item.g, item.sg)}, © ${holder} (${item.u}) – ${lic}`;
 };

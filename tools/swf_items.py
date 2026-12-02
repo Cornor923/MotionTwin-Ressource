@@ -9,6 +9,16 @@ from PIL import Image
 import swfrender as R
 import compact, fla_items, swf_symbols
 
+UNSAFE = re.compile(r'[#%?&:*"<>|\\\x00-\x1f\x7f]')
+
+
+def file_name(fn):
+    """nom de fichier sûr dans une adresse : un nom de symbole brouillé par l'obfuscateur (Studio Quiz, Mini Troopers :
+    « 25_=[H%16… ») garde seulement son numéro de caractère"""
+    if not UNSAFE.search(fn):
+        return fn
+    return re.match(r'-?\d+', fn).group() + os.path.splitext(fn)[1]
+
 
 def add_swf(game, entry, ctx):
     path = entry['file']
@@ -72,7 +82,8 @@ def add_swf(game, entry, ctx):
         for sid in swf.exports:
             if sid in primary and sid not in rendered:
                 primary[sid][0].setdefault('dup', []).extend(copies(sid))
-        return
+        if not entry.get('version'):  # version suivante d'un jeu hors archive : formes, bitmaps et sons dédoublonnés
+            return
     add_shapes(game, swf, path, work, out, coll, ctx)
     add_bitmaps(game, swf, path, work, out, coll, ctx)
     add_sounds(game, path, work, out, coll, ctx)
@@ -86,7 +97,9 @@ def add_shapes(game, swf, path, work, out, coll, ctx):
     for fn in sorted(os.listdir(svg_dir), key=lambda f: int(re.match(r'\d+', f).group())):
         sid = int(re.match(r'\d+', fn).group())
         data = open(os.path.join(svg_dir, fn), 'rb').read()
-        hsh = hashlib.sha1(data).hexdigest()
+        # empreinte sans les numéros de la forme et du bitmap de remplissage (le bitmap est inclus dans le SVG) : même
+        # dessin renuméroté d'une version à l'autre
+        hsh = hashlib.sha1(re.sub(rb'PatternID_\d+_|ffdec:fill-bitmapId="\d+"', b'', data)).hexdigest()
         if hsh in seen:
             first = seen[hsh]
             if first['x']['swf'] == path:
@@ -123,7 +136,7 @@ def add_bitmaps(game, swf, path, work, out, coll, ctx):
             same.setdefault('dup', []).append(ref)
             continue
         os.makedirs(os.path.join(out, 'bitmaps'), exist_ok=True)
-        dst = os.path.join(out, 'bitmaps', fn)
+        dst = os.path.join(out, 'bitmaps', file_name(fn))
         shutil.copy(full, dst)
         name = os.path.splitext(fn)[0].split('_', 1)[1] if '_' in fn else swf.exports.get(sid, 'bitmap %d' % sid)
         game.add(dict(i=ref, t='img', n=name, s=ctx.rel(dst), p=ref, w=im.width, h=im.height, f=1,
@@ -148,7 +161,7 @@ def add_sounds(game, path, work, out, coll, ctx):
             index[h].setdefault('dup', []).append(ref)
             continue
         os.makedirs(os.path.join(out, 'sounds'), exist_ok=True)
-        dst = os.path.join(out, 'sounds', fn)
+        dst = os.path.join(out, 'sounds', file_name(fn))
         shutil.copy(src, dst)
         item = dict(i=ref, t='snd', n=os.path.splitext(fn)[0], s=ctx.rel(dst), p=ref, z=os.path.getsize(dst),
                     fmt=os.path.splitext(fn)[1][1:].upper(), c=coll + ' · sons', u=game.source_url(path),

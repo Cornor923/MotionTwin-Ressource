@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="28.95px" width="48.0px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 24.0, 11.0)">
+    <path d="M5.3 5.45 Q9.6 3.25 13.9 1.1 L21.5 4.95 15.95 7.75 16.1 7.85 7.5 12.15 -0.1 8.35 5.5 5.55 5.3 5.45" fill="#663e3e" fill-opacity="0.3019608" fill-rule="evenodd" stroke="none"/>
+    <path d="M22.3 5.1 L24.0 4.25 24.0 5.95 0.25 17.8 0.2 17.25 0.25 16.1 22.3 5.1 M-0.8 17.55 L-1.65 17.15 -1.65 17.1 -0.8 17.55 M-21.2 5.05 L-22.8 4.25 0.0 -7.15 22.8 4.25 21.2 5.05 0.0 -5.55 -21.2 5.05" fill="#515719" fill-rule="evenodd" stroke="none"/>
+    <path d="M-1.65 17.15 L-24.0 5.95 -24.0 4.25 -23.5 4.5 -24.0 4.25 0.0 -7.75 24.0 4.25 22.3 5.1 0.25 16.1 0.2 17.25 0.25 17.8 0.0 17.95 -0.8 17.55 -1.65 17.1 -1.65 17.15 M21.2 5.05 L22.8 4.25 0.0 -7.15 -22.8 4.25 -21.2 5.05 0.0 15.65 21.2 5.05" fill="#98b335" fill-rule="evenodd" stroke="none"/>
+    <path d="M19.5 -0.25 L19.75 -0.2 20.2 0.0 19.25 -0.25 19.5 -0.25 M12.8 3.05 L13.05 3.1 13.5 3.3 12.55 3.05 12.8 3.05" fill="#feda9e" fill-rule="evenodd" stroke="none"/>
+    <path d="M-6.9 -5.45 L-0.65 -2.4 -3.05 0.25 -6.9 -1.7 -6.9 -5.45 M-3.6 6.6 L-3.6 2.85 6.35 7.8 6.8 7.3 6.8 11.4 6.4 11.6 -3.6 6.6 M13.5 8.1 L13.1 8.3 13.05 8.3 13.5 8.1 13.5 4.0 13.5 8.1" fill="#fddcac" fill-rule="evenodd" stroke="none"/>
+    <path d="M14.45 2.95 L17.55 -0.4 19.25 -0.25 20.2 0.0 20.2 4.8 13.5 8.1 13.5 4.0 14.25 3.2 15.05 3.25 14.45 2.95 M6.8 7.3 L10.85 2.9 12.55 3.05 13.5 3.3 13.5 4.0 13.5 8.1 13.05 8.3 6.8 11.4 6.8 7.3" fill="#d993a7" fill-rule="evenodd" stroke="none"/>
+    <path d="M-3.65 -11.0 L6.35 -6.0 17.55 -0.4 14.45 2.95 3.85 -2.35 -0.35 -2.7 -0.65 -2.4 -6.9 -5.45 -8.15 -6.1 -3.65 -11.0 M13.05 3.1 L14.25 3.2 13.5 4.0 13.5 3.3 13.05 3.1" fill="url(#gradient0)" fill-rule="evenodd" stroke="none"/>
+    <path d="M6.35 -6.0 L-3.65 -11.0 0.55 -10.65 10.55 -5.65 6.35 -6.0 10.55 -5.65 21.75 -0.05 19.75 -0.2 19.5 -0.25 19.25 -0.25 17.55 -0.4 6.35 -6.0 M-0.35 -2.7 L3.85 -2.35 14.45 2.95 15.05 3.25 14.25 3.2 13.05 3.1 12.8 3.05 12.55 3.05 10.85 2.9 -0.35 -2.7" fill="#312f4a" fill-rule="evenodd" stroke="none"/>
+    <path d="M-0.65 -2.4 L-0.35 -2.7 10.85 2.9 6.8 7.3 6.35 7.8 -3.6 2.85 -4.85 2.2 -3.05 0.25 -0.65 -2.4" fill="url(#gradient1)" fill-rule="evenodd" stroke="none"/>
+    <path d="M-3.65 -11.0 L6.35 -6.0 10.55 -5.65 0.55 -10.65 -3.65 -11.0 -8.15 -6.1 -6.9 -5.45 -0.65 -2.4 -0.35 -2.7 3.85 -2.35 14.45 2.95 17.55 -0.4 6.35 -6.0 M19.75 -0.2 L21.75 -0.05 10.55 -5.65 M17.55 -0.4 L19.25 -0.25 19.5 -0.25 M-3.05 0.25 L-0.65 -2.4 M-3.6 2.85 L-4.85 2.2 -3.05 0.25 M-3.6 2.85 L6.35 7.8 6.8 7.3 10.85 2.9 -0.35 -2.7 M20.2 0.0 L20.2 4.8 M13.05 3.1 L14.25 3.2 15.05 3.25 14.45 2.95 M10.85 2.9 L12.55 3.05 12.8 3.05 M14.25 3.2 L13.5 4.0 13.5 3.3" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M-6.9 -5.45 L-6.9 -1.7 M-3.6 6.6 L-3.6 2.85" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M-6.9 -1.7 L-3.05 0.25 M20.2 4.8 L13.5 8.1 13.1 8.3 13.05 8.3 6.8 11.4 6.4 11.6 -3.6 6.6 M13.5 8.1 L13.05 8.3" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.101960786" stroke-width="1.0"/>
+    <path d="M14.6 4.05 L16.1 3.3 16.1 4.8 14.6 5.55 14.6 4.05" fill="#830099" fill-opacity="0.47058824" fill-rule="evenodd" stroke="none"/>
+    <path d="M14.6 4.05 L16.1 3.3 16.1 4.8 14.6 5.55 14.6 4.05 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M17.6 2.55 L17.6 4.05 19.1 3.3 19.1 1.8 17.6 2.55" fill="#990000" fill-rule="evenodd" stroke="none"/>
+    <path d="M17.6 2.55 L19.1 1.8 19.1 3.3 17.6 4.05 17.6 2.55 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M7.9 7.35 L9.4 6.6 9.4 8.1 7.9 8.85 7.9 7.35" fill="#830099" fill-opacity="0.47058824" fill-rule="evenodd" stroke="none"/>
+    <path d="M7.9 7.35 L9.4 6.6 9.4 8.1 7.9 8.85 7.9 7.35 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M0.4 5.6 L0.4 8.6 -1.6 7.6 -1.6 4.6 0.4 5.6" fill="#c27713" fill-rule="evenodd" stroke="none"/>
+    <path d="M0.4 5.6 L0.4 8.6 -1.6 7.6 -1.6 4.6 0.4 5.6 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+    <path d="M3.9 7.35 L3.9 8.85 2.4 8.1 2.4 6.6 3.9 7.35" fill="#990000" fill-rule="evenodd" stroke="none"/>
+    <path d="M3.9 7.35 L2.4 6.6 2.4 8.1 3.9 8.85 3.9 7.35 Z" ffdec:has-small-stroke="true" ffdec:original-stroke-width="0.05" fill="none" stroke="#660000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.3019608" stroke-width="1.0"/>
+  </g>
+  <defs>
+    <linearGradient gradientTransform="matrix(0.0048, -0.0083, 0.0056, 0.0032, -0.3, -5.7)" gradientUnits="userSpaceOnUse" id="gradient0" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#71a9c4"/>
+      <stop offset="1.0" stop-color="#19235c"/>
+    </linearGradient>
+    <linearGradient gradientTransform="matrix(0.0048, -0.0083, 0.0056, 0.0032, 3.0, 2.6)" gradientUnits="userSpaceOnUse" id="gradient1" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#71a9c4"/>
+      <stop offset="1.0" stop-color="#19235c"/>
+    </linearGradient>
+  </defs>
+</svg>

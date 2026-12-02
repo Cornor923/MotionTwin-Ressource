@@ -65,6 +65,9 @@ a { color: var(--accent); }
 .games button.platform::after { content: '▸'; order: 3; font-size: 11px; opacity: .6; }
 .games button.platform.open::after { content: '▾'; }
 .games button.sub { padding-left: 22px; font-size: 13px; }
+.games button.section { margin-top: 10px; font-size: 11px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .5px; color: var(--muted); }
+.games button.section[aria-pressed="true"] { color: var(--accent-ink); }
 .n { font-variant-numeric: tabular-nums; }
 .game-info { font-size: 12px; color: var(--muted); }
 .game-info p { margin: 10px 0 4px; color: var(--text); }
@@ -77,7 +80,7 @@ a { color: var(--accent); }
 .checks .n, .colls .n { margin-left: auto; color: var(--muted); font-size: 12px; }
 .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
 .colls h3 { font-size: 12px; margin: 10px 0 4px; color: var(--text); }
-.colls button { border: 0; background: none; text-align: left; font-size: 13px; }
+.colls button { border: 0; background: none; text-align: left; font-size: 13px; overflow-wrap: anywhere; }
 .colls button[aria-pressed="true"] { background: var(--panel-2); color: var(--accent); font-weight: 600; }
 .licence { margin-top: 20px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
 

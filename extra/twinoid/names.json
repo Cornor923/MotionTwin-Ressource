@@ -1,0 +1,5882 @@
+{
+"alphabounce/alphabounce.com/img/forum/icon_s_bricks.gif": {
+"n": "ab_b"
+},
+"alphabounce/alphabounce.com/img/forum/icon_s_fuel.gif": {
+"n": "ab_fr"
+},
+"alphabounce/alphabounce.com/img/forum/icon_s_fuel_free.gif": {
+"n": "ab_fg"
+},
+"alphabounce/alphabounce.com/img/forum/icon_s_mineral.gif": {
+"n": "ab_m"
+},
+"alphabounce/alphabounce.com/img/icons/rank_1.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_10.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_11.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_12.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_2.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_3.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_4.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_5.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_6.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_7.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_8.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_9.gif": {
+"n": "Grade ESCORP atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_1.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_10.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_11.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_12.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_2.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_3.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_4.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_5.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_6.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_7.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_8.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/rank_furi_9.gif": {
+"n": "Grade FURI atteint",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_bricks.gif": {
+"n": "missions accomplies",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_earth.gif": {
+"n": "Terre !",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_forum.gif": {
+"n": "Planètes explorées",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_forum_read.gif": {
+"n": "Planètes explorées",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_fuel.gif": {
+"n": "missions accomplies",
+"d": ""
+},
+"alphabounce/alphabounce.com/img/icons/small_fuel_free.gif": {
+"n": "missions accomplies",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/bluep.png": {
+"n": "Salles construites",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/fame.png": {
+"n": "VIP bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_buffet.png": {
+"n": "Services rendus aux clients",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_friend.png": {
+"n": "Amis bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_mattress.png": {
+"n": "Amis bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_old_buffet.png": {
+"n": "Services rendus aux clients",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_present.png": {
+"n": "Amis bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_present_xl.png": {
+"n": "Amis bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_research.png": {
+"n": "Expérimentations monstrueuses",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_research_gold.png": {
+"n": "Expérimentations monstrueuses",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/item_wallet.png": {
+"n": "Étoiles acquises",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/money.png": {
+"n": "Clients bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/more.png": {
+"n": "Salles construites",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/noise.png": {
+"n": "Campagnes publicitaires",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/spec_happy.png": {
+"n": "Clients bien traités",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/star.png": {
+"n": "Étoiles acquises",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/storage.png": {
+"n": "Extracteur de fichiers",
+"d": "-->"
+},
+"croquemotel/hotel.muxxu.com/img/icons/tv.png": {
+"n": "Campagnes publicitaires",
+"d": ""
+},
+"croquemotel/hotel.muxxu.com/img/icons/vip.png": {
+"n": "VIP bien traités",
+"d": ""
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_0.gif": {
+"n": "drpg_feu"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_1.gif": {
+"n": "drpg_bois"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_2.gif": {
+"n": "drpg_eau"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_3.gif": {
+"n": "drpg_foudre"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_4.gif": {
+"n": "drpg_air"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/elem_5.gif": {
+"n": "drpg_neutre"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/love.gif": {
+"n": "drpg_love"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_castle.gif": {
+"n": "drpg_map_castle"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_cavern.gif": {
+"n": "drpg_map_cavern"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_church.gif": {
+"n": "drpg_map_church"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_default.gif": {
+"n": "drpg_map_default"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_door.gif": {
+"n": "drpg_map_door"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_fj.gif": {
+"n": "drpg_map_fj"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_house.gif": {
+"n": "drpg_map_house"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/map_mountain.gif": {
+"n": "drpg_map_mountain"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/s_gold.gif": {
+"n": "drpg_gold"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/small_life.gif": {
+"n": "drpg_vie"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/small_mail.gif": {
+"n": "drpg_mail"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/small_mana.gif": {
+"n": "drpg_mana"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/small_tix.gif": {
+"n": "drpg_bon"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/small_xp.gif": {
+"n": "drpg_exp"
+},
+"dinorpg/dinorpg.com/img/forum/smiley/twinlove.gif": {
+"n": "drpg_twinlove"
+},
+"dinorpg/dinorpg.com/img/icons/collec_belius.gif": {
+"n": "Belius l'illustre",
+"d": "Vous avez supprimé le puissant Santaz infernal Belius. Il est reparti dans les profondeurs du Monde Sombre."
+},
+"dinorpg/dinorpg.com/img/icons/collec_caush.gif": {
+"n": "Poupée Mandragore",
+"d": "Une poupée à l'éffigie de Mandragore, elle peut servir de poupée vaudou, punching-ball ou de coussin, c'est au choix. Elle est en piteuse état, l'ancien propriétaire a dû passer ses nerfs dessus assez souvent."
+},
+"dinorpg/dinorpg.com/img/icons/collec_demon.gif": {
+"n": "Parchemin du Démon",
+"d": "Cet ancien parchemin vous permettra d'accèder à la Boutique Démoniaque au Cimetière du Crépuscule !"
+},
+"dinorpg/dinorpg.com/img/icons/collec_dicarb.gif": {
+"n": "Dictionnaire Arboris",
+"d": "Un livre très ancien, vous avez réussi à l'ouvrir, il peut désormais servir à déchiffrer le langage Arboris."
+},
+"dinorpg/dinorpg.com/img/icons/collec_fmedal.gif": {
+"n": "Médaillon à 3 yeux",
+"d": "Ce médaillon ouvre le portail vers le temple céleste."
+},
+"dinorpg/dinorpg.com/img/icons/collec_hippo.gif": {
+"n": "Trophée des Hippoclamps",
+"d": "Le Trophée des Hippoclamps récompense les joueurs ayant vaincu l'Hippoclamp sauvage, et donne accès aux Hippoclamps parmi les Dinoz disponibles dans la Boutique."
+},
+"dinorpg/dinorpg.com/img/icons/collec_kaura.gif": {
+"n": "Aura Kabuki",
+"d": "Cette aura permet d'accéder à l'Ile du Totem et d'y retrouver - peut-être - des Kabuki ayant survécu au Grand Cataclysme !"
+},
+"dinorpg/dinorpg.com/img/icons/collec_labowi.gif": {
+"n": "Trophée des Smogs",
+"d": "Ce trophée prouve que vous avez terminé la quête du Smog."
+},
+"dinorpg/dinorpg.com/img/icons/collec_magnet.gif": {
+"n": "Eclat de Magnétite Négative",
+"d": "Cet éclat de Magnétite Négative vous a été offert par le Roi des Rockys en personne ! Qui sait quels pouvoirs mystérieux il possède..."
+},
+"dinorpg/dinorpg.com/img/icons/collec_msg.gif": {
+"n": "Timbres homologués",
+"d": "Ce stock illimité de timbres homologués par les Services Postaux Dinoziens valide votre séjour à Dinoville."
+},
+"dinorpg/dinorpg.com/img/icons/collec_pda.gif": {
+"n": "Pierre en Diamantite Agglomérée",
+"d": "La P.D.A. est une pierre remplie (chose surprenante) de technologie formée naturellement et permettant à l'éleveur d'avoir un aperçu de tous ses Dinoz en un simple coup d'oeil. La Diamantite au contraire c'est juste pour la frime."
+},
+"dinorpg/dinorpg.com/img/icons/collec_perle.gif": {
+"n": "Perle de la Fontaine",
+"d": "La perle de la Fontaine permet à tous vos Dinoz de pouvoir se régénerer chaque jour à la Fontaine de Jouvence."
+},
+"dinorpg/dinorpg.com/img/icons/collec_plume.gif": {
+"n": "Plume Sidérale",
+"d": "Cette plume, cadeau de quelqu'un venu de très loin, permet d'éditer la présentation de la fiche joueur."
+},
+"dinorpg/dinorpg.com/img/icons/collec_pmi.gif": {
+"n": "Petit Missionaire Illustré",
+"d": "Le Petit Missionnaire Illustré permet d'avoir accés à tout moment à la liste des missions effectuées et restant à faire pour vos Dinoz."
+},
+"dinorpg/dinorpg.com/img/icons/collec_pteroz.gif": {
+"n": "Trophée des Pteroz",
+"d": "Le Trophée des Pteroz récompense les joueurs ayant vaincu le Ptéroz étrange, et donne accès aux Pteroz parmi les Dinoz disponibles dans la Boutique."
+},
+"dinorpg/dinorpg.com/img/icons/collec_quetzu.gif": {
+"n": "Trophée des Quetzus",
+"d": "Le Trophée des Quetzus a été remis par Mandragore aux joueurs ayant vaincu l'Archidorogon Grizorg, il donne accès aux Quetzu parmi les Dinoz disponibles dans la Boutique."
+},
+"dinorpg/dinorpg.com/img/icons/collec_rocky.gif": {
+"n": "Trophée des Rockys",
+"d": "Le Trophée des Rockys récompense les joueurs ayant vaincu le Rocky endormi, et donne accès aux Rockys parmi les Dinoz disponibles dans la Boutique."
+},
+"dinorpg/dinorpg.com/img/icons/collec_taurus.gif": {
+"n": "Taurus le magnifique",
+"d": "Vous avez aidé Baobob à refouler le puissant Moueffe infernal Taurus dans les profondeurs du Monde Sombre. Vous n'êtes pas prêt de le revoir, votre courage commence déjà à traverser les frontières de Dinoland."
+},
+"dinorpg/dinorpg.com/img/icons/collec_tid1.gif": {
+"n": "Médaille zen",
+"d": "Félicitation pour avoir gagné le Tournoi Inter-Dojo ! La médaille zen récompense le meilleur Dojo existant à Dinoland, aucun maître Dinoz ne vous surpasse ! A vous la gloire, les flashs, le succès auprès des maîtres/maîtresses dinoz .... !!"
+},
+"dinorpg/dinorpg.com/img/icons/collec_tour.gif": {
+"n": "Tour de Dinoland",
+"d": "Ce maillot jaune vous récompense pour votre magnifique Tour de Dinoland ! Vous faites désormais partie des grands explorateurs de Dinoland."
+},
+"dinorpg/dinorpg.com/img/icons/collec_vener.gif": {
+"n": "L'oeil du Vénérable",
+"d": "L'Oeil du Vénérable est un objet extrêmement rare. Seuls les plus grands Guerriers peuvent l'obtenir ! On raconte qu'il aurait des propriétés magiques incroyablement puissantes..."
+},
+"dinorpg/dinorpg.com/img/icons/fx_lvlup1.gif": {
+"n": "1ère limite brisée",
+"d": "Vous avez fait évoluer vos dinoz jusqu'au niveau 60 !"
+},
+"dinorpg/dinorpg.com/img/icons/fx_lvlup2.gif": {
+"n": "2ème limite brisée",
+"d": "Vous avez fait évoluer vos dinoz jusqu'au niveau 70 !"
+},
+"dinorpg/dinorpg.com/img/icons/r_air.gif": {
+"n": "Spécialiste de l'air",
+"d": "Nombre de up réalisés sur l'élément air."
+},
+"dinorpg/dinorpg.com/img/icons/r_attack.gif": {
+"n": "Assaillant",
+"d": "Nombre d'attaques menées contre un château adverse."
+},
+"dinorpg/dinorpg.com/img/icons/r_barbare.gif": {
+"n": "Morts",
+"d": "Combien de fois êtes-vous mort au combat ?"
+},
+"dinorpg/dinorpg.com/img/icons/r_beauty.gif": {
+"n": "Plasticien",
+"d": "Nombre de titres de beautés remportés par les Dinoz du joueur."
+},
+"dinorpg/dinorpg.com/img/icons/r_bgum.gif": {
+"n": "La crême des maîtres Dinoz",
+"d": "Vous oeuvrez pour rendre le monde de Dinoland encore meilleur !"
+},
+"dinorpg/dinorpg.com/img/icons/r_comp.gif": {
+"n": "Energétiseur",
+"d": "Nombre d'actions d'énergétisation réalisées."
+},
+"dinorpg/dinorpg.com/img/icons/r_defense.gif": {
+"n": "Defenseur",
+"d": "Nombre de fois où vous avez défendu votre château."
+},
+"dinorpg/dinorpg.com/img/icons/r_digger.gif": {
+"n": "Casseur de pelles",
+"d": "Nombre de pelles cassées."
+},
+"dinorpg/dinorpg.com/img/icons/r_explor.gif": {
+"n": "Aventure",
+"d": "Quel type d'aventurier êtes-vous ?"
+},
+"dinorpg/dinorpg.com/img/icons/r_fire.gif": {
+"n": "Spécialiste du feu",
+"d": "Nombre de up réalisés sur l'élément feu."
+},
+"dinorpg/dinorpg.com/img/icons/r_fouille.gif": {
+"n": "Fouilleur",
+"d": "Nombre d'actions de fouilles réalisées."
+},
+"dinorpg/dinorpg.com/img/icons/r_gather.gif": {
+"n": "Cueilleur",
+"d": "Nombre d'actions de cueillette réalisées."
+},
+"dinorpg/dinorpg.com/img/icons/r_heal.gif": {
+"n": "Point de vie récupérés",
+"d": "Combien de pv avez vous regagné ?"
+},
+"dinorpg/dinorpg.com/img/icons/r_hunt.gif": {
+"n": "Chasseur",
+"d": "Nombre d'actions de chasses réalisées."
+},
+"dinorpg/dinorpg.com/img/icons/r_market.gif": {
+"n": "Vendeur",
+"d": "Nombre de ventes conclues au marché."
+},
+"dinorpg/dinorpg.com/img/icons/r_medbro.gif": {
+"n": "Médaille de bronze",
+"d": "Vous avez fini troisième ! C'est une très belle performance !"
+},
+"dinorpg/dinorpg.com/img/icons/r_medgol.gif": {
+"n": "Médaille d'or",
+"d": "Vous avez fini premier ! Félicitations !"
+},
+"dinorpg/dinorpg.com/img/icons/r_medsil.gif": {
+"n": "Médaille d'argent",
+"d": "Vous avez fini second ! Bravo !"
+},
+"dinorpg/dinorpg.com/img/icons/r_mercenaire.gif": {
+"n": "Vie communautaire",
+"d": "Nombre de clans dans lequel le joueur a été aperçu."
+},
+"dinorpg/dinorpg.com/img/icons/r_monster.gif": {
+"n": "Tueur de monstres",
+"d": "Nombre de monstres tués durant vos aventures."
+},
+"dinorpg/dinorpg.com/img/icons/r_peche.gif": {
+"n": "Pêcheur",
+"d": "Nombre d'actions de pêche réalisées."
+},
+"dinorpg/dinorpg.com/img/icons/r_plume.gif": {
+"n": "Eleveur",
+"d": "Nombre de jours de présence sur le site."
+},
+"dinorpg/dinorpg.com/img/icons/r_purse.gif": {
+"n": "Aventure",
+"d": "Nombre d'objet acquis en boutique"
+},
+"dinorpg/dinorpg.com/img/icons/r_thunder.gif": {
+"n": "Spécialiste de la foudre",
+"d": "Nombre de up réalisés sur l'élément foudre."
+},
+"dinorpg/dinorpg.com/img/icons/r_water.gif": {
+"n": "Spécialiste de l'eau",
+"d": "Nombre de up réalisés sur l'élément eau."
+},
+"dinorpg/dinorpg.com/img/icons/r_wood.gif": {
+"n": "Spécialiste du bois",
+"d": "Nombre de up réalisés sur l'élément bois."
+},
+"dinorpg/dinorpg.com/img/icons/small_attack.gif": {
+"n": "Challenger de Dinoz",
+"d": "Nombre de Dinoz vaincus durant les évènements"
+},
+"dinorpg/dinorpg.com/img/icons/small_lup_fix.gif": {
+"n": "Entraîneur",
+"d": "Nombre de level-up réalisés."
+},
+"fever/fever.muxxu.com/img/icons/EA_GrandBeta.gif": {
+"n": "GrandBeta",
+"d": "Grands bêtas de Fever !"
+},
+"fever/fever.muxxu.com/img/icons/ico.gif": {
+"n": "Victoire!",
+"d": "Blablablablabla"
+},
+"fever/fever.muxxu.com/img/icons/rec/bag.gif": {
+"n": "Objets trouvés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/bonus_0.gif": {
+"n": "Camembeurks avalés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/bonus_1.gif": {
+"n": "Vol-o-vent utilisés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/bonus_2.gif": {
+"n": "Burilames utilisés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/cart.gif": {
+"n": "Cartouches de FeverX",
+"d": "5 cartouches trouvées"
+},
+"fever/fever.muxxu.com/img/icons/rec/chest_0.gif": {
+"n": "Ouverture de coffres",
+"d": "10 coffres ouverts"
+},
+"fever/fever.muxxu.com/img/icons/rec/chest_1.gif": {
+"n": "Ouverture de coffres",
+"d": "60 coffres ouverts"
+},
+"fever/fever.muxxu.com/img/icons/rec/chest_2.gif": {
+"n": "Ouverture de coffres",
+"d": "600 coffres ouverts"
+},
+"fever/fever.muxxu.com/img/icons/rec/element_0.gif": {
+"n": "Fulgo utilisés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/element_1.gif": {
+"n": "Ignik utilisés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/element_2.gif": {
+"n": "Rasen utilisés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/ice_cube_0.gif": {
+"n": "Parties trouvées",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/ice_cube_1.gif": {
+"n": "Parties trouvées",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/island_1.gif": {
+"n": "Iles libérées",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_0.gif": {
+"n": "Cocktail",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_1.gif": {
+"n": "Grimoire",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_10.gif": {
+"n": "Prisme",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_11.gif": {
+"n": "FeverX",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_12.gif": {
+"n": "Parapluie",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_13.gif": {
+"n": "Dé",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_14.gif": {
+"n": "Moulin à vent",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_15.gif": {
+"n": "Glace chimique",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_16.gif": {
+"n": "Sablier",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_17.gif": {
+"n": "ChromaX",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_18.gif": {
+"n": "Bague magique",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_19.gif": {
+"n": "Fourchette enchantée",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_2.gif": {
+"n": "Chaussures",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_20.gif": {
+"n": "Fil d'ariane",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_3.gif": {
+"n": "Miroir",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_4.gif": {
+"n": "Trèfle",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_5.gif": {
+"n": "Poupée vaudou",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_6.gif": {
+"n": "Masque vaudou",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_7.gif": {
+"n": "Baguette",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_8.gif": {
+"n": "Lunettes",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/item_9.gif": {
+"n": "Radar",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_0.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_1.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_10.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_11.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_12.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_13.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_2.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_3.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_4.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_5.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_6.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_7.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_8.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/monster_9.gif": {
+"n": "Monstres vaincus",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/pheart.gif": {
+"n": "Ramassage de coeur",
+"d": "Obtenu un coeur supplémentaire !"
+},
+"fever/fever.muxxu.com/img/icons/rec/pousty_0.gif": {
+"n": "Archipels traversés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/pousty_1.gif": {
+"n": "Archipels traversés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/pousty_2.gif": {
+"n": "Archipels traversés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/pousty_3.gif": {
+"n": "Archipels traversés",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rainbow.gif": {
+"n": "Arcs-en-ciel",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_0.gif": {
+"n": "Rune Ini",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_1.gif": {
+"n": "Rune Sed",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_2.gif": {
+"n": "Rune Aarg",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_3.gif": {
+"n": "Rune Olh",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_4.gif": {
+"n": "Rune Al",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_5.gif": {
+"n": "Rune Laf",
+"d": ""
+},
+"fever/fever.muxxu.com/img/icons/rec/rune_6.gif": {
+"n": "Rune Hep",
+"d": ""
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_angry.gif": {
+"n": "hordes_hangry"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_arma.gif": {
+"n": "hordes_arma"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_arrow.gif": {
+"n": "hordes_fleche"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_bag.gif": {
+"n": "hordes_sac"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_ban.gif": {
+"n": "hordes_ban"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_basic.gif": {
+"n": "hordes_hab"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_blink.gif": {
+"n": "hordes_blink"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_bone.gif": {
+"n": "hordes_os"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_calim.gif": {
+"n": "hordes_calim"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_camp.gif": {
+"n": "hordes_camp"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_chat.gif": {
+"n": "hordes_chat"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_city_up.gif": {
+"n": "hordes_evo"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_collec.gif": {
+"n": "hordes_collec"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_death.gif": {
+"n": "hordes_mort"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_deco.gif": {
+"n": "hordes_deco"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_dig.gif": {
+"n": "hordes_dig"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_door.gif": {
+"n": "hordes_porte"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_drug.gif": {
+"n": "hordes_drogue"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_exas.gif": {
+"n": "hordes_hmm"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_exploration.gif": {
+"n": "hordes_explo"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_ghost.gif": {
+"n": "hordes_ame"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_ghoul.gif": {
+"n": "hordes_ghoul"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_guard.gif": {
+"n": "hordes_gard"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_heal.gif": {
+"n": "hordes_soin"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_home.gif": {
+"n": "hordes_home"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_horror.gif": {
+"n": "hordes_horreur"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_human.gif": {
+"n": "hordes_humain"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_hunter.gif": {
+"n": "hordes_ermit"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_iloveu.gif": {
+"n": "hordes_iloveu"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_lol.gif": {
+"n": "hordes_lol"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_middot.gif": {
+"n": "hordes_*"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_neutral.gif": {
+"n": "hordes_|"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_pa.gif": {
+"n": "hordes_pa"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_plan.gif": {
+"n": "hordes_plan"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_rage.gif": {
+"n": "hordes_grr"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_ranger.gif": {
+"n": "hordes_eclair"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_refine.gif": {
+"n": "hordes_atelier"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_sad.gif": {
+"n": "hordes_sad"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_shaman.gif": {
+"n": "hordes_chaman"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_sick.gif": {
+"n": "hordes_erk"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_sites.gif": {
+"n": "hordes_annu"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_sleep.gif": {
+"n": "hordes_zzz"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_smile.gif": {
+"n": "hordes_smile"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_socks.gif": {
+"n": "chaussette"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_surprise.gif": {
+"n": "hordes_surprise"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_tamer.gif": {
+"n": "hordes_bichon"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_tech.gif": {
+"n": "hordes_tech"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_warning.gif": {
+"n": "hordes_!!"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_water.gif": {
+"n": "hordes_eau"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_wink.gif": {
+"n": "hordes_wink"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_zhead.gif": {
+"n": "hordes_zhead"
+},
+"hordes/hordes.fr/gfx/forum/smiley/h_zombie.gif": {
+"n": "hordes_zombie"
+},
+"hordes/hordes.fr/gfx/forum/smiley/xmas.gif": {
+"n": "xmas"
+},
+"hordes/hordes.fr/gfx/icons/small_def.gif": {
+"n": "hordes_def"
+},
+"hordes/hordes.fr/gfx/loc/fr/small_pc.gif": {
+"n": "hordes_pc"
+},
+"hordes/hordes.fr/gfx/loc/fr/small_pm.gif": {
+"n": "hordes_pm"
+},
+"hordes/hordes.fr/img/icons/r_alcool.gif": {
+"n": "Alcools",
+"d": "Litres de substances alcoolisées artisanales que vous avez avalés."
+},
+"hordes/hordes.fr/img/icons/r_animal.gif": {
+"n": "Boucherie",
+"d": "Nombre d'animaux que vous avez exterminés (à la main, au mixer, au sani-broyeur...)."
+},
+"hordes/hordes.fr/img/icons/r_armag.gif": {
+"n": "Témoin de l'Armageddon",
+"d": "Marque rarissime réservée aux âmes qui ont vécu le grand Armageddon de l'univers de Hordes !"
+},
+"hordes/hordes.fr/img/icons/r_ban.gif": {
+"n": "Bannissements",
+"d": "Nombre d'exclusions définitives de la communauté."
+},
+"hordes/hordes.fr/img/icons/r_batgun.gif": {
+"n": "Super lance-piles",
+"d": "Nombre de puissants lance-piles que vous avez fabriqués."
+},
+"hordes/hordes.fr/img/icons/r_beta.gif": {
+"n": "Ancien bêta-testeur",
+"d": "Distinction rarissime réservée aux tout premiers citoyens de Hordes."
+},
+"hordes/hordes.fr/img/icons/r_bgum.gif": {
+"n": "Médailles communautaires",
+"d": "Récompenses obtenues dans le cadre d'animations communautaires."
+},
+"hordes/hordes.fr/img/icons/r_brep.gif": {
+"n": "Réparations de chantiers",
+"d": "points d'action investis dans les réparations sans fin des chantiers."
+},
+"hordes/hordes.fr/img/icons/r_broken.gif": {
+"n": "Maladresses",
+"d": "Nombre d'objets que vous avez cassés au cours de vos expériences maladroites."
+},
+"hordes/hordes.fr/img/icons/r_buildr.gif": {
+"n": "Chantiers",
+"d": "points d'action et/ou de chantier investis dans l'avancement d'un chantier en ville."
+},
+"hordes/hordes.fr/img/icons/r_camp.gif": {
+"n": "Campeur téméraire",
+"d": "Nombre de nuits passées dehors et auxquelles vous avez survécu."
+},
+"hordes/hordes.fr/img/icons/r_cannib.gif": {
+"n": "Cannibalisme",
+"d": "Nombre de repas à base de viande humaine..."
+},
+"hordes/hordes.fr/img/icons/r_cdh.gif": {
+"n": "Choc des héros",
+"d": "Récompense honorifique pour une participation au Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_cdhwin.gif": {
+"n": "Fouineur gagnant du CDH",
+"d": "Victoire en tant que Fouineur lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_cgarb.gif": {
+"n": "Sorteur",
+"d": "Nombre d'amis morts que vous avez tirés hors de la ville."
+},
+"hordes/hordes.fr/img/icons/r_chstxl.gif": {
+"n": "Chanceux",
+"d": "Nombre de gros coffres en métal que vous avez dégotés dans l'Outre-Monde."
+},
+"hordes/hordes.fr/img/icons/r_cmplst.gif": {
+"n": "Campeur de l'au-delà",
+"d": "Nombre de nuits survécues tandis que la ville était dévastée !"
+},
+"hordes/hordes.fr/img/icons/r_cobaye.gif": {
+"n": "Expérimentations",
+"d": "Drogues aux effets dangereux que vous avez avalées."
+},
+"hordes/hordes.fr/img/icons/r_collec.gif": {
+"n": "Collecteur d'âmes",
+"d": "Nombres d'âmes de citoyens décédés collectées dans l'outre-monde."
+},
+"hordes/hordes.fr/img/icons/r_comu.gif": {
+"n": "Organisation du Choc",
+"d": "Votre organisation sans faille lors du choc des héros a permis de créer un évènement dont on parlera encore longtemps !"
+},
+"hordes/hordes.fr/img/icons/r_comu2.gif": {
+"n": "Clash CEO",
+"d": "Awarded to the community organizers and developers involved at the cutting edge of the Clash of the Titans. Our community thanks you!"
+},
+"hordes/hordes.fr/img/icons/r_cooked.gif": {
+"n": "Cuisine exotique",
+"d": "Anciens amis que vous avez cuisinés au Cremato-cue."
+},
+"hordes/hordes.fr/img/icons/r_cookr.gif": {
+"n": "Bons p'tits plats",
+"d": "Délicieux mets que vous avez concoctés avec des ingrédients douteux."
+},
+"hordes/hordes.fr/img/icons/r_cott.gif": {
+"n": "Clash Titan",
+"d": "A very rare distinction, awarded only to the intrepid few who participated in the very first Clash of the Titans."
+},
+"hordes/hordes.fr/img/icons/r_cwater.gif": {
+"n": "Arroseur",
+"d": "Cérémonies d'arrosage pratiquées sur des cadavres de citoyens."
+},
+"hordes/hordes.fr/img/icons/r_dcity.gif": {
+"n": "Morts dans votre lit",
+"d": "Mère grand, comme vous avez de grandes dents... GROAR !"
+},
+"hordes/hordes.fr/img/icons/r_ddrug.gif": {
+"n": "Morts par Manque",
+"d": "Nuits que vous n'avez pas passées, par manque de drogue."
+},
+"hordes/hordes.fr/img/icons/r_deco.gif": {
+"n": "Décoration",
+"d": "Nombre de pointss de décoration que vous avez pris la peine d'ajouter à votre habitat."
+},
+"hordes/hordes.fr/img/icons/r_defwin.gif": {
+"n": "Gardiens : Champion du Choc des héros",
+"d": "Victoire en tant que Gardien lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_derwin.gif": {
+"n": "Mort Ultime du Choc",
+"d": "Distinction du plus grand héros ayant survécu le plus longtemps lors du choc des héros, vous faîtes désormais parti de la légende de l'outre-monde !"
+},
+"hordes/hordes.fr/img/icons/r_dhang.gif": {
+"n": "Pendaisons",
+"d": "Nombre de villes au cours desquelles on ne pouvait plus vous supporter."
+},
+"hordes/hordes.fr/img/icons/r_digger.gif": {
+"n": "Déblaiement",
+"d": "points d'action investis dans le déblaiement d'un bâtiment dans l'Outre-Monde."
+},
+"hordes/hordes.fr/img/icons/r_dinfec.gif": {
+"n": "Morts par Infection",
+"d": "Nombre d'extinctions des suites d'une infection virulente."
+},
+"hordes/hordes.fr/img/icons/r_dnucl.gif": {
+"n": "Morts par l'atome",
+"d": "Nombre d'existences vaporisées par la toute puissance de l'atome."
+},
+"hordes/hordes.fr/img/icons/r_door.gif": {
+"n": "Ouverture de porte",
+"d": "Nombre de portes dévérouillées par vos soins dans les ruines."
+},
+"hordes/hordes.fr/img/icons/r_doutsd.gif": {
+"n": "Nuits dans le désert",
+"d": "Petites promenades dehors dont vous n'êtes jamais revenu(e)."
+},
+"hordes/hordes.fr/img/icons/r_drgmkr.gif": {
+"n": "Laborantin",
+"d": "Cachets de Twinoïd produits dans votre Laboratoire personnel."
+},
+"hordes/hordes.fr/img/icons/r_drug.gif": {
+"n": "Drogues",
+"d": "Nombre de petits cachets rigolos que vous avez avalés (ou placés ailleurs...)."
+},
+"hordes/hordes.fr/img/icons/r_dwater.gif": {
+"n": "Morts par Déshydratation",
+"d": "Nombre de morts par déshydratation terminale. Oui oui, l'eau, c'est important."
+},
+"hordes/hordes.fr/img/icons/r_ebcrow.gif": {
+"n": "Merveille : Statue du Corbeau",
+"d": "Le Corbeau est bon, le Corbeau est bienfaisant. [édité par Corbilla Fortuna]"
+},
+"hordes/hordes.fr/img/icons/r_ebcstl.gif": {
+"n": "Merveille : Château de sable",
+"d": "Vous avez vraiment construit ça ?"
+},
+"hordes/hordes.fr/img/icons/r_ebgros.gif": {
+"n": "Merveille : Roue de Grostas",
+"d": "Regardez, on voit les zombies de là haut !"
+},
+"hordes/hordes.fr/img/icons/r_ebpmv.gif": {
+"n": "Merveille : PMV géant",
+"d": "Gloire au PMV géant !"
+},
+"hordes/hordes.fr/img/icons/r_ebuild.gif": {
+"n": "Construction de Merveilles",
+"d": "Nombre de Merveilles que vous avez réussi à construire."
+},
+"hordes/hordes.fr/img/icons/r_ermwin.gif": {
+"n": "Ermite : Champion du Choc des héros",
+"d": "Victoire en tant qu'Ermite lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_explo2.gif": {
+"n": "Explorations très lointaines",
+"d": "Nombre de bâtiments dans des zones éloignées que vous avez explorés."
+},
+"hordes/hordes.fr/img/icons/r_explor.gif": {
+"n": "Explorations avancées",
+"d": "Nombre de bâtiments dans des zones éloignées que vous avez explorés."
+},
+"hordes/hordes.fr/img/icons/r_fjv.gif": {
+"n": "Chair à canon du FJV'08",
+"d": "Le porteur de cette marque a participé à la grande chasse organisée au Festival du Jeu Vidéo 2008."
+},
+"hordes/hordes.fr/img/icons/r_fjv2.gif": {
+"n": "Festival du Jeu Vidéo 2010",
+"d": "Vous étiez présent(e) au Festival du Jeu Vidéo à Paris en 2010 : merci !"
+},
+"hordes/hordes.fr/img/icons/r_fjvani.gif": {
+"n": "Traqueur de geeks",
+"d": "Marque rarissime réservée aux animateurs présents au stand Motion Twin du Festival du Jeu Vidéo 2008 à Paris !"
+},
+"hordes/hordes.fr/img/icons/r_forum.gif": {
+"n": "Messages",
+"d": "Quantité de messages utiles (ou pas) que vous avez laissés sur le forum de ville."
+},
+"hordes/hordes.fr/img/icons/r_ginfec.gif": {
+"n": "Témoin de la Grande Contamination",
+"d": "Marque rarissime réservée aux âmes qui ont vécu la Grande Contamination Hordienne !"
+},
+"hordes/hordes.fr/img/icons/r_goodg.gif": {
+"n": "Good Guy",
+"d": "Vous faites parti des joueurs les plus intègres de Hordes, le fair-play, plus qu'un principe, c'est votre état d'esprit."
+},
+"hordes/hordes.fr/img/icons/r_guard.gif": {
+"n": "Veilleur",
+"d": "Nombre de nuits survécues en tant que Veilleur."
+},
+"hordes/hordes.fr/img/icons/r_guide.gif": {
+"n": "Guide Spirituel",
+"d": "Jours passés en tant que guide pour les noobs en Région non éloignée."
+},
+"hordes/hordes.fr/img/icons/r_hbuild.gif": {
+"n": "Travaux chez soi",
+"d": "Nombre de petits travaux effectués dans votre maison."
+},
+"hordes/hordes.fr/img/icons/r_heroac.gif": {
+"n": "Actions héroïques",
+"d": "Nombre de choses vraiment hors du commun que vous avez faites."
+},
+"hordes/hordes.fr/img/icons/r_homeup.gif": {
+"n": "Améliorations de maison",
+"d": "Nombre d'améliorations générales apportées à votre maison."
+},
+"hordes/hordes.fr/img/icons/r_jcolle.gif": {
+"n": "Métier Fouineur",
+"d": "Jours passés à gratter le sol en tant que Fouineur."
+},
+"hordes/hordes.fr/img/icons/r_jermit.gif": {
+"n": "Métier Ermite",
+"d": "Jours passés à manger n'importe quoi en tant qu'Ermite."
+},
+"hordes/hordes.fr/img/icons/r_jguard.gif": {
+"n": "Métier Gardien",
+"d": "Jours passés avec votre bouclier en tant que Gardien."
+},
+"hordes/hordes.fr/img/icons/r_jrangr.gif": {
+"n": "Métier Éclaireur",
+"d": "Jours passés dans les ombres en tant qu'Éclaireur."
+},
+"hordes/hordes.fr/img/icons/r_jsham.gif": {
+"n": "Métier Chaman",
+"d": "Jours passés à trafiquer l'âme des morts."
+},
+"hordes/hordes.fr/img/icons/r_jtamer.gif": {
+"n": "Métier Apprivoiseur",
+"d": "Jours passés à torturer des bichons maltais."
+},
+"hordes/hordes.fr/img/icons/r_jtech.gif": {
+"n": "Métier Technicien",
+"d": "Jours passés à jouer avec des outils pointus."
+},
+"hordes/hordes.fr/img/icons/r_killz.gif": {
+"n": "Zombies éliminés",
+"d": "Total de créatures mort-vivantes que vous avez renvoyées sous terre par n'importe quel moyen."
+},
+"hordes/hordes.fr/img/icons/r_kohlmb.gif": {
+"n": "Citoyen Koh-Lambdais",
+"d": "Ce citoyen était présent lors de la Réunification (dernier round) du Koh-Lambda !"
+},
+"hordes/hordes.fr/img/icons/r_lepre.gif": {
+"n": "Le Père Noël est une ordure",
+"d": "Nombre de cadeaux volés à vos amis."
+},
+"hordes/hordes.fr/img/icons/r_maso.gif": {
+"n": "Masochisme",
+"d": "Moments de bonheur dans la souffrance la plus totale."
+},
+"hordes/hordes.fr/img/icons/r_mystic.gif": {
+"n": "Mystisisme",
+"d": "Nombre d'âmes que votre ville a pu recycler en chantier."
+},
+"hordes/hordes.fr/img/icons/r_nodrug.gif": {
+"n": "Clean",
+"d": "Capacité à rester Clair(e) (aucune drogue consommée) au cours de toute une vie."
+},
+"hordes/hordes.fr/img/icons/r_pande.gif": {
+"n": "Survivant de l'enfer du Pandémonium !",
+"d": "Vous êtes vraiment chez vous dans le mode Pandémonium !"
+},
+"hordes/hordes.fr/img/icons/r_paques.gif": {
+"n": "Crucifixion",
+"d": "Réjouissez vous, vous n'aurez pas eu à marcher."
+},
+"hordes/hordes.fr/img/icons/r_plundr.gif": {
+"n": "Pillages de maison",
+"d": "Objets arrachés au corps encore chaud de vos anciens amis."
+},
+"hordes/hordes.fr/img/icons/r_ptame.gif": {
+"n": "Valeur de l'âme",
+"d": "Nombres de points d'âme que vous avez obtenu au cours de vos incarnations."
+},
+"hordes/hordes.fr/img/icons/r_refine.gif": {
+"n": "Artisanat",
+"d": "Nombre de petits objets bricolés ou démolis à l'atelier."
+},
+"hordes/hordes.fr/img/icons/r_repair.gif": {
+"n": "Réparations",
+"d": "Objets cassés que vous avez remis en état de marche."
+},
+"hordes/hordes.fr/img/icons/r_rngwin.gif": {
+"n": "Eclaireurs : Champion du Choc des héros",
+"d": "Victoire en tant qu'Eclaireur lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_rp.gif": {
+"n": "Rôliste",
+"d": "Documents et autres découvertes 'roleplay'."
+},
+"hordes/hordes.fr/img/icons/r_rrefer.gif": {
+"n": "Riche gourou",
+"d": "Nombre de nouveaux citoyens que vous avez convaincu de mourir ET de payer pour ça."
+},
+"hordes/hordes.fr/img/icons/r_ruine.gif": {
+"n": "Exploration de ruine",
+"d": "Nombre de fois où vous avez osé pénétrer dans une ruine abandonnée."
+},
+"hordes/hordes.fr/img/icons/r_sandb.gif": {
+"n": "Boules de sable !",
+"d": "Nombre de boules de sable envoyées au visage d'autres joueurs."
+},
+"hordes/hordes.fr/img/icons/r_santac.gif": {
+"n": "Le Père Noël est une ordure",
+"d": "Nombre de cadeaux volés à vos amis."
+},
+"hordes/hordes.fr/img/icons/r_share.gif": {
+"n": "Générosité",
+"d": "Nombre de jours de mode héros que vous avez offert à un autre citoyen dans le besoin."
+},
+"hordes/hordes.fr/img/icons/r_shawin.gif": {
+"n": "Chaman : Champion du Choc des héros",
+"d": "Victoire en tant que Chaman lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_solban.gif": {
+"n": "Banni émancipé",
+"d": "Nombre d'objets de fortune confectionnés à partir de débris trouvés dans les poubelles de la ville. Il faut être banni(e) pour recevoir cette distinction."
+},
+"hordes/hordes.fr/img/icons/r_suhard.gif": {
+"n": "Mort Ultime du Pandémonium !",
+"d": "Vous êtes le ou la dernière à mourir au cours d'une ville du Pandémonium !"
+},
+"hordes/hordes.fr/img/icons/r_surgrp.gif": {
+"n": "Dernière ligne",
+"d": "Vous faites partie des derniers à avoir vu les Hordes déferler sur la ville... "
+},
+"hordes/hordes.fr/img/icons/r_surlst.gif": {
+"n": "Mort Ultime !",
+"d": "Vous êtes le ou la dernière à mourir ! Très peu de citoyens ont réalisé cet exploit !"
+},
+"hordes/hordes.fr/img/icons/r_tamwin.gif": {
+"n": "Apprivoiseurs : Champion du Choc des héros",
+"d": "Victoire en tant qu'Apprivoiseur lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_tecwin.gif": {
+"n": "Technicien : Champion du Choc des héros",
+"d": "Victoire en tant que Technicien lors du Choc des Héros !"
+},
+"hordes/hordes.fr/img/icons/r_theft.gif": {
+"n": "Larcins",
+"d": "Nombre d'objets volés chez vos voisins (en vie)."
+},
+"hordes/hordes.fr/img/icons/r_tronco.gif": {
+"n": "Tronçonneuses",
+"d": "Nombre de tronçonneuses que vous avez assemblées."
+},
+"hordes/hordes.fr/img/icons/r_ufc.gif": {
+"n": "UFC",
+"d": "Récompense honorifique pour une participation à l'UFC !"
+},
+"hordes/hordes.fr/img/icons/r_watgun.gif": {
+"n": "Canons à eau",
+"d": "Nombre de gros jouets à base d'eau que vous avez fabriqués."
+},
+"hordes/hordes.fr/img/icons/r_winbas.gif": {
+"n": "Ville classée",
+"d": "Nombre de villes présentes dans le classement top 15 d'une saison précédente."
+},
+"hordes/hordes.fr/img/icons/r_winthi.gif": {
+"n": "Ville participante",
+"d": "Nombre de villes présentes dans le classement top 35 d'une saison précédente."
+},
+"hordes/hordes.fr/img/icons/r_wintop.gif": {
+"n": "Ville légendaire !",
+"d": "Nombre de villes arrivées en première place du classement d'une saison précédente."
+},
+"hordes/hordes.fr/img/icons/r_wondr2.gif": {
+"n": "Projets absurdes",
+"d": "Nombre de projets vraiment absurdes achevés de votre vivant."
+},
+"hordes/hordes.fr/img/icons/r_wondrs.gif": {
+"n": "Projets insensés",
+"d": "Nombre de projets insensés achevés de votre vivant."
+},
+"hordes/hordes.fr/img/icons/r_wound.gif": {
+"n": "Blessures",
+"d": "Nombre de mutilations ou démembrements qui ne vous ont pas coûté la vie."
+},
+"hordes/hordes.fr/img/icons/r_wrestl.gif": {
+"n": "Combats désespérés",
+"d": "Zombies éliminés de vos propres mains, sans arme ni capacité spéciale. Wahou."
+},
+"hordes/hordes.fr/img/icons/r_wufc.gif": {
+"n": "Champion de l'UFC",
+"d": "Victoire lors de l'UFC !"
+},
+"intrusion/intrusion.muxxu.com/img/icons/admin.png": {
+"n": "Astucieux",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/av.png": {
+"n": "Haine des anti-virus",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/calim.png": {
+"n": "Kikavolémacébé ?",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/guard.png": {
+"n": "Saboteur",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ico.gif": {
+"n": "Victoire!",
+"d": "Blablablablabla"
+},
+"intrusion/intrusion.muxxu.com/img/icons/id.png": {
+"n": "Clients satisfaits",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_cool.png": {
+"n": "Classé au Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_eek.png": {
+"n": "Classé au Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_happy.png": {
+"n": "Classé au Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_huh.png": {
+"n": "Classé au Challenge Or",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_nooo.png": {
+"n": "Classé au Challenge Or",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_pff.png": {
+"n": "Classé au Challenge Or",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_sad.png": {
+"n": "Classé au Challenge Argent",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_smile.png": {
+"n": "Classé au Challenge Argent",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_wink.png": {
+"n": "Classé au Challenge Argent",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_wink2.png": {
+"n": "Classé au Challenge Argent",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/ismiley_yeah.png": {
+"n": "Classé au Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/lead1.png": {
+"n": "Leader du Challenge Argent",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/lead2.png": {
+"n": "Leader du Challenge Or",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/lead3.png": {
+"n": "Leader du Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/lead31.png": {
+"n": "Leader du Challenge Platine",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/mana.png": {
+"n": "Mana mana ! Pampam palala.",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/money.png": {
+"n": "Premier contrat",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/pack.png": {
+"n": "Collection de PACKs",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/screen.png": {
+"n": "Fouineur",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/screen@20130719.png": {
+"n": "Fouineur",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/storage.png": {
+"n": "Extracteur de fichiers",
+"d": ""
+},
+"intrusion/intrusion.muxxu.com/img/icons/uc.png": {
+"n": "Corrupteur",
+"d": ""
+},
+"kadokado/kadokado.com/gfx/smileys/atksmall.gif": {
+"n": "kk_atk"
+},
+"kadokado/kadokado.com/gfx/smileys/bookmarked.gif": {
+"n": "kk_like"
+},
+"kadokado/kadokado.com/gfx/smileys/defsmall.gif": {
+"n": "kk_def"
+},
+"kadokado/kadokado.com/gfx/smileys/ggem.gif": {
+"n": "kk_gemme_verte"
+},
+"kadokado/kadokado.com/gfx/smileys/greenStar.gif": {
+"n": "kk_etoile_verte"
+},
+"kadokado/kadokado.com/gfx/smileys/noStar.gif": {
+"n": "kk_no_star"
+},
+"kadokado/kadokado.com/gfx/smileys/orangeStar.gif": {
+"n": "kk_etoile_orange"
+},
+"kadokado/kadokado.com/gfx/smileys/redStar.gif": {
+"n": "kk_etoile_rouge"
+},
+"kadokado/kadokado.com/gfx/smileys/rgem.gif": {
+"n": "kk_gemme_orange"
+},
+"kadokado/kadokado.com/gfx/smileys/sRankDown.gif": {
+"n": "kk_classement_down"
+},
+"kadokado/kadokado.com/gfx/smileys/sRankUp.gif": {
+"n": "kk_classement_up"
+},
+"kadokado/kadokado.com/gfx/smileys/scoresmall.gif": {
+"n": "kk_score"
+},
+"kadokado/kadokado.com/gfx/smileys/sgame.gif": {
+"n": "kk_game"
+},
+"kadokado/kadokado.com/gfx/smileys/skpoint.gif": {
+"n": "kk_points_kado"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_0.gif": {
+"n": "kk_level0"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_1.gif": {
+"n": "kk_level1"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_2.gif": {
+"n": "kk_level2"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_3.gif": {
+"n": "kk_level3"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_4.gif": {
+"n": "kk_level4"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_5.gif": {
+"n": "kk_level5"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_6.gif": {
+"n": "kk_level6"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_7.gif": {
+"n": "kk_level7"
+},
+"kadokado/kadokado.com/gfx/smileys/small_level_8.gif": {
+"n": "kk_level8"
+},
+"kadokado/kadokado.com/gfx/smileys/there.gif": {
+"n": "kk_there"
+},
+"kadokado/kadokado.com/gfx/smileys/unbookmarked.gif": {
+"n": "kk_dislike"
+},
+"kadokado/kadokado.com/gfx/smileys/user_f.gif": {
+"n": "kk_lili"
+},
+"kadokado/kadokado.com/gfx/smileys/user_m.gif": {
+"n": "kk_kanji"
+},
+"kadokado/kadokado.com/gfx/smileys/user_u.gif": {
+"n": "kk_piou"
+},
+"kadokado/kadokado.com/img/icons/ach_clanAttack.gif": {
+"n": "Attaques de clan",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_clanDefense.gif": {
+"n": "Défenses de clan",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_createdClan.gif": {
+"n": "Fondateur de clan",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_joinedClan.gif": {
+"n": "Membre d'un clan",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_missionSteps.gif": {
+"n": "Etapes de mission",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_unlockedGames.gif": {
+"n": "Jeux débloqués",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_wing.gif": {
+"n": "Aile de piouz",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/ach_wonGift.gif": {
+"n": "Gagnant de cheque(s) Kado",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/aqua.gif": {
+"n": "Icône Aqua Splash",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/atl.gif": {
+"n": "Icône Atlanteine",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/bact.gif": {
+"n": "Icône Bactery",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/beer.gif": {
+"n": "Icône Bière",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/builder.gif": {
+"n": "Icône Piou builder",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/cafe.gif": {
+"n": "Icône Café",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/cola.gif": {
+"n": "Icône Cola",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/cook.gif": {
+"n": "Icône Cooking Lili",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/icet.gif": {
+"n": "Icône Ice tea",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/inter.gif": {
+"n": "Icône Interwheel",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/iron.gif": {
+"n": "Icône Iron Chouquette",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/item_present.png": {
+"n": "Icône cadeau",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/kanj.gif": {
+"n": "Icône Kanji",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/kanji2.gif": {
+"n": "Icône Kanji 2",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/lili2.gif": {
+"n": "Icône Lili",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/orange.gif": {
+"n": "Icône Orange",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/pioucute.gif": {
+"n": "Icône Piou cute",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/piousad.gif": {
+"n": "Icône Piou sad",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/redcow.gif": {
+"n": "Icône Redcow",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/shy.gif": {
+"n": "Icône Piou shy",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/small_chrono.gif": {
+"n": "Icône Chrono",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/small_fav.gif": {
+"n": "Icône Amour en or",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/smile_1.gif": {
+"n": "Icône Piou smile",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/snow_cool.gif": {
+"n": "Icône Snow cool",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/snow_hu.gif": {
+"n": "Icône Snow hu",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/snow_yeah.gif": {
+"n": "Icône Snow yeah",
+"d": ""
+},
+"kadokado/kadokado.com/img/icons/zap.gif": {
+"n": "Icône Zipzap",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/l_emperor.png": {
+"n": "Empereur",
+"d": "Obtenu le titre d'Empereur !"
+},
+"kingdom/kingdom.muxxu.com/img/icons/l_king.png": {
+"n": "Roi",
+"d": "Obtenu le titre de Roi !"
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_food.gif": {
+"n": "Gaspillage de Nourriture",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_gold.gif": {
+"n": "Gaspillage d'Or",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_horse.gif": {
+"n": "Eleveur Débutant",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_lin.gif": {
+"n": "Tisseur Débutant",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_metal.gif": {
+"n": "Mineur Débutant",
+"d": ""
+},
+"kingdom/kingdom.muxxu.com/img/icons/small/res_wood.gif": {
+"n": "Gaspillage de Bois",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/bouee.png": {
+"n": "Morts par noyade",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/decouverte1.png": {
+"n": "Kubes découverts",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/decouverte2.png": {
+"n": "Kubes découverts",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/home.gif": {
+"n": "Téléportations",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/locked.gif": {
+"n": "Jours de location",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/map1.png": {
+"n": "Zones Découvertes",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/map2.png": {
+"n": "Zones Découvertes",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/map3.png": {
+"n": "Zones Découvertes",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/photo.gif": {
+"n": "Photos Enregistrées",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/play.gif": {
+"n": "Coffres Ouverts",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/pose1.png": {
+"n": "Kube pris/posés",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/pose2.png": {
+"n": "Kube pris/posés",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/pose3.png": {
+"n": "Kube pris/posés",
+"d": ""
+},
+"kube/kube.muxxu.com/img/icons/unlocked.gif": {
+"n": "Mégakubes transmutés",
+"d": ""
+},
+"labrute/labrute.muxxu.com/img/icons/oreille.gif": {
+"n": "Oreilles Coupées",
+"d": ""
+},
+"labrute/labrute.muxxu.com/img/icons/oreille_or.gif": {
+"n": "Oreilles Coupées",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/a0.png": {
+"n": "Grand Chelem",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/a1.png": {
+"n": "Petit Chelem",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/a2.png": {
+"n": "Parties Jouées",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/alone.png": {
+"n": "Seul contre Tous",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/bronze.png": {
+"n": "Victoires",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/gold.png": {
+"n": "Victoires",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/leader.png": {
+"n": "Mégunanimité",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/mdr.png": {
+"n": "Rire général",
+"d": ""
+},
+"majority/majority.muxxu.com/img/icons/sheep.png": {
+"n": "Grand Chelem",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/10e15.gif": {
+"n": "Balle Jaune Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/1748a.gif": {
+"n": "Balle Rouge",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/2177c.gif": {
+"n": "Bumper Classique",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/22897.gif": {
+"n": "Ecaille Eau",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/2c118.gif": {
+"n": "Symbole Feu",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/2d5a0.gif": {
+"n": "Balle Jaune Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3392c.gif": {
+"n": "Ecaille Air",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/36692.gif": {
+"n": "Balle Metal Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/37028.gif": {
+"n": "Ecaille Feu",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/37cb2.gif": {
+"n": "Balle Jaune",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3a578.gif": {
+"n": "Balle Rouge Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3cacf.gif": {
+"n": "Balle Rouge Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3d359.gif": {
+"n": "Balle Orange",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3d7d6.gif": {
+"n": "Balle Metal Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/3f7d9.gif": {
+"n": "Balle Violette Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/417db.gif": {
+"n": "Balle Bleue Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/46b34.gif": {
+"n": "Balle Verte Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/47250.gif": {
+"n": "Symbole Air",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/50c10.gif": {
+"n": "Balle Bleue Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/5cf7e.gif": {
+"n": "Balle Bleue",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/5da73.gif": {
+"n": "Symbole Terre",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/6072e.gif": {
+"n": "Balle a Facettes",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/618c78.gif": {
+"n": "Balle Violette",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/6b072.gif": {
+"n": "Balle Verte",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/738a6.gif": {
+"n": "Ecaille Terre",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/7f8c9.gif": {
+"n": "Balle Orange Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/84547.gif": {
+"n": "Oeil du Poulpe",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/9232a.gif": {
+"n": "Balle Verte Or",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/99502.gif": {
+"n": "Balle Violette Argent",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/9a97b.gif": {
+"n": "Symbole Eau",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/9e3f8.gif": {
+"n": "Bumper Mortel",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/a1a82.gif": {
+"n": "Bumper Magnetique",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/adfc0.gif": {
+"n": "Masque de TourneBoule",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/b703b.gif": {
+"n": "Bumper Invisible",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/c2a9e.gif": {
+"n": "Balle Metal",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/e0f57.gif": {
+"n": "Bumper Temps",
+"d": ""
+},
+"motionball2/mb2.muxxu.com/img/icons/e6bbe.gif": {
+"n": "Balle Orange Or",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/5pillar.png": {
+"n": "5ème Colonne",
+"d": "Bases rebelles contactées par vos soins."
+},
+"mush/mush.vg/img/icons/ui/andie.png": {
+"n": "Nombre de cycles passés à vénérer la fédération.",
+"d": "Vous avez vécu dans la peau d'un pion de la fédération, il serait temps de changer de bord !"
+},
+"mush/mush.vg/img/icons/ui/artefact.png": {
+"n": "Artefacts collectés",
+"d": "Artefacts collectés en expédition tout au long de votre carrière."
+},
+"mush/mush.vg/img/icons/ui/awake.png": {
+"n": "Jours sans s'endormir",
+"d": "Nombre de voyages que vous avez effectués sans jamais vous endormir. Ce trophée n'est accordé que si vous survivez au delà du jour 6."
+},
+"mush/mush.vg/img/icons/ui/beta.png": {
+"n": "Pionnier de Xyloph",
+"d": "Titre uniquement décerné aux beta-testeurs de Mush."
+},
+"mush/mush.vg/img/icons/ui/blitz_cycle.png": {
+"n": "Champignon acidulé",
+"d": "Je suis rapide. 1 gagnant, 16 perdants. Rapide"
+},
+"mush/mush.vg/img/icons/ui/book.png": {
+"n": "Apprentissage Achevé",
+"d": "Nombre de fois où vous avez accompli le mode Apprentissage."
+},
+"mush/mush.vg/img/icons/ui/butcher.png": {
+"n": "Boucher",
+"d": "Actes de chirurgie ratés"
+},
+"mush/mush.vg/img/icons/ui/calendar.png": {
+"n": "Voyage Le Plus Long",
+"d": "Durée en jours de votre plus long voyage à bord du Daedalus."
+},
+"mush/mush.vg/img/icons/ui/camera.png": {
+"n": "Télégénie",
+"d": "Caméras installées"
+},
+"mush/mush.vg/img/icons/ui/casio.png": {
+"n": "mush_time"
+},
+"mush/mush.vg/img/icons/ui/cat.png": {
+"n": "mush_cat"
+},
+"mush/mush.vg/img/icons/ui/chao.png": {
+"n": "Nombre de cycles passés à dégommer des trucs",
+"d": "Vous avez été dans la peau d'un franc-tireur de l'espace, vous avez encore la gachette facile ?"
+},
+"mush/mush.vg/img/icons/ui/chun.png": {
+"n": "Nombre de cycles passés à se faire préléver des échantillons sanguins",
+"d": "Vous avez vécu dans la peau du cobaye humain le plus prisé ces derniers temps, pas le genre de célébrité dont vous réviez !"
+},
+"mush/mush.vg/img/icons/ui/chun_battle.png": {
+"n": "Chun Ripley",
+"d": "Vous avez survécu à une bataille fongique en étant Chun !"
+},
+"mush/mush.vg/img/icons/ui/coffee.png": {
+"n": "Un café pour la 16 !",
+"d": "Cafés avalés"
+},
+"mush/mush.vg/img/icons/ui/coffeeplus.png": {
+"n": "Squatteur De Cafetière",
+"d": "Nombre de cafés retirés en machine."
+},
+"mush/mush.vg/img/icons/ui/collection.png": {
+"n": "Spécialiste en artefacts",
+"d": "Nombre maximal d'artefacts différents collectés en expédition par votre équipage au cours d'une seule partie."
+},
+"mush/mush.vg/img/icons/ui/conceptor.png": {
+"n": "Equipe Technique",
+"d": "Nombre maximal de Projets jamais développés par un de vos équipages."
+},
+"mush/mush.vg/img/icons/ui/day10.png": {
+"n": "Jour 10 Atteint",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/day15.png": {
+"n": "Jour 15 Atteint",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/day20.png": {
+"n": "Jour 20 Atteint",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/day30.png": {
+"n": "Jour 30 Atteint",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/day5.png": {
+"n": "Jour 5 Atteint",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/dead.png": {
+"n": "mush_dead"
+},
+"mush/mush.vg/img/icons/ui/demoralized2.png": {
+"n": "mush_pills"
+},
+"mush/mush.vg/img/icons/ui/derek.png": {
+"n": "Nombre de cycles passés à draguer à tout va.",
+"d": "Vous avez vécu dans la peau d'un super héros intergalactique auto-proclamé, ceux qui se moque de vous s'en souviendront un jour !"
+},
+"mush/mush.vg/img/icons/ui/discrete.png": {
+"n": "mush_chut"
+},
+"mush/mush.vg/img/icons/ui/door.png": {
+"n": "Portes réparées",
+"d": "Portes que vous avez amoureusement réparées."
+},
+"mush/mush.vg/img/icons/ui/drugs.png": {
+"n": "Laissez manger les petits cachets !",
+"d": "Gourmandises avalées"
+},
+"mush/mush.vg/img/icons/ui/eden1.png": {
+"n": "Eden, terre promise",
+"d": "Titre réservé aux survivants du Daedalus ayant atteint Eden, la terre promise."
+},
+"mush/mush.vg/img/icons/ui/eden2.png": {
+"n": "Eden, terre contaminée",
+"d": "Titre réservé aux Mush ayant infesté Eden, la terre contaminée !"
+},
+"mush/mush.vg/img/icons/ui/eleesha.png": {
+"n": "Nombre de cycles passés à coiffer sa touffe.",
+"d": "Vous avez arpenté les couloirs du Daedalus sur le rythme du disco-pop, dommage que ce costume manque de paillette..."
+},
+"mush/mush.vg/img/icons/ui/ep1.png": {
+"n": "Mush Episode 1",
+"d": "Vous avez arpenté le Daedalus durant le premier épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/ep2.png": {
+"n": "Mush Episode 2",
+"d": "Vous avez arpenté le Daedalus durant le deuxième épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/ep3.png": {
+"n": "Mush Episode 3",
+"d": "Vous avez arpenté le Daedalus durant le troisième épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/ep4.png": {
+"n": "Mush Episode 4",
+"d": "Vous avez arpenté le Daedalus durant le quatrième épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/ep5.png": {
+"n": "Mush Episode 5",
+"d": "Vous avez erré sur le Daedalus durant le cinquième épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/ep6.png": {
+"n": "Mush Episode 6",
+"d": "Vous avez erré sur le Daedalus durant le sixième épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/escal.png": {
+"n": "Chirurgien",
+"d": "Actes de chirurgie réussies"
+},
+"mush/mush.vg/img/icons/ui/extinguisher.png": {
+"n": "Extinction d'Incendies",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/fast_cycle.png": {
+"n": "Champignon précoce",
+"d": "Vite fait, bien fait, emballé c'est pesé."
+},
+"mush/mush.vg/img/icons/ui/fav.png": {
+"n": "Dernier survivant",
+"d": "Vous avez tenu bon jusqu'à la fin. Vous faites partie de l'Histoire !"
+},
+"mush/mush.vg/img/icons/ui/finola.png": {
+"n": "Nombre de cycles passés à scruter l'infiniment petit",
+"d": "Vous avez été dans la peau d'une scientifique de renom, vous ne diriez pas non pour un petit prélévement de plus ?"
+},
+"mush/mush.vg/img/icons/ui/fire.png": {
+"n": "mush_fire"
+},
+"mush/mush.vg/img/icons/ui/food_frozen.png": {
+"n": "Aliments Congelés avalés",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/frieda.png": {
+"n": "Nombre de cycles gagnés à lire des cartes",
+"d": "Vous avez été dans la peau de la navigatrice du Daedalus, alors... comment on se sent, désorienté ?"
+},
+"mush/mush.vg/img/icons/ui/fuel.png": {
+"n": "mush_fuel"
+},
+"mush/mush.vg/img/icons/ui/fungal_battle.png": {
+"n": "Survivant Fongique",
+"d": "Vous avez triomphé lors d'une bataille fongique."
+},
+"mush/mush.vg/img/icons/ui/gioele.png": {
+"n": "Nombre de cycles passés à compter ses billets",
+"d": "Etre milliardaire, c'est le rêve de tout homme sur terre... Mais dans l'espace, et avec un Mush à bord..."
+},
+"mush/mush.vg/img/icons/ui/gold.png": {
+"n": "Altruiste",
+"d": "Vous avez déjà soutenu votre communauté en envoyant un cadeau à un joueur, bravo !"
+},
+"mush/mush.vg/img/icons/ui/grenade.png": {
+"n": "Grenadier",
+"d": "Nombre de grenades utilisées en expédition par votre équipe."
+},
+"mush/mush.vg/img/icons/ui/hua.png": {
+"n": "Nombre de cycles passés à fréquenter des 3èmes types",
+"d": "Vous avez été dans la peau d'une exploratrice légendaire, alors... déçu de ne pas avoir 3 yeux ?"
+},
+"mush/mush.vg/img/icons/ui/hunter.png": {
+"n": "mush_hunter"
+},
+"mush/mush.vg/img/icons/ui/ian.png": {
+"n": "Nombre de cycles passéss à cultiver des plantes hallucinogènes",
+"d": "Vous avez été dans la peau d'un amoureux de la nature, à la fin de votre existence vous ferez sûrement du bon engrais."
+},
+"mush/mush.vg/img/icons/ui/infecter.png": {
+"n": "Infecteur",
+"d": "Nombre de fois où vous avez contaminé un membre de l'équipage jusqu'à l'infection totale."
+},
+"mush/mush.vg/img/icons/ui/janice.png": {
+"n": "Nombre de cycles gagnés à allu...écouter les autres",
+"d": "Vous avez été dans la peau de la psychologue du Daedalus, alors... comment on se sent, folle ?"
+},
+"mush/mush.vg/img/icons/ui/jinsu.png": {
+"n": "Nombre de cycles gagnés à jouer au chef",
+"d": "Vous avez été dans la peau du commandant du Daedalus, alors... comment on se sent, tout puissant ?"
+},
+"mush/mush.vg/img/icons/ui/kivanc.png": {
+"n": "Kivanç Terzi contacté",
+"d": "L'équipage du vaisseau a contacté Kivanç Terzi."
+},
+"mush/mush.vg/img/icons/ui/kuanti.png": {
+"n": "Nombre de cycles gagnés à contempler son oeuvre",
+"d": "Vous avez été dans la peau du concepteur du Daedalus, alors... comment on se sent, fier ?"
+},
+"mush/mush.vg/img/icons/ui/learned.png": {
+"n": "Apprentrons",
+"d": "Apprentrons consultés"
+},
+"mush/mush.vg/img/icons/ui/less.png": {
+"n": "mush_less"
+},
+"mush/mush.vg/img/icons/ui/mankarog.png": {
+"n": "Mankarogs Abattus",
+"d": "Mankarogs tués par votre équipe en expédition"
+},
+"mush/mush.vg/img/icons/ui/marteau.png": {
+"n": "Nombre de coups de marteau martelés.",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/medal.png": {
+"n": "Initié",
+"d": "Titre uniquement décerné aux joueurs de l'avant-première de Mush."
+},
+"mush/mush.vg/img/icons/ui/microsc.png": {
+"n": "Equipe De Chercheurs",
+"d": "Nombre maximal de Recherches jamais atteint par un de vos équipages."
+},
+"mush/mush.vg/img/icons/ui/moral.png": {
+"n": "mush_moral"
+},
+"mush/mush.vg/img/icons/ui/more.png": {
+"n": "mush_more"
+},
+"mush/mush.vg/img/icons/ui/mush.png": {
+"n": "mush_mush"
+},
+"mush/mush.vg/img/icons/ui/mush_genome.png": {
+"n": "Décrypteur de l'Enigme",
+"d": "Durant un de vos voyages, votre équipage a résolu l'énigme du Gênome Mush."
+},
+"mush/mush.vg/img/icons/ui/mush_kill.png": {
+"n": "Bourreau Des Mush",
+"d": "Mush que vous avez tués de vos propres mains !"
+},
+"mush/mush.vg/img/icons/ui/mush_progressive.png": {
+"n": "Peti champi deviendra grand",
+"d": "Tu quoque mi fungi !"
+},
+"mush/mush.vg/img/icons/ui/mushxp.png": {
+"n": "Nombre de cycles passés à phongiférer dans son coin",
+"d": "Gnouarf, shnarf... beuarf... Reproduction... Mushhhh !"
+},
+"mush/mush.vg/img/icons/ui/natamist.png": {
+"n": "Natamiste",
+"d": "Représentant Mush détruit au Fusil Natamy"
+},
+"mush/mush.vg/img/icons/ui/neron_fluw.png": {
+"n": "Grippe de NERON",
+"d": "Titre réservé aux survivants de l'épisode grippal de NERON."
+},
+"mush/mush.vg/img/icons/ui/nils.png": {
+"n": "Nils contacté",
+"d": "L'équipage du vaisseau a contacté Nils Carlsson."
+},
+"mush/mush.vg/img/icons/ui/no_mush.png": {
+"n": "Petit joueur",
+"d": "Titre réservé à ceux qui n'aime pas qu'on les embêtent pendant qu'ils cultivent leurs radis."
+},
+"mush/mush.vg/img/icons/ui/no_mush_bar.png": {
+"n": "Champignon caché",
+"d": "Vous l'avez pas vu venir celui là..."
+},
+"mush/mush.vg/img/icons/ui/notebook.png": {
+"n": "Missions",
+"d": "Missions que vous avez données et qui ont été acceptées"
+},
+"mush/mush.vg/img/icons/ui/nova_fifth.png": {
+"n": "Nova Spécial",
+"d": "Vous avez fait partie des 7 premiers au classement de Triomphe"
+},
+"mush/mush.vg/img/icons/ui/nova_first.png": {
+"n": "Super Nova d'Or",
+"d": "Vous avez été premier au classement de Triomphe"
+},
+"mush/mush.vg/img/icons/ui/nova_fourth.png": {
+"n": "Super Nova Révélée",
+"d": "Vous avez été quatrième au classement de Triomphe"
+},
+"mush/mush.vg/img/icons/ui/nova_second.png": {
+"n": "Super Nova d'Excellence",
+"d": "Vous avez été second au classement de Triomphe"
+},
+"mush/mush.vg/img/icons/ui/nova_sixth.png": {
+"n": "Nova",
+"d": "Nombre de fois où vous avez fait partie des 9 derniers"
+},
+"mush/mush.vg/img/icons/ui/nova_third.png": {
+"n": "Super Nova d'Honneur",
+"d": "Vous avez été troisième au classement de Triomphe"
+},
+"mush/mush.vg/img/icons/ui/o2.png": {
+"n": "mush_o2"
+},
+"mush/mush.vg/img/icons/ui/other_nova.png": {
+"n": "Aventurier de l'espace",
+"d": "Vous avez été un grand aventurier de l'univers durant un épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/other_triumph.png": {
+"n": "Héros de l'espace",
+"d": "Vous avez été un grand héros de l'univers... durant un épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/pa_cook.png": {
+"n": "Plats cuisinés",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/pa_eng.png": {
+"n": "mush_eng"
+},
+"mush/mush.vg/img/icons/ui/pa_heal.png": {
+"n": "Personnel Soignant",
+"d": "Maladies Physiques guéries"
+},
+"mush/mush.vg/img/icons/ui/pa_pilgred.png": {
+"n": "PILGRED EST DE RETOUR !",
+"d": "Nombre de voyages où votre équipage a réussi à remettre PILGRED en ligne."
+},
+"mush/mush.vg/img/icons/ui/paola.png": {
+"n": "Nombre de cycles passés à surfer sur les basses fréquences",
+"d": "Vous avez été dans la peau d'une intrépide rebelle au système, rien ni personne ne peut vous détourner de la vérité !"
+},
+"mush/mush.vg/img/icons/ui/planet.png": {
+"n": "Planètes Détectées",
+"d": "Planètes détectées."
+},
+"mush/mush.vg/img/icons/ui/planet_complete.png": {
+"n": "Balayages Complets",
+"d": "Nombre de planètes dont toutes les sections ont été révélées par votre équipage durant une partie."
+},
+"mush/mush.vg/img/icons/ui/plant_youngling.png": {
+"n": "Plantations",
+"d": "Plantes que vous avez fait naître"
+},
+"mush/mush.vg/img/icons/ui/plasma.png": {
+"n": "Bouclier Plasma",
+"d": "Nombre de fois où le Bouclier Plasma a été mis en service par votre équipage durant un voyage"
+},
+"mush/mush.vg/img/icons/ui/politician.png": {
+"n": "Homme Politique",
+"d": "Discours prononcé avec plus de 8 Spectateurs."
+},
+"mush/mush.vg/img/icons/ui/projects_done.png": {
+"n": "Concepteur",
+"d": "Nombre de Projets achevés"
+},
+"mush/mush.vg/img/icons/ui/raluca.png": {
+"n": "Nombre de cycles passés à passer son temps à caresser son chat",
+"d": "Oui, personne ne comprend un traître mot de ce que vous dîtes, peut-être serait'il bon de revenir parmi le commun des mortels."
+},
+"mush/mush.vg/img/icons/ui/ration.png": {
+"n": "Rations avalées",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/rationcooked.png": {
+"n": "Rations cuisinées avalées",
+"d": ""
+},
+"mush/mush.vg/img/icons/ui/rebellion.png": {
+"n": "Rébellion !",
+"d": "Nombre maximal de signaux rebelles décodés par votre équipage durant un voyage."
+},
+"mush/mush.vg/img/icons/ui/reported.png": {
+"n": "Signalement de pannes",
+"d": "Nombre d'équipements endommagés que vous avez signalés."
+},
+"mush/mush.vg/img/icons/ui/research_done.png": {
+"n": "Chercheur",
+"d": "Nombre de recherches achevées"
+},
+"mush/mush.vg/img/icons/ui/revolution.png": {
+"n": "Revolution !",
+"d": "Votre équipe a décodé tous les signaux rebelles durant un voyage."
+},
+"mush/mush.vg/img/icons/ui/roland.png": {
+"n": "Nombre de cycles gagnés à tourner en rond",
+"d": "Vous avez été dans la peau d'un des plus redoutable chasseur du Daedalus... Bon, vous n'êtes pas très nombreux non plus..."
+},
+"mush/mush.vg/img/icons/ui/sat.png": {
+"n": "mush_eat"
+},
+"mush/mush.vg/img/icons/ui/search.png": {
+"n": "Inspections Réussies",
+"d": "Qui cherche trouve !"
+},
+"mush/mush.vg/img/icons/ui/shrink.png": {
+"n": "Soutiens Psychologiques",
+"d": "A ce moment là, vous avez su trouvez les mots justes..."
+},
+"mush/mush.vg/img/icons/ui/shrink_done.png": {
+"n": "Psychanalyse Totale",
+"d": "Maladies Psychologiques guéries"
+},
+"mush/mush.vg/img/icons/ui/sleepy.png": {
+"n": "Ronfleur",
+"d": "Nombre de fois où vous vous êtes endormi..."
+},
+"mush/mush.vg/img/icons/ui/slow_cycle.png": {
+"n": "Champignon mûre",
+"d": "Vous les préférez bien longues vos parties. Super !"
+},
+"mush/mush.vg/img/icons/ui/sol.png": {
+"n": "Sol",
+"d": "Nombre de trajets de retour vers Sol effectués. Content du voyage ?"
+},
+"mush/mush.vg/img/icons/ui/soldier.png": {
+"n": "Soldat de l'Humanité",
+"d": "Envahisseurs Mush décimés par les équipages avec lesquels vous avez voyagé."
+},
+"mush/mush.vg/img/icons/ui/status/disease.png": {
+"n": "Maladies contractées",
+"d": "Vomissement, Toux, Grippe, et autres désagréments..."
+},
+"mush/mush.vg/img/icons/ui/status/gagged.png": {
+"n": "Bailloné",
+"d": "Nombre de fois où vous avez été baillonés."
+},
+"mush/mush.vg/img/icons/ui/status/hungry.png": {
+"n": "mush_apple"
+},
+"mush/mush.vg/img/icons/ui/status/laid.png": {
+"n": "mush_laid"
+},
+"mush/mush.vg/img/icons/ui/status/mastered.png": {
+"n": "mush_mastered"
+},
+"mush/mush.vg/img/icons/ui/status/stinky.png": {
+"n": "mush_stink"
+},
+"mush/mush.vg/img/icons/ui/stephen.png": {
+"n": "Nombre de cycles passés à cuisiner des plats suspects",
+"d": "Leçon 1, Acte 1 : Where is Stephen ? Stephen is ... in the kitchen !"
+},
+"mush/mush.vg/img/icons/ui/stock.png": {
+"n": "Approvisionneur",
+"d": "Nourriture Rapportée D'Expédition. Vous devez avoir survécu..."
+},
+"mush/mush.vg/img/icons/ui/survival.png": {
+"n": "Explorateur",
+"d": "Nombre de fois où vous avez exploré une planète et en êtes revenu vivant."
+},
+"mush/mush.vg/img/icons/ui/talk.gif": {
+"n": "mush_talk"
+},
+"mush/mush.vg/img/icons/ui/talkie.png": {
+"n": "mush_talky"
+},
+"mush/mush.vg/img/icons/ui/terrence.png": {
+"n": "Nombre de cycles passés à bouder dans son coin.",
+"d": "Vous avez vécu dans la peau d'un brillant ingénieur, ceux qui vous ont sous-estimé le regrette encore amèrement !"
+},
+"mush/mush.vg/img/icons/ui/three_mush.png": {
+"n": "Triple Victoire",
+"d": "Un de plus, un de moins, j'en fais mon affaire !"
+},
+"mush/mush.vg/img/icons/ui/ticket.png": {
+"n": "Ticket OR",
+"d": "Vous avez soutenu Mush et grâce à vous on l'a fait avancer, merci !"
+},
+"mush/mush.vg/img/icons/ui/tip.png": {
+"n": "mush_tip"
+},
+"mush/mush.vg/img/icons/ui/title_01.png": {
+"n": "Dernier Commandant",
+"d": "Le Commandant doit être le dernier à quitter le vaisseau."
+},
+"mush/mush.vg/img/icons/ui/title_03.png": {
+"n": "Responsable Des Communications",
+"d": "Durant un de vos voyages, votre équipage a réussi à effectuer une quantité de tâches légendaire dans le module de Communication"
+},
+"mush/mush.vg/img/icons/ui/triumph.png": {
+"n": "mush_triumph"
+},
+"mush/mush.vg/img/icons/ui/venerian.png": {
+"n": "Maladies vénériennes contractées",
+"d": "..."
+},
+"mush/mush.vg/img/icons/ui/win_nova.png": {
+"n": "Aventurier légendaire",
+"d": "Vous avez été le plus grand aventurier de l'univers durant un épisode de Mush."
+},
+"mush/mush.vg/img/icons/ui/win_triumph.png": {
+"n": "Héros légendaire",
+"d": "Vous avez été le plus grand héros de tous les temps... durant un épisode de Mush."
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/help.gif": {
+"n": "na_help"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/kubor.gif": {
+"n": "na_kubor"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pa.gif": {
+"n": "na_pa"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram.gif": {
+"n": "na_pyram"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_cute.gif": {
+"n": "na_pcute"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_eek.gif": {
+"n": "na_peek"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_heyhey.gif": {
+"n": "na_phey"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_mad.gif": {
+"n": "na_("
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_mmm.gif": {
+"n": "na_pmmm"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_mouof.gif": {
+"n": "na_pmouof"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_sleep.gif": {
+"n": "na_psleep"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyram_smile.gif": {
+"n": "na_)"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_8D.gif": {
+"n": "na_py8d"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_affirm.gif": {
+"n": "na_pyaf"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_cool.gif": {
+"n": "na_pycool"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_doubt.gif": {
+"n": "na_pydoubt"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_langue.gif": {
+"n": "na_pylang"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_question.gif": {
+"n": "na_pyque"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_rules.gif": {
+"n": "na_pyrules"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_shame.gif": {
+"n": "na_pyshame"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/pyrite_wink.gif": {
+"n": "na_;)"
+},
+"naturalchimie2/naturalchimie.com/img/forum/smiley/xp.gif": {
+"n": "na_xp"
+},
+"naturalchimie2/naturalchimie.com/img/icons/c_class.gif": {
+"n": "ChouetteEx 1",
+"d": ""
+},
+"naturalchimie2/naturalchimie.com/img/icons/c_mmm.gif": {
+"n": "ChouetteEx 2",
+"d": ""
+},
+"naturalchimie2/naturalchimie.com/img/icons/c_naz.gif": {
+"n": "ChouetteEx 3",
+"d": ""
+},
+"naturalchimie2/naturalchimie.com/img/icons/c_ok.gif": {
+"n": "ChouetteEx 4",
+"d": ""
+},
+"naturalchimie2/naturalchimie.com/img/icons/chronium.gif": {
+"n": "Chronium",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_0.png": {
+"n": "Epée",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_1.png": {
+"n": "Masse",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_10.png": {
+"n": "Carotte",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_11.png": {
+"n": "Flamme",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_12.png": {
+"n": "Glace",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_13.png": {
+"n": "Poison",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_14.png": {
+"n": "Cristal de Mecha",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_15.png": {
+"n": "Chaines",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_16.png": {
+"n": "Pierre",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_17.png": {
+"n": "Pierre",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_18.png": {
+"n": "Marteau gelé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_19.png": {
+"n": "Bouclier gelé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_2.png": {
+"n": "Hache",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_20.png": {
+"n": "Potion gelée",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_21.png": {
+"n": "Souffle de glace",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_22.png": {
+"n": "Rage",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_23.png": {
+"n": "Solo de l'enfer",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_24.png": {
+"n": "Fleur",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_25.png": {
+"n": "Coeur de la forêt",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_26.png": {
+"n": "Méditation",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_27.png": {
+"n": "Dart empoisonné",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_28.png": {
+"n": "Sedatifs",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_29.png": {
+"n": "Courage",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_3.png": {
+"n": "Epée rouge",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_30.png": {
+"n": "Analyse",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_31.png": {
+"n": "Riposte",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_32.png": {
+"n": "Folie",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_33.png": {
+"n": "Mélange-tout",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_34.png": {
+"n": "Pilule",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_35.png": {
+"n": "Kunai",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_36.png": {
+"n": "Botte secrète",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_37.png": {
+"n": "Piège explosif",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_38.png": {
+"n": "Vol à la tire",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_39.png": {
+"n": "Bombe fumigène",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_4.png": {
+"n": "Arc",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_40.png": {
+"n": "Jarre",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_41.png": {
+"n": "Jarre fissurée",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_42.png": {
+"n": "Jarre de poison",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_43.png": {
+"n": "Frénésie",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_44.png": {
+"n": "Maîtrise de Soi",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_45.png": {
+"n": "Brise",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_46.png": {
+"n": "Harmattan",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_47.png": {
+"n": "Bourgeon",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_48.png": {
+"n": "Mue",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_49.png": {
+"n": "Bombe de Mecha",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_5.png": {
+"n": "Arc doré",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_50.png": {
+"n": "Cycle de Mecha",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_51.png": {
+"n": "Goutte magique",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_52.png": {
+"n": "Trident",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_53.png": {
+"n": "Colère",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_54.png": {
+"n": "Marteau de guerre",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_55.png": {
+"n": "Couronne",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_56.png": {
+"n": "Echarde de Mecha",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_57.png": {
+"n": "Espoir",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_58.png": {
+"n": "Epée orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_59.png": {
+"n": "Armure orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_6.png": {
+"n": "Bouclier",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_60.png": {
+"n": "Bouclier orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_61.png": {
+"n": "Casque orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_62.png": {
+"n": "Mirroir",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_63.png": {
+"n": "Oeil du cyclope",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_7.png": {
+"n": "Potion",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_8.png": {
+"n": "Navet",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_9.png": {
+"n": "Patate",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/balls/ball_frozen.png": {
+"n": "Rune Gelée",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/antones.png": {
+"n": "Antones",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/celeide.png": {
+"n": "Céleïde",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/dolskin.png": {
+"n": "Dolskin",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/egoine.png": {
+"n": "Egoïne",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/epivone.png": {
+"n": "Epivone",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/espiroth.png": {
+"n": "Espiroth",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/gloria.png": {
+"n": "Gloria",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/heratus.png": {
+"n": "Hératus",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/horas.png": {
+"n": "Horas",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/keperi.png": {
+"n": "Keperi",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/maugrine.png": {
+"n": "Maugrine",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/stirenx.png": {
+"n": "Stirenx",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/tasulys.png": {
+"n": "Tasulys",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/tatsi.png": {
+"n": "Tatsi",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/tiber.png": {
+"n": "Tiber",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/heroes/torkish.png": {
+"n": "Torkish",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_aletter.png": {
+"n": "Lettre Royale",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_amadou.png": {
+"n": "Amadou Allume-feu",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_armor.png": {
+"n": "Armure d'Orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_axe.png": {
+"n": "Hache Brisée d’Héphaïstos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_axeforge.png": {
+"n": "Hache d’Héphaïstos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_beche.png": {
+"n": "Bêche à Légumes",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_blaze.png": {
+"n": "Blason d'Halberti",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_bmecha.png": {
+"n": "Cristaux Altérés",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_bsextant.png": {
+"n": "Sextant Brisé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_cabbage.png": {
+"n": "Choux de Kabal",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_cane1.png": {
+"n": "Canne du Débutant",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_cane2.png": {
+"n": "Canne Intermédiaire",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_cane3.png": {
+"n": "Canne Professionnelle",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_carot.png": {
+"n": "Carottes de Drüne",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_clochet.png": {
+"n": "Clochette Translucide",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_cocon.png": {
+"n": "Cocon de Ver",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_coral.png": {
+"n": "Corail Arc-en-Ciel",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_coton.png": {
+"n": "Balle de Coton",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_crane.png": {
+"n": "Crâne de Ptéros",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_crostone.png": {
+"n": "Pierre de Cronos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_drod.png": {
+"n": "Baguette des Drünes",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_epi.png": {
+"n": "Épi de Blé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_fil.png": {
+"n": "Fil d'Ariane",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_fish1.png": {
+"n": "Girelle des Nuages",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_fish2.png": {
+"n": "Barracuda Zébré",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_fish3.png": {
+"n": "Rascasse Géante Arc-en-Ciel",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_flower.png": {
+"n": "Perce-sable",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_food1.png": {
+"n": "Fruit Appétissant",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_food2.png": {
+"n": "Gros Légume",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_food3.png": {
+"n": "Viande Grillée",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_galupin.png": {
+"n": "Plume de Galupin",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_hammer.png": {
+"n": "Marteau Hypypyx",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_harmo.png": {
+"n": "Collier d'Harmonie",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_headache.png": {
+"n": "Mal à la Tête",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_helm.png": {
+"n": "Gouvernail Maloas",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_helmet.png": {
+"n": "Casque d'Orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_hmap.png": {
+"n": "Carte des Mines",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_hypmap.png": {
+"n": "Carte de la Mer d'Hypothésis",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_kmedal.png": {
+"n": "Médaille de Kabal",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_lotos.png": {
+"n": "Feuilles de Lotos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_mcard.png": {
+"n": "Carte de Marchand",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_mecha.png": {
+"n": "Cristaux de Mecha",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_memory.png": {
+"n": "Mémoires de Paxos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_mirror.png": {
+"n": "Miroir de Circé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_moly.png": {
+"n": "Racines de Moly",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_monster.png": {
+"n": "Monstre Étrange",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_nectar.png": {
+"n": "Nectar",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_nstar.png": {
+"n": "Étoile du Nord",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_oldham.png": {
+"n": "Vieux Marteau Rouillé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_oshield.png": {
+"n": "Bouclier Rouillé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_paxos.png": {
+"n": "Journal du bord du Cpt. Paxos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_pempty.png": {
+"n": "Potions Vides",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_plate.png": {
+"n": "Planche",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_pmap.png": {
+"n": "Carte de Paxos",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_poem.png": {
+"n": "Page de Poème",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_ribon.png": {
+"n": "Ruban de Flora",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_ring.png": {
+"n": "Bague de Mariage",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_rletter.png": {
+"n": "Courrier Égaré",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_rose.png": {
+"n": "Rose d'Airain",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_sail.png": {
+"n": "Voile Antiphon",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_savmap.png": {
+"n": "Carte de la Mer Sauvage",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_scar.png": {
+"n": "Cicatrice Maloas",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_scard.png": {
+"n": "Carte de Sommelier",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_scissors.png": {
+"n": "Ciseaux Fins",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_seal.png": {
+"n": "Sceau de la Maison Royale",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_sextant.png": {
+"n": "Sextant Réparé",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_shield.png": {
+"n": "Bouclier d'Orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_stamp.png": {
+"n": "Timbres Royaux",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_starfish.png": {
+"n": "Etoile de Mer à Sept Branches",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_stones.png": {
+"n": "Petits Cailloux",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_sword.png": {
+"n": "Épée d'Orichalque",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_triton.png": {
+"n": "Conque des Tritons",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_zlance.png": {
+"n": "Lance de Zeus",
+"d": ""
+},
+"odyssey/odyssey.muxxu.com/img/icons/icon_zpendant.png": {
+"n": "Pendentif de Zeus",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_001.gif": {
+"n": "pomme shampoing",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_002.gif": {
+"n": "groudinasse de Jauret",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_003.gif": {
+"n": "Perpendiculine survette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_004.gif": {
+"n": "Gromarin silmonet",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_005.gif": {
+"n": "prunillo doré",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_006.gif": {
+"n": "Bolange",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_007.gif": {
+"n": "frasile",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_008.gif": {
+"n": "Garnade",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_009.gif": {
+"n": "baltenaine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_010.gif": {
+"n": "goussiniere blanche d'erythree",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_011.gif": {
+"n": "casperole",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_012.gif": {
+"n": "boursine autrichienne",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_013.gif": {
+"n": "Kassenangue",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_014.gif": {
+"n": "Berries de celine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_015.gif": {
+"n": "abido",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_016.gif": {
+"n": "chateignoux curieux",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_017.gif": {
+"n": "Berries satyres",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_018.gif": {
+"n": "Poustillou",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_019.gif": {
+"n": "porêche ventura",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_020.gif": {
+"n": "noix de zidoune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_021.gif": {
+"n": "kokalank",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_022.gif": {
+"n": "chaustigne",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_023.gif": {
+"n": "pigneule cretoise",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_024.gif": {
+"n": "poire",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_025.gif": {
+"n": "noix",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_026.gif": {
+"n": "pilmaude",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_027.gif": {
+"n": "tramontine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_028.gif": {
+"n": "tasteraine siffulée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_029.gif": {
+"n": "sourire de lepreux",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_030.gif": {
+"n": "frubillon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_031.gif": {
+"n": "prunelle de sangre",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_032.gif": {
+"n": "fastecosse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_033.gif": {
+"n": "doucejarette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_034.gif": {
+"n": "dorepion",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_035.gif": {
+"n": "orange",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_036.gif": {
+"n": "Racteronce",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_037.gif": {
+"n": "mangrole",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_038.gif": {
+"n": "petite disette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_039.gif": {
+"n": "cissenerve",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_040.gif": {
+"n": "maugruche",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_041.gif": {
+"n": "gland",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_042.gif": {
+"n": "bolange geruvienne",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_043.gif": {
+"n": "olive",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_044.gif": {
+"n": "courgestine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_045.gif": {
+"n": "prunemate d'Abidjan",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_046.gif": {
+"n": "champoucte cruciere",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_047.gif": {
+"n": "mazoulette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_048.gif": {
+"n": "pokaran",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_049.gif": {
+"n": "petite-rave",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_050.gif": {
+"n": "pokaran granit",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_051.gif": {
+"n": "ephemeruine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_052.gif": {
+"n": "musillo",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_053.gif": {
+"n": "carrilude",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_054.gif": {
+"n": "frankepoise",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_055.gif": {
+"n": "maltechat",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_056.gif": {
+"n": "buiscuine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_057.gif": {
+"n": "arcosse brune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_058.gif": {
+"n": "bidoulon cornu",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_059.gif": {
+"n": "rupinio",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_060.gif": {
+"n": "ultrabricot",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_061.gif": {
+"n": "frozine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_062.gif": {
+"n": "palmanzor",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_063.gif": {
+"n": "bastimolle d'octonante",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_064.gif": {
+"n": "sageprune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_065.gif": {
+"n": "poirette sauvage",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_066.gif": {
+"n": "cissenerve orientale",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_067.gif": {
+"n": "gourmine du clerc",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_068.gif": {
+"n": "Epiphede de Tanzanie",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_069.gif": {
+"n": "poire elite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_070.gif": {
+"n": "chenibe",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_071.gif": {
+"n": "i' d'oedipe",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_072.gif": {
+"n": "grande geluge",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_073.gif": {
+"n": "chank-sar",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_074.gif": {
+"n": "bolterouge",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_075.gif": {
+"n": "kouss-pouss",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_076.gif": {
+"n": "abricot",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_077.gif": {
+"n": "louki",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_078.gif": {
+"n": "manguerite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_079.gif": {
+"n": "pomme grande gueule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_080.gif": {
+"n": "citron",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_081.gif": {
+"n": "pulminost",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_082.gif": {
+"n": "loncourge siamoise",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_083.gif": {
+"n": "glastouine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_084.gif": {
+"n": "faritiere",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_085.gif": {
+"n": "Pastelite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_086.gif": {
+"n": "bouverest",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_087.gif": {
+"n": "terropostule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_088.gif": {
+"n": "grosse grubine d'anniversaire",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_089.gif": {
+"n": "pamplemouk",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_090.gif": {
+"n": "carcaoule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_091.gif": {
+"n": "langue de vieille",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_092.gif": {
+"n": "kogredon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_093.gif": {
+"n": "barsouine versicolore",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_094.gif": {
+"n": "sertoine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_095.gif": {
+"n": "pacoblemide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_096.gif": {
+"n": "boteliane d'hygrone",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_097.gif": {
+"n": "chantegore",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_098.gif": {
+"n": "mono-iote",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_099.gif": {
+"n": "pankersh",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_100.gif": {
+"n": "vareche du malin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_101.gif": {
+"n": "raisin bordelais",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_102.gif": {
+"n": "gorgonde de Molister",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_103.gif": {
+"n": "gencive de truie",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_104.gif": {
+"n": "justeprune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_105.gif": {
+"n": "crysto-mangue",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_106.gif": {
+"n": "banane",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_107.gif": {
+"n": "dalinette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_108.gif": {
+"n": "Goulumide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_109.gif": {
+"n": "taroudon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_110.gif": {
+"n": "vautrille",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_111.gif": {
+"n": "bangalosh d'Akoupi",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_112.gif": {
+"n": "gonfle gelose",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_113.gif": {
+"n": "amande carnivore",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_114.gif": {
+"n": "noubab géant",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_115.gif": {
+"n": "postichonne",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_116.gif": {
+"n": "rupekt",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_117.gif": {
+"n": "fruit-du-grouin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_118.gif": {
+"n": "sac-a-bile",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_119.gif": {
+"n": "tazerade geminite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_120.gif": {
+"n": "marron strié",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_121.gif": {
+"n": "driane de Moss",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_122.gif": {
+"n": "noix de Gernide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_123.gif": {
+"n": "poistule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_124.gif": {
+"n": "bonzerone",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_125.gif": {
+"n": "triangustine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_126.gif": {
+"n": "radoux",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_127.gif": {
+"n": "sadentro",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_128.gif": {
+"n": "grogofurile",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_129.gif": {
+"n": "lookar chapelé",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_130.gif": {
+"n": "sarsulene",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_131.gif": {
+"n": "auberlune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_132.gif": {
+"n": "fugione codeinée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_133.gif": {
+"n": "sabot d'Obyrinthe",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_134.gif": {
+"n": "fongiole purpide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_135.gif": {
+"n": "boulange",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_136.gif": {
+"n": "gorank-sakkar",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_137.gif": {
+"n": "fourmalie",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_138.gif": {
+"n": "coustoron",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_139.gif": {
+"n": "sochon de Panurge",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_140.gif": {
+"n": "mouladre",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_141.gif": {
+"n": "sabirone craquelée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_142.gif": {
+"n": "langolfier",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_143.gif": {
+"n": "pouladiche",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_144.gif": {
+"n": "tribaie de Mireillon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_145.gif": {
+"n": "sarule fraisière de synthèse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_146.gif": {
+"n": "Marveloune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_147.gif": {
+"n": "joint-de-boise",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_148.gif": {
+"n": "dolastige",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_149.gif": {
+"n": "sauf-kinède",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_150.gif": {
+"n": "personde de Bruges",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_151.gif": {
+"n": "picotoze",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_152.gif": {
+"n": "carotte bleue de jean-prune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_153.gif": {
+"n": "boutignole",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_154.gif": {
+"n": "mangrume",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_155.gif": {
+"n": "kiste",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_156.gif": {
+"n": "pamplehue",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_157.gif": {
+"n": "pangine corsée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_158.gif": {
+"n": "frulonque",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_159.gif": {
+"n": "griste veruleuse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_160.gif": {
+"n": "ballon d'Emiplegianne",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_161.gif": {
+"n": "Espigoune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_162.gif": {
+"n": "nonehime",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_163.gif": {
+"n": "pourinade",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_164.gif": {
+"n": "fessedange",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_165.gif": {
+"n": "parugraine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_166.gif": {
+"n": "drigelon amer",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_167.gif": {
+"n": "choux kibilien",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_168.gif": {
+"n": "piligrone",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_169.gif": {
+"n": "Kramkram",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_170.gif": {
+"n": "saunecosse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_171.gif": {
+"n": "soucixte",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_172.gif": {
+"n": "apophèse poreuse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_173.gif": {
+"n": "kovak",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_174.gif": {
+"n": "bouton d'ame",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_175.gif": {
+"n": "chankor-pak",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_176.gif": {
+"n": "albuzides",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_177.gif": {
+"n": "courgeazur",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_178.gif": {
+"n": "grizline",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_179.gif": {
+"n": "atlanteole",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_180.gif": {
+"n": "baie d'octarus",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_181.gif": {
+"n": "carion sylvain d'extripude",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_182.gif": {
+"n": "prunasse nocturne golumine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_183.gif": {
+"n": "fonzyrave",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_184.gif": {
+"n": "pochon verruleux de Cossemard",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_185.gif": {
+"n": "noix surimane",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_186.gif": {
+"n": "baie-glande d'oursepoil",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_187.gif": {
+"n": "fusillons gogremule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_188.gif": {
+"n": "baie frokelone de Tanzanie",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_189.gif": {
+"n": "goozblou",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_190.gif": {
+"n": "noix de Gondomar",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_191.gif": {
+"n": "piwi rose",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_192.gif": {
+"n": "baie d'Ouen",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_193.gif": {
+"n": "saccarolme",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_194.gif": {
+"n": "oignon du Sahel",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_195.gif": {
+"n": "olivion confit",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_196.gif": {
+"n": "nouaztek",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_197.gif": {
+"n": "poustil",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_198.gif": {
+"n": "gramade",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_199.gif": {
+"n": "fraise feroce d'outre-sang",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_200.gif": {
+"n": "jacquelin bossu",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_201.gif": {
+"n": "pêche papuleuse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_202.gif": {
+"n": "pelote ougandaise",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_203.gif": {
+"n": "prune triomphante",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_204.gif": {
+"n": "bogueraide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_205.gif": {
+"n": "moltereaux",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_206.gif": {
+"n": "merangue crispée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_207.gif": {
+"n": "paire de bolchevine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_208.gif": {
+"n": "pruneau",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_209.gif": {
+"n": "cosse foraine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_210.gif": {
+"n": "cerises guillaume géantes",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_211.gif": {
+"n": "tomates cireuses du Mexique",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_212.gif": {
+"n": "chavenagre",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_213.gif": {
+"n": "citron velu d'escampette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_214.gif": {
+"n": "gousse géante de camérile",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_215.gif": {
+"n": "polkine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_216.gif": {
+"n": "opalin des malouines",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_217.gif": {
+"n": "regal de mirmelin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_218.gif": {
+"n": "coulemele géante",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_219.gif": {
+"n": "pranterase",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_220.gif": {
+"n": "noix de coco géante",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_221.gif": {
+"n": "malpanguede",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_222.gif": {
+"n": "larme de coquebin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_223.gif": {
+"n": "prunes totemiques d'Abigaël",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_224.gif": {
+"n": "calebasse du wigam",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_225.gif": {
+"n": "touillebine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_226.gif": {
+"n": "libernucle des songes",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_227.gif": {
+"n": "navet sclereux de croche-poule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_228.gif": {
+"n": "fraîche espandille",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_229.gif": {
+"n": "i' d'oedipe congestipé",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_230.gif": {
+"n": "carotte de neptune",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_231.gif": {
+"n": "poirosang",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_232.gif": {
+"n": "tomerote courbée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_233.gif": {
+"n": "gousse-folle d'estrangulites",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_234.gif": {
+"n": "tonce de Biscarosse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_235.gif": {
+"n": "courgette souple d'andromède",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_236.gif": {
+"n": "prune vermillone",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_237.gif": {
+"n": "navet marin d'iodefine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_238.gif": {
+"n": "fruit du moine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_239.gif": {
+"n": "apuron sauvage",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_240.gif": {
+"n": "grenoule",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_241.gif": {
+"n": "noix chicte de Boterang",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_242.gif": {
+"n": "sar-kotolys",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_243.gif": {
+"n": "germillante de Kor",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_244.gif": {
+"n": "ficheloutre",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_245.gif": {
+"n": "moguechoucte",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_246.gif": {
+"n": "Labsket brun",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_247.gif": {
+"n": "pokaran boursoufflé",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_248.gif": {
+"n": "tenebiges feutrées",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_249.gif": {
+"n": "palmus",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_250.gif": {
+"n": "perle blanche",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_251.gif": {
+"n": "perle dorée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_252.gif": {
+"n": "tolmine supre d'Astirmin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_253.gif": {
+"n": "souffricine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_254.gif": {
+"n": "kiwi",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_255.gif": {
+"n": "vulcanide",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_256.gif": {
+"n": "sagipoine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_257.gif": {
+"n": "aubergigite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_258.gif": {
+"n": "tugeron",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_259.gif": {
+"n": "sanglepoire",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_260.gif": {
+"n": "doudeline",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_261.gif": {
+"n": "citrouillène de Brumes",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_262.gif": {
+"n": "courgeveine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_263.gif": {
+"n": "loquepoire",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_264.gif": {
+"n": "frumille",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_265.gif": {
+"n": "Gorgeron d'Ipenile",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_266.gif": {
+"n": "tuline coeur-de-veau",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_267.gif": {
+"n": "groseilles",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_268.gif": {
+"n": "anqueponche",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_269.gif": {
+"n": "molderoche",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_270.gif": {
+"n": "migrelon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_271.gif": {
+"n": "murion",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_272.gif": {
+"n": "rabus bilevin",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_273.gif": {
+"n": "roblochone piquée",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_274.gif": {
+"n": "korosan-ker",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_275.gif": {
+"n": "marleane d'execution",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_276.gif": {
+"n": "cibouline",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_277.gif": {
+"n": "noix bruconite",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_278.gif": {
+"n": "biscuine sultane de Salatiba",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_279.gif": {
+"n": "danzague",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_280.gif": {
+"n": "jardinianes pourpres",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_281.gif": {
+"n": "meron",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_282.gif": {
+"n": "boursouflette",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_283.gif": {
+"n": "sagalte",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_284.gif": {
+"n": "bouton de ficheloutre",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_285.gif": {
+"n": "sauf-kinède naine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_286.gif": {
+"n": "coulemele",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_287.gif": {
+"n": "gorank-siksik",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_288.gif": {
+"n": "sugrelide docte de Burdelon",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_289.gif": {
+"n": "sok-rok",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_290.gif": {
+"n": "noizeuil",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_291.gif": {
+"n": "noix grasse de Loporez",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_292.gif": {
+"n": "pomme lourde de sanctebuse",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_293.gif": {
+"n": "glurinette amollie",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_294.gif": {
+"n": "courge de gruyène",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_295.gif": {
+"n": "pursière revancharde",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_296.gif": {
+"n": "tumerain",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_297.gif": {
+"n": "bolte de Gosh",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_298.gif": {
+"n": "baie roses des Hydres",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_299.gif": {
+"n": "estrangulites en suspension",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_300.gif": {
+"n": "pousse de barsouine",
+"d": ""
+},
+"snake/snake.muxxu.com/img/icons/fruits_301.gif": {
+"n": "caca",
+"d": ""
+},
+"studioquiz/quiz.muxxu.com/img/icons/ane.png": {
+"n": "Bonnet d'âne",
+"d": ""
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt1.png": {
+"n": "Ceinture blanche-jaune",
+"d": "Vous êtes ceinture blanche-jaune sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt2.png": {
+"n": "Ceinture jaune",
+"d": "Vous êtes ceinture jaune sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt3.png": {
+"n": "Ceinture jaune-orange",
+"d": "Vous êtes ceinture jaune-orange sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt4.png": {
+"n": "Ceinture orange",
+"d": "Vous êtes ceinture orange sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt5.png": {
+"n": "Ceinture orange-verte",
+"d": "Vous êtes ceinture orange-verte sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt6.png": {
+"n": "Ceinture verte",
+"d": "Vous êtes ceinture verte sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt7.png": {
+"n": "Ceinture bleue",
+"d": "Vous êtes ceinture bleue sur 3 salons permanents !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt8.png": {
+"n": "Ceinture marron",
+"d": "Vous êtes ceinture marron sur 3 salons permanents ! Encore un petit effort, vous y êtes presque !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/belt9.png": {
+"n": "Ceinture noire",
+"d": "Vous êtes ceinture noire sur 3 salons permanents, la distinction ultime du vétéran !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/bible.png": {
+"n": "La Connaissance",
+"d": "C'est une encyclopédie écrite par James Norray répertoriant tous les secrets de l'univers. Pour mériter la Connaissance, il faut obtenir à la fois 1000 points en Megaquiz, 1000 pts en Culture, et 1000 pts en spectacle."
+},
+"studioquiz/quiz.muxxu.com/img/icons/big_boxe_01.png": {
+"n": "Super Champion Megaquiz",
+"d": "Ce gros gant de boxe s'obtient en réalisant 10 perfects dans le salon Megaquiz."
+},
+"studioquiz/quiz.muxxu.com/img/icons/big_boxe_02.png": {
+"n": "Super Champion Culture",
+"d": "Ce gros gant de boxe s'obtient en réalisant 10 perfects dans le salon Culture."
+},
+"studioquiz/quiz.muxxu.com/img/icons/big_boxe_03.png": {
+"n": "Super Champion Spectacle",
+"d": "Ce gros gant de boxe s'obtient en réalisant 10 perfects dans le salon Spectacle."
+},
+"studioquiz/quiz.muxxu.com/img/icons/boxe_01.png": {
+"n": "Champion Megaquiz",
+"d": "Plus de 3 perfects en salon Megaquiz"
+},
+"studioquiz/quiz.muxxu.com/img/icons/boxe_02.png": {
+"n": "Champion Culture",
+"d": "Plus de 3 perfects en salon Culture"
+},
+"studioquiz/quiz.muxxu.com/img/icons/boxe_03.png": {
+"n": "Champion Spectacle",
+"d": "Plus de 3 perfects en salon Spectacle"
+},
+"studioquiz/quiz.muxxu.com/img/icons/card1.png": {
+"n": "Carte de Candidat",
+"d": "Délivrée après 3 parties en Débutant. Permet de participer aux salons Megaquiz, Culture, et Spectacle."
+},
+"studioquiz/quiz.muxxu.com/img/icons/card2.png": {
+"n": "Candidat Spécial",
+"d": "Vous avez déjà participé à un quiz spécial de la Saison 2 en ayant fait au moins 5 parties."
+},
+"studioquiz/quiz.muxxu.com/img/icons/cardenflamF2.png": {
+"n": "Candidat Enflammé",
+"d": "Vous avez déjà participé à 3 quiz spéciaux de la Saison 2 en ayant fait au moins 10 parties dans chaque."
+},
+"studioquiz/quiz.muxxu.com/img/icons/cardextrmeC3.png": {
+"n": "Candidat de l'Extrême",
+"d": "Vous avez déjà participé à 10 quiz spéciaux de la Saison 2 en ayant fait au moins 10 parties dans chaque."
+},
+"studioquiz/quiz.muxxu.com/img/icons/choupi.png": {
+"n": "Smiley consommable 'trop choupi'",
+"d": "Faites briller les yeux de Charlotte devant les photos de chatons mignons ! Elle vous prète son regard pétillant pour vous remercier de venir souvent à ses quiz Spectacle. Elle offre ce smiley consommable à 5 participants choisis au hasard à chacun de ses quiz."
+},
+"studioquiz/quiz.muxxu.com/img/icons/facep2.png": {
+"n": "Smiley consommable 'face palm'",
+"d": "Le smiley Face Palm du jeune James Norray en avant première !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/facepl.png": {
+"n": "Smiley consommable 'face palm'",
+"d": "Soupirs... consternation... Mettez en évidence les fails de vos amis maladroits grâce au grand James Norray. Il vous le permettra tant que vous entretenez sérieusement votre culture sur son salon. Il donne ce smiley consommable aux 2 premiers de chaque quiz Culture."
+},
+"studioquiz/quiz.muxxu.com/img/icons/fraiseCE.png": {
+"n": "Charlotte aux fraises de Charlotte",
+"d": "Vous avez été invité au banquet spécial présenté par Charlotte ! Elle vous préparé une Charlotte aux fraises personnalisée au chocolat et à la mayonnaise. Vous pouvez soit consommer ce picto en le postant UNE SEULE FOIS sur un espace communautaire de Twinoïd, soit le conserver dans votre inventaire. En cas de maux d'estomac, veuillez consulter votre médecin."
+},
+"studioquiz/quiz.muxxu.com/img/icons/gant_charlotte.png": {
+"n": "Gant de boxe de Charlotte",
+"d": "Gant unique personnalisé par Charlotte en personne. Elle vous le prêtera à chaque fois que vous gagnerez 160 points dans le salon Spectacle"
+},
+"studioquiz/quiz.muxxu.com/img/icons/gg.png": {
+"n": "Smiley consommable 'GG'",
+"d": "GG ! Pour vous remercier d'être fidèle à ses quiz, Marc Mazzoti vous aide à féliciter vos amis sur tous les espaces communautaires de Twinoid. Il distribue ce smiley consommable aux 4 premiers de chaque quiz Megaquiz."
+},
+"studioquiz/quiz.muxxu.com/img/icons/golden_glove.gif": {
+"n": "Golden Glove",
+"d": "un trophée en or massif. Ne tapez pas trop fort avec."
+},
+"studioquiz/quiz.muxxu.com/img/icons/golden_glove_mini.png": {
+"n": "Golden Glove",
+"d": "un petit trophée en or massif. Mais ne tapez pas trop fort avec non plus."
+},
+"studioquiz/quiz.muxxu.com/img/icons/micro_vip.png": {
+"n": "Micro d'Or VIP",
+"d": "Vous voilà VIP. Ca, c'est le micro doré super classe qui va avec."
+},
+"studioquiz/quiz.muxxu.com/img/icons/objc.png": {
+"n": "Gant de Charlotte",
+"d": "Tous les 160 points gagnés dans le salon Spectacle, Charlotte vous prètera son gant de boxe personnalisé ! Vous pourrez vous défendre si on vous embête et répendre la justice sur les forums. Mais prenez-en soin ! Vous avez intérêt à lui rendre en bon état si vous ne voulez pas y gouter."
+},
+"studioquiz/quiz.muxxu.com/img/icons/objj.png": {
+"n": "Approbation de James Norray",
+"d": "Probablement la récompense la plus extraordinaire du jeu. A chaque palier de 300 points obtenus dans le salon Culture, James Norray vous permettra d'approuver un de vos prochains messages (Nexus, forums...) avec son impressionante signature."
+},
+"studioquiz/quiz.muxxu.com/img/icons/objm.png": {
+"n": "Dédicace de Marc Mazzoti",
+"d": "A chaque palier de 80 points obtenus dans le salon Megaquiz, Marc Mazzoti se fera un plaisir de vous dédicacer une paire de lunettes de soleil jetables ! Soyez classe, soyez fun, soyez sun !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/oreille.png": {
+"n": "Oreille d'un bonnet d'âne",
+"d": ""
+},
+"studioquiz/quiz.muxxu.com/img/icons/patesCE54.png": {
+"n": "Pâtes au saumon fumé de James Norray",
+"d": "Vous avez été invité au banquet spécial présenté par James Norray ! Vous avez obtenu une assiette de ses célèbres pâtes au saumon fumé : tagliatelles fines al dente, 2 cuillères à soupe de crème fraiche, une poignée d'émmental fin, de l'émincé de saumon fumé aux cinq baies, un filet d'huile d'olive, un jaune d'oeuf, un brin de persil, une pincée de muscade, et le savoir faire de James Norray. Vous pouvez soit consommer ce picto en le postant UNE SEULE FOIS sur un espace communautaire de Twinoïd, soit le conserver dans votre inventaire. Les plats cuisinés par James Norray ne périment pas."
+},
+"studioquiz/quiz.muxxu.com/img/icons/pizzaZZ.png": {
+"n": "Pizza Mazzoti",
+"d": "Vous avez été invité au banquet spécial présenté par Marc Mazzoti ! Il vous a préparé une magnifique pizza Mazzoti italienne surgelée !... Oui, la cusine n'est pas son fort... Vous pouvez soit consommer ce picto en le postant UNE SEULE FOIS sur un espace communautaire de Twinoïd, soit le conserver dans votre inventaire.  !Attention! Ne jamais recongeler un produit décongelé."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_cervelle.png": {
+"n": "Cervelle",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_cinema.png": {
+"n": "Cinema",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_crayon.png": {
+"n": "Crayon ",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_cygne.png": {
+"n": "Cygne",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_elephant.png": {
+"n": "Elephant",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_livreferme.png": {
+"n": "Livre fermé",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_livreouvert.png": {
+"n": "Livre ouvert",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_lunettes.png": {
+"n": "Lunettes",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_manette.png": {
+"n": "Manette",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_mask.png": {
+"n": "Masque",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_micro.png": {
+"n": "Micro",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_plume.png": {
+"n": "Plume",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_pomme.png": {
+"n": "Pomme",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_rouages.png": {
+"n": "Rouages",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_souris.png": {
+"n": "Souris",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_tele.png": {
+"n": "Télé",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/rwrd_temple.png": {
+"n": "Temple",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/science_off.png": {
+"n": "Champion du premier Quiz Spécial",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/science_on.png": {
+"n": "Champion du premier Quiz Spécial",
+"d": "Vous avez remporté ce trophée lors d'un quiz spécial."
+},
+"studioquiz/quiz.muxxu.com/img/icons/smiley_charlotte.png": {
+"n": "Smiley Charlotte",
+"d": "Vous avez remporté ce smiley lors d'un goûter organisé par Charlotte."
+},
+"studioquiz/quiz.muxxu.com/img/icons/smiley_james.png": {
+"n": "Smiley James Norray",
+"d": "Vous avez remporté ce smiley lors d'une interro surprise de James Norray."
+},
+"studioquiz/quiz.muxxu.com/img/icons/smiley_marc.png": {
+"n": "Smiley Marc Mazotti",
+"d": "Vous avez remporté ce smiley lors d'un quiz spécial présenté par Marc Mazzoti."
+},
+"studioquiz/quiz.muxxu.com/img/icons/smurf.png": {
+"n": "Bonnet d'âne bricolé par Charlotte",
+"d": ""
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_8ball.png": {
+"n": "Boule de billard",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_basketball.png": {
+"n": "Ballon de basket",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_football.png": {
+"n": "Ballon de rugby",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_golf.png": {
+"n": "Balle de golf",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_soccer.png": {
+"n": "Ballon de foot",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sport_tennis.png": {
+"n": "Balle de tennis",
+"d": "Vous avez remporté ce trophée lors d'un quiz Marathon."
+},
+"studioquiz/quiz.muxxu.com/img/icons/sqrd.png": {
+"n": "Badge de la S.Q.R.D.",
+"d": "Si vous êtes encore là après tant de parties jouées, c'est que vous avez respecté les règles du plateau.\nLe chef de la sécurité vous félicite et vous remet cette décoration : le badge de la Studio Quiz Robot Defense. Une haute distinction ! Soyez en digne."
+},
+"studioquiz/quiz.muxxu.com/img/icons/star_mt.png": {
+"n": "Champion quiz spécial Motion Twin",
+"d": "Bravo !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/star_mt_big.png": {
+"n": "Champion quiz spécial Motion Twin",
+"d": "Bravo !"
+},
+"studioquiz/quiz.muxxu.com/img/icons/vol1.png": {
+"n": "Volume 1 : Megaquiz",
+"d": "100 points dans le salon Megaquiz permettent d'obtenir le tome 1 de l'encyclopédie SQ : l'édition Megaquiz. Dédicacé par Marc Mazzoti."
+},
+"studioquiz/quiz.muxxu.com/img/icons/vol2.png": {
+"n": "Volume 2 : Culture",
+"d": "100 points dans le salon Culture permettent d'obtenir le tome 2 de l'encyclopédie SQ : l'édition Culture. Dédicacé par James Norray."
+},
+"studioquiz/quiz.muxxu.com/img/icons/vol3.png": {
+"n": "Volume 3 : Spectacle",
+"d": "100 points dans le salon Spectacle permettent d'obtenir le tome 3 de l'encyclopédie SQ : l'édition Spectacle. Dédicacé par Charlotte."
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Alzheimer.png": {
+"n": "Alzheimer",
+"d": "Nombre d'utilisation de l'action 'Alzheimer'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_BonusXp.png": {
+"n": "Synergie",
+"d": "Nombre d'utilisation de l'action 'Synergie'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_BoringTransfer.png": {
+"n": "Transfert",
+"d": "Nombre d'utilisation de l'action 'Transfert'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Cheater.png": {
+"n": "Antisèche",
+"d": "Nombre d'utilisation de l'action 'Antisèche'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Chut.png": {
+"n": "Chut !",
+"d": "Nombre d'utilisation de l'action 'Chut !'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Club.png": {
+"n": "Gourdin",
+"d": "Nombre d'utilisation de l'action 'Gourdin'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_ComeOn.png": {
+"n": "Meneur",
+"d": "Nombre d'utilisation de l'action 'Meneur'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Dring.png": {
+"n": "Sonnerie",
+"d": "Nombre d'utilisation de l'action 'Sonnerie'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_ElbowHit.png": {
+"n": "Coup de coude",
+"d": "Nombre d'utilisation de l'action 'Coup de coude'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Exclude.png": {
+"n": "Exclusion",
+"d": "Nombre d'utilisation de l'action 'Exclusion'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Explication.png": {
+"n": "Explications",
+"d": "Nombre d'utilisation de l'action 'Explications'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Hot.png": {
+"n": "Réconfort",
+"d": "Nombre d'utilisation de l'action 'Réconfort'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_IronWill.png": {
+"n": "Volonté de Fer",
+"d": "Nombre d'utilisation de l'action 'Volonté de Fer'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Meditate.png": {
+"n": "Méditation",
+"d": "Nombre d'utilisation de l'action 'Méditation'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Muscled.png": {
+"n": "Déménageur",
+"d": "Nombre d'utilisation de l'action 'Déménageur'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_NoLaugh.png": {
+"n": "Même pas drôle",
+"d": "Nombre d'utilisation de l'action 'Même pas drôle'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Shock.png": {
+"n": "Electrochoc",
+"d": "Nombre d'utilisation de l'action 'Electrochoc'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Sleep.png": {
+"n": "Fusil hypodermique",
+"d": "Nombre d'utilisation de l'action 'Fusil hypodermique'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Stock.png": {
+"n": "Gros cerveau",
+"d": "Nombre d'utilisation de l'action 'cerveau'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Tickle.png": {
+"n": "Chatouilles",
+"d": "Nombre d'utilisation de l'action 'Chatouilles'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_ToTheCorner.png": {
+"n": "Au coin !",
+"d": "Nombre d'utilisation de l'action 'Au coin !'"
+},
+"teacherstory/teacher-story.com/img/actions/Pet_Valium.png": {
+"n": "Valium",
+"d": "Nombre d'utilisation de l'action 'Valium'"
+},
+"teacherstory/teacher-story.com/img/icons/Bijou.png": {
+"n": "Expert bijoutier",
+"d": "Vous avez confisqué les cinq fausses pierres précieuses. Mais vous savez qu'il y en a une authentique !"
+},
+"teacherstory/teacher-story.com/img/icons/Dark.png": {
+"n": "Professeur sombre des Enfers",
+"d": "Une puce noire, une totoche noire, une toupie noire et un capuchon noir. Avec ça, vous êtes le professeur le plus dark de l'école !"
+},
+"teacherstory/teacher-story.com/img/icons/Enjoliver.png": {
+"n": "Enjoliver",
+"d": "Un enjoliveur de roue de voiture. Une poignée en scotch a été rajoutée derrière, sûrement pour en faire un bouclier... Il tombe à pic !"
+},
+"teacherstory/teacher-story.com/img/icons/Epee.png": {
+"n": "La vision par delà la vision",
+"d": "Cosmo... Cosmo... Cosmo..."
+},
+"teacherstory/teacher-story.com/img/icons/FrancIcon.png": {
+"n": "Franc-Maçon",
+"d": "Vous avez recomposé l'insigne d'un de vos ancêtres avec les objets qu'il vous a transmis à travers les siècles par l'histoire de cette école. Il savait que vous les retrouveriez."
+},
+"teacherstory/teacher-story.com/img/icons/Frogs.png": {
+"n": "Maître des grenouilles",
+"d": "Vous les avez enfin attrapées ces satanées bestioles en papier ! Elles sont maintenant à vous, elles vous obéïssent au doigt et à l'oeil."
+},
+"teacherstory/teacher-story.com/img/icons/Jedi.png": {
+"n": "Jedi de l'Education",
+"d": "Vous possédez les quatre pointeurs lasers colorés. Avec de la poussière de craie, on voit clairement le faisceau. VVVvvvv... VVVvvvv..."
+},
+"teacherstory/teacher-story.com/img/icons/PonyLogo.png": {
+"n": "For Ponyland !",
+"d": "Vous avez sauvé tous les petits poney du jeu. Vous faites maintenant partie d'une célèbre société secrète. Félicitations..."
+},
+"teacherstory/teacher-story.com/img/icons/Puces.png": {
+"n": "Dompteur de puces",
+"d": "Vous avez attrapé les diférentes puces existantes. Ca gratte..."
+},
+"teacherstory/teacher-story.com/img/icons/SucreIco.png": {
+"n": "Maître du sucre",
+"d": "Vous avez récupéré tous les parfum des sucettes Chupi Chupa. Dans le monde du collège, le maître du sucre est roi !"
+},
+"teacherstory/teacher-story.com/img/icons/Totoc.png": {
+"n": "Totocheur légendaire",
+"d": "Vous avez enfin toute la collection de totoches, même la noire !"
+},
+"teacherstory/teacher-story.com/img/icons/Trolls.png": {
+"n": "Eleveur de trolls",
+"d": "Vous avez acquis l'ensemble de la collection de trolls, les petites figurines avec des cheveux que vous avez confisqué."
+},
+"teacherstory/teacher-story.com/img/icons/allColle.png": {
+"n": "Pot de colle",
+"d": "Vous avez confisqué tous les trucs qui collent de l'école."
+},
+"teacherstory/teacher-story.com/img/icons/allStar.png": {
+"n": "Champion de la WWE",
+"d": "Vous possédez la collection complète des superstars du catch."
+},
+"teacherstory/teacher-story.com/img/icons/allapn.png": {
+"n": "Paparazzi",
+"d": "Le flash et l'objectif ont été montés sur le boitier. Ce n'est pas du matos de pro, mais la qualité semble correcte."
+},
+"teacherstory/teacher-story.com/img/icons/allbilles.png": {
+"n": "Maître des billes",
+"d": "Vous avez confisqué tous les types de billes existants pour le moment."
+},
+"teacherstory/teacher-story.com/img/icons/allbrutes.png": {
+"n": "Légende brutale en latex",
+"d": "Vous avez récupéré toutes les brutes, et même le titre 'Légende Brutale' de Labrute !"
+},
+"teacherstory/teacher-story.com/img/icons/alldolly.png": {
+"n": "Pick Pocket",
+"d": "Vous avez confisqué tous les jouets des petites filles... Leur vengeance sera terrible !"
+},
+"teacherstory/teacher-story.com/img/icons/allfschmoll.png": {
+"n": "les zonzons de l'espace",
+"d": "Vous avez récupéré toutes les versions phosphorescentes des Schmolls de l'école."
+},
+"teacherstory/teacher-story.com/img/icons/allgort.png": {
+"n": "Cybernéticien",
+"d": "Vous avez récupéré le prototype de Gort, le robot humanoïde imaginé par Charlotte et conçu par Kevin Norray."
+},
+"teacherstory/teacher-story.com/img/icons/allschmoll.png": {
+"n": "T'as pas une gueule de porte-bonheur...",
+"d": "Vous avez chassé tous les Schmolls de l'école. Une belle collection de trophées !"
+},
+"teacherstory/teacher-story.com/img/icons/allyoyo.png": {
+"n": "Ça s'en va et ça revient.",
+"d": "C'est fait de tout petits riens."
+},
+"teacherstory/teacher-story.com/img/icons/assist_dwayne.png": {
+"n": "Monsieur Dwayne",
+"d": "Monsieur Dwayne le surveillant est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_eddy.png": {
+"n": "Eddy Throttle",
+"d": "Eddy Throttle est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_muzot.png": {
+"n": "Mme Muzot",
+"d": "Mme Muzot est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_nuke.png": {
+"n": "Monsieur Nuke",
+"d": "Monsieur Nuke est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_peggy.png": {
+"n": "Peggy Douz",
+"d": "Peggy Douz est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_sherlock.png": {
+"n": "L'Inspecteur",
+"d": "L'inspecteur d'académie est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_tippex.png": {
+"n": "Tippex",
+"d": "Tippex le chien est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/assist_tizoc.png": {
+"n": "Tizoc",
+"d": "Tizoc le pigeon est disponible"
+},
+"teacherstory/teacher-story.com/img/icons/boredom.png": {
+"n": "ts_bor"
+},
+"teacherstory/teacher-story.com/img/icons/coffre.png": {
+"n": "Professionneur",
+"d": "Possède les 101 premiers objets confiscables. Depuis, il y en a d'autres, argll..."
+},
+"teacherstory/teacher-story.com/img/icons/facep2.png": {
+"n": "Patience",
+"d": "La Valeur du Présent. Représentée par le professeur James Norray."
+},
+"teacherstory/teacher-story.com/img/icons/gametrot.png": {
+"n": "Game Trotter - niveau 1",
+"d": "Vos connaissances en jeux vidéo sont suffisantes pour prétendre au premier niveau du titre Game Trotter."
+},
+"teacherstory/teacher-story.com/img/icons/ghost.png": {
+"n": "Wordbusters",
+"d": "Vous avez retrouvé l'arsenal anti-fantômes de Charlotte : pac a poltron, piaige a feNthome, gigot mette, pécto lunnettes, et pécaheu."
+},
+"teacherstory/teacher-story.com/img/icons/gold.gif": {
+"n": "ts_gold"
+},
+"teacherstory/teacher-story.com/img/icons/gort2.png": {
+"n": "Cybernéticien V2",
+"d": "Vous avez assemblé la version Mark II de Gort."
+},
+"teacherstory/teacher-story.com/img/icons/hat1.png": {
+"n": "Chapeau de cow-boy",
+"d": "Représentée par le shérif John Norray - Né en 1864, disparu à cheval le 21 décembre 1901 à Groom Lake."
+},
+"teacherstory/teacher-story.com/img/icons/hat10.png": {
+"n": "Bois de rennes",
+"d": "Félicitations ! Vous avez trouvé des bois de rennes."
+},
+"teacherstory/teacher-story.com/img/icons/hat11.png": {
+"n": "Chapeau de neige",
+"d": "Félicitations ! Vous avez trouvé un chapeau en forme de tête de bonhomme de neige."
+},
+"teacherstory/teacher-story.com/img/icons/hat2.png": {
+"n": "Tricorne de capitaine",
+"d": "Représentée par le capitaine Jack Mc Norroy - Né en 1702, disparu en mer le 21 décembre 1740 au nord-ouest de Porto Rico."
+},
+"teacherstory/teacher-story.com/img/icons/hat3.png": {
+"n": "Heaume de chevalier",
+"d": "Représenté par le templier Jean de Nauret - Né en 1410, disparu mystérieusement le 21 décembre 1482 au pic de Bugarach."
+},
+"teacherstory/teacher-story.com/img/icons/hat4.png": {
+"n": "Casque romain",
+"d": "Représenté par le général Julius Caius Norius - Né en -52 av JC, disparu la nuit du 21 décembre en 0 pendant JC dans l'archipel de Santorin."
+},
+"teacherstory/teacher-story.com/img/icons/hat5.png": {
+"n": "Coiffe égyptienne",
+"d": "Représenté par l'architecte Noris - Né aux environs de -7000 av JC, disparu mystérieusement un 21 décembre sur le plateau de Gizeh."
+},
+"teacherstory/teacher-story.com/img/icons/hat6.png": {
+"n": "Bonnet péruvien",
+"d": "Représentée par le grand prêtre Naruhatl - Né aux environs de -12000 av JC, disparu mystérieusement un 21 décembre à Puma Punku."
+},
+"teacherstory/teacher-story.com/img/icons/hat7.png": {
+"n": "Crâne de dinosaure",
+"d": "Représenté par le chasseur Noru'k - Apparu mystérieusement au Crétacé il y a 65 millions d'années dans le Yucatan."
+},
+"teacherstory/teacher-story.com/img/icons/hat8.png": {
+"n": "Masque de catch",
+"d": "La Valeur du Présent. Représentée par le professeur James Norray."
+},
+"teacherstory/teacher-story.com/img/icons/hat9.png": {
+"n": "Bonnet de Noël",
+"d": "Félicitations ! Vous avez trouvé un bonnet de Noël."
+},
+"teacherstory/teacher-story.com/img/icons/kissmAll.png": {
+"n": "Sacré comique !",
+"d": "Le roi des blagues Kissmar, c'est vous."
+},
+"teacherstory/teacher-story.com/img/icons/legend.png": {
+"n": "Je suis une Légende",
+"d": "La Valeur du Présent. Représentée par le professeur James Norray."
+},
+"teacherstory/teacher-story.com/img/icons/legend2.png": {
+"n": "Je suis une Légende",
+"d": "La Valeur du Présent. Représentée par le professeur James Norray."
+},
+"teacherstory/teacher-story.com/img/icons/life.png": {
+"n": "ts_life"
+},
+"teacherstory/teacher-story.com/img/icons/life2.png": {
+"n": "ts_life2"
+},
+"teacherstory/teacher-story.com/img/icons/noel2013.png": {
+"n": "Mon beau sapin",
+"d": "Alors... Boule de neige, boule de noël, branche de sapin, cadeau pourri, boite de chocolats, peluche Jésus, et peluche Moïse... Le compte y est, vous avez confisqué tous les trucs de Noël des élèves. bravo !"
+},
+"teacherstory/teacher-story.com/img/icons/pattes.png": {
+"n": "Bas les pattes !",
+"d": "Vous avez récupéré la collection des sales paluches collantes. Elles sont toutes recouvertes de poussière et de miettes diverses... Beurk !"
+},
+"teacherstory/teacher-story.com/img/icons/plush.png": {
+"n": "Eleveur de peluches",
+"d": "Vous avez adopté toutes les peluches des élèves !"
+},
+"teacherstory/teacher-story.com/img/icons/rabsolu.png": {
+"n": "Gardienne du Rose Absolu",
+"d": "Vous êtes en possession de tous les objets roses confiscables du jeu. Vous êtes maintenant une gardienne du Rose Absolu. Félicitations !"
+},
+"teacherstory/teacher-story.com/img/icons/science.png": {
+"n": "Apprenti sorcier",
+"d": "Voilà de quoi faire quelques expériences intéressantes au delà de la physique et l'esprit."
+},
+"teacherstory/teacher-story.com/img/icons/small_xp.gif": {
+"n": "ts_xp"
+},
+"teacherstory/teacher-story.com/img/icons/smileyb.png": {
+"n": "Smilectionneur",
+"d": "Vous avez récupéré la première saison de la collection des badges Smileys."
+},
+"teacherstory/teacher-story.com/img/icons/toilet.png": {
+"n": "Gardien des Toilettes",
+"d": "Vous avez interdit à 100 élèves d'aller aux WC."
+},
+"teacherstory/teacher-story.com/img/items/Apple.png": {
+"n": "Pomme",
+"d": "Une pomme. Mordez une fois dedans pour la 'norriser', elle aura bien plus de valeur !"
+},
+"teacherstory/teacher-story.com/img/items/Arbalete.png": {
+"n": "Arbalête en papier",
+"d": "Une arbalète en papier... Le pire, c'est qu'elle fonctionne très bien."
+},
+"teacherstory/teacher-story.com/img/items/Arbitre.png": {
+"n": "L'Arbitre",
+"d": "L'Arbitre du jeu Labrute en figurine de latex. Il ne s'est jamais battu, mais c'est lui qui a du se prendre le plus de coups."
+},
+"teacherstory/teacher-story.com/img/items/Assassin.png": {
+"n": "Insigne Assassin's Craie",
+"d": "C'est un arrache-agrafes... Ils s'en servent pour briser les craies. On dirait l'insigne d'une célèbre société secrète."
+},
+"teacherstory/teacher-story.com/img/items/Badgeev.png": {
+"n": "Badge Evolution",
+"d": "Un badge smiley avec trois yeux."
+},
+"teacherstory/teacher-story.com/img/items/Badgeha.png": {
+"n": "Badge Happy",
+"d": "Un badge smiley particulièrement heureux."
+},
+"teacherstory/teacher-story.com/img/items/Badgeno.png": {
+"n": "Badge de la Nuit",
+"d": "Un badge sombre on dirait que les yeux et la bouche brillent dans le noir."
+},
+"teacherstory/teacher-story.com/img/items/Badgepi.png": {
+"n": "Badge pirate",
+"d": "Un badge smiley pirate borgne."
+},
+"teacherstory/teacher-story.com/img/items/Badgero.png": {
+"n": "Badge rose",
+"d": "Un badge rose."
+},
+"teacherstory/teacher-story.com/img/items/Badgeso.png": {
+"n": "Badge Smiley Original",
+"d": "C'est la mode, les smileys. Ce sont des badges, mais un jour ils changeront de support et révolutionneront le monde de la communication."
+},
+"teacherstory/teacher-story.com/img/items/Badgewa.png": {
+"n": "Badge Watcher",
+"d": "Un badge smiley avec une petite éclaboussure de sang. Fausse, bien sûr !"
+},
+"teacherstory/teacher-story.com/img/items/Barby.png": {
+"n": "Tête de Barbibi",
+"d": "C'est une tête de poupée. Elle sourit encore."
+},
+"teacherstory/teacher-story.com/img/items/BaseBall.png": {
+"n": "Balle de Baseball",
+"d": "Une balle de Baseball. Ça... ça peut faire mal. Vraiment mal."
+},
+"teacherstory/teacher-story.com/img/items/BigReBall.png": {
+"n": "Balle rebondissante géante",
+"d": "Une grosse balle rebondissante. C'est très tentant de la balancer très fort contre le mur."
+},
+"teacherstory/teacher-story.com/img/items/BillAb.png": {
+"n": "Bille araignée bleue",
+"d": "C'est une bille araignée bleue."
+},
+"teacherstory/teacher-story.com/img/items/BillAl.png": {
+"n": "Bille abeille",
+"d": "C'est une bille abeille."
+},
+"teacherstory/teacher-story.com/img/items/BillAo.png": {
+"n": "Bille araignée orange",
+"d": "C'est une bille araignée orange."
+},
+"teacherstory/teacher-story.com/img/items/BillAv.png": {
+"n": "Bille araignée verte",
+"d": "C'est une bille araignée verte."
+},
+"teacherstory/teacher-story.com/img/items/BillM.png": {
+"n": "Bille météorite",
+"d": "C'est une bille météorite du plus bel effet !"
+},
+"teacherstory/teacher-story.com/img/items/BillO1.png": {
+"n": "Oeil de chat bleu",
+"d": "C'est une bille oeil de chat bleu."
+},
+"teacherstory/teacher-story.com/img/items/BillO2.png": {
+"n": "Oeil de chat jaune",
+"d": "C'est une bille oeil de chat jaune."
+},
+"teacherstory/teacher-story.com/img/items/BillO3.png": {
+"n": "Oeil de chat blanc",
+"d": "C'est une bille oeil de chat blanc."
+},
+"teacherstory/teacher-story.com/img/items/BillOr.png": {
+"n": "Bille orque",
+"d": "C'est une bille orque."
+},
+"teacherstory/teacher-story.com/img/items/BillP.png": {
+"n": "Bille pétrole",
+"d": "C'est une bille pétrole."
+},
+"teacherstory/teacher-story.com/img/items/BillT.png": {
+"n": "Bille tortue",
+"d": "C'est une bille tortue."
+},
+"teacherstory/teacher-story.com/img/items/BluePrint.png": {
+"n": "Blueprint de Gort",
+"d": "On dirait le plan industriel d'un robot humanoïde nommé Gort. Il est signé 'Kevin Norray', et 'ideée de chariotte' a été rajouté au crayon."
+},
+"teacherstory/teacher-story.com/img/items/Boitier.png": {
+"n": "Appareil photo",
+"d": "C'est un appareil photo P-Skool pour enfant."
+},
+"teacherstory/teacher-story.com/img/items/Brutor.png": {
+"n": "Brutor Le Cruel",
+"d": "C'est une figurine Labrute en latex. Celle-ci représente Brutor Le Cruel."
+},
+"teacherstory/teacher-story.com/img/items/CapuchonB.png": {
+"n": "Capuchon bleu",
+"d": "Beurk, un capuchon tout mordillé... Celui-ci est bleu."
+},
+"teacherstory/teacher-story.com/img/items/CapuchonN.png": {
+"n": "Capuchon noir",
+"d": "C'est un capuchon de stylo noir."
+},
+"teacherstory/teacher-story.com/img/items/CapuchonR.png": {
+"n": "Capuchon rouge",
+"d": "Un capuchon tout mordillé... Celui-ci est rouge, et... Ho ! Il reste même un peu de salive dedans !"
+},
+"teacherstory/teacher-story.com/img/items/CapuchonV.png": {
+"n": "Capuchon vert",
+"d": "C'est un capuchon de stylo vert."
+},
+"teacherstory/teacher-story.com/img/items/CatGirl.png": {
+"n": "Catgirl",
+"d": "Une autre figurine Labrute officielle. Elle ne tient pas debout... En fait c'est pire : elle tient debout, mais seulement quelques secondes. C'est énervant !"
+},
+"teacherstory/teacher-story.com/img/items/Cerbere.png": {
+"n": "Peluche de Cerbère le poney",
+"d": "La peluche de Cerbère le Poney. C'était risqué de confisquer ça à une gamine..."
+},
+"teacherstory/teacher-story.com/img/items/Choco.png": {
+"n": "Boite de chocolat",
+"d": "Une boite de Boule Praliné."
+},
+"teacherstory/teacher-story.com/img/items/ChupC.png": {
+"n": "Chupi Chupa au chocolat",
+"d": "Une sucette au chocolat. Plutôt étrange comme parfum pour une sucette."
+},
+"teacherstory/teacher-story.com/img/items/ChupCo.png": {
+"n": "Chupi Chupa au coca",
+"d": "Une sucette au coca, c'est toujours celle-là qu'on veut. Celle-ci est glacée. Etrange..."
+},
+"teacherstory/teacher-story.com/img/items/ChupF.png": {
+"n": "Chupi Chupa à la fraise",
+"d": "Une sucette à la fraise."
+},
+"teacherstory/teacher-story.com/img/items/ChupO.png": {
+"n": "Chupi Chupa à l'orange",
+"d": "Une sucette à l'orange. Un classique."
+},
+"teacherstory/teacher-story.com/img/items/ChupP.png": {
+"n": "Chupi Chupa à la pomme",
+"d": "Une sucette à la pomme. C'est bon la pomme. Mais pourquoi est-elle gelée ?"
+},
+"teacherstory/teacher-story.com/img/items/Compas.png": {
+"n": "Compas",
+"d": "Un compas doré. Certains n'ont pas de problème de budget on dirait..."
+},
+"teacherstory/teacher-story.com/img/items/Cristal.png": {
+"n": "Boule de Cristal",
+"d": "Une boule de cristal... en plastique. Probablement pour essayer de deviner la note de leur prochain devoir."
+},
+"teacherstory/teacher-story.com/img/items/Dent2.png": {
+"n": "Dentier du Doyen",
+"d": "Mais comment ont-ils réussi à avoir ça ?... Il y a encore un grain de riz collé dessus."
+},
+"teacherstory/teacher-story.com/img/items/Dentier.png": {
+"n": "Dents de vampire",
+"d": "Un dentier de vampire. Un grain de riz y est coincé, sûrement de la cantine."
+},
+"teacherstory/teacher-story.com/img/items/DiamB.png": {
+"n": "Pierre précieuse",
+"d": "C'est un faux diamant en plastique. Vu son indice de réfraction de 1.491, c'est de l'acrylique sans aucun doute."
+},
+"teacherstory/teacher-story.com/img/items/DiamJ.png": {
+"n": "Pierre précieuse jaune",
+"d": "Une topaze impériale ! Sa double réfraction et ses index réfringents confirment son authenticité."
+},
+"teacherstory/teacher-story.com/img/items/DiamM.png": {
+"n": "Pierre précieuse violette",
+"d": "Une fausse améthyste en acrylique... Ca n'a aucune valeur."
+},
+"teacherstory/teacher-story.com/img/items/DiamR.png": {
+"n": "Pierre précieuse rouge",
+"d": "C'est un faux rubis en plastique. Son reflet à la lumière du soleil ne correspond pas, ça crève les yeux."
+},
+"teacherstory/teacher-story.com/img/items/DiamV.png": {
+"n": "Pierre précieuse verte",
+"d": "C'est une grossière imitation d'émeraude en plastique... C'est gravé 'Made in Taiwan'."
+},
+"teacherstory/teacher-story.com/img/items/Dollar.png": {
+"n": "One Dollar Man",
+"d": "Une figurine articulée d'une superstar du catch. Lui, c'est One Dollar Man. Un sacré frimeur celui-là."
+},
+"teacherstory/teacher-story.com/img/items/DollyP1.png": {
+"n": "Dolly Pocket Salon de Coiffure",
+"d": "C'est comme une boîte avec un petit monde à l'intérieur. Il y a aussi de minuscules figurines. Ca a l'air fragile."
+},
+"teacherstory/teacher-story.com/img/items/DollyPM.png": {
+"n": "Dolly Pocket Pop Star",
+"d": "Un jouet pour fille. On dirait la scène d'une émission télévisée de nouvelles stars, en tout petit."
+},
+"teacherstory/teacher-story.com/img/items/DollyPVT.png": {
+"n": "Dolly Pocket Forêt Enchantée",
+"d": "Quand on ouvre cette boite, les arbres se déplient. Attention de ne pas faire tomber les minuscules personnages à l'intérieur."
+},
+"teacherstory/teacher-story.com/img/items/DoubleWgun.png": {
+"n": "Double pistolets à eau",
+"d": "Deux pistolets à eau pour le prix d'un ! Ca sera utile dans quelques années, quand Hordes sera sorti."
+},
+"teacherstory/teacher-story.com/img/items/Dundee.png": {
+"n": "Alligator Dundee",
+"d": "Alligator Dundee, une figurine en latex du jeu de récré Labrute."
+},
+"teacherstory/teacher-story.com/img/items/Ectog.png": {
+"n": "pécto lunnettes",
+"d": "'Ecto lunettes' sans doute... Des rouleaux de papier WC scotchés sur des lunettes noires en plastique."
+},
+"teacherstory/teacher-story.com/img/items/Elastique.png": {
+"n": "Elastique",
+"d": "Un élastique. Il a fait mal celui-là... Ça pique encore."
+},
+"teacherstory/teacher-story.com/img/items/Enjo.png": {
+"n": "Enjoliveur",
+"d": "Un enjoliveur de voiture. Probablement trouvé sur le bord du troittoir."
+},
+"teacherstory/teacher-story.com/img/items/EpeeGarde.png": {
+"n": "Garde d'épée",
+"d": "Une garde d'épée. Il y a un oeil de saumon collé qui a été peint en rouge... Pouah, ça pue !"
+},
+"teacherstory/teacher-story.com/img/items/EpeeLame1.png": {
+"n": "Morceau de lame",
+"d": "On dirait une lame en plastique. Il est écrit 'La lame s'allume en'. La suite doit être sur un autre morceau. C'est étrange, on dirait qu'elle sent le poisson..."
+},
+"teacherstory/teacher-story.com/img/items/EpeeLame2.png": {
+"n": "Morceau de lame",
+"d": "Un morceau de lame en plastique. Il est écrit 'vert quand un'. Le reste doit être sur d'autres morceaux."
+},
+"teacherstory/teacher-story.com/img/items/EpeeLame3.png": {
+"n": "Morceau de lame",
+"d": "Un morceau de lame en plastique. Il est écrit 'prof est proche.'. Le début doit être sur un autre morceau."
+},
+"teacherstory/teacher-story.com/img/items/EpeeManche.png": {
+"n": "Poignée d'épée",
+"d": "Un morceau d'épée. C'est la poignée, il faut récupérer les autres bouts."
+},
+"teacherstory/teacher-story.com/img/items/EpeePointe.png": {
+"n": "Pointe de lame",
+"d": "Une pointe de lame en plastique. Heureusement, elle est complètement inoffensive. Il doit y avoir le reste quelque part."
+},
+"teacherstory/teacher-story.com/img/items/Equerre.png": {
+"n": "Equerre",
+"d": "Une équerre en or massif."
+},
+"teacherstory/teacher-story.com/img/items/Euler.png": {
+"n": "Disque d'Euler",
+"d": "La composition de ce disque lui permet de tourner comme une pièce pendant trois minutes. Il s'arrêtee à cause du frottement sur le socle."
+},
+"teacherstory/teacher-story.com/img/items/FifiT.png": {
+"n": "Fifi Brin de Titane",
+"d": "Une figurine Labrute en latex. Elle en a pris des gnons, celle-là."
+},
+"teacherstory/teacher-story.com/img/items/Flash.png": {
+"n": "Flash",
+"d": "C'est un flash pour appareil photo P-Skool."
+},
+"teacherstory/teacher-story.com/img/items/Fourchette.png": {
+"n": "Fourchette",
+"d": "Une fourchette en inox... N'importe quoi."
+},
+"teacherstory/teacher-story.com/img/items/Freemasson.png": {
+"n": "Franc-Maçon",
+"d": "Vous avez recomposé l'insigne d'un de vos ancêtres avec les objets qu'il vous a transmis à travers les siècles par l'histoire de cette école. Il savait que vous les retrouveriez."
+},
+"teacherstory/teacher-story.com/img/items/FullAPN.png": {
+"n": "Paparazzi",
+"d": "Le flash et l'objectif ont été montés sur le boitier. Ce n'est pas du matos de pro, mais la qualité semble correcte."
+},
+"teacherstory/teacher-story.com/img/items/Gameboite.png": {
+"n": "Gameboite",
+"d": "C'est une Gameboite, la toute nouvelle console portable. Elle n'a plus de pile..."
+},
+"teacherstory/teacher-story.com/img/items/Gamjir.png": {
+"n": "Gamjir",
+"d": "C'est une console portable, la célèbre Gamjir ! Elle est noire, mais la couleur est à l'intérieur."
+},
+"teacherstory/teacher-story.com/img/items/Gift.png": {
+"n": "Cadeau",
+"d": "Un cadeau. Pas de bruit, pas de tic-tac suspect... Mais alors, pourquoi est-il arrivé jusque ici sans avoir été ouvert ? Il faut noter qu'il est très laid avec son ruban adhésif marron pour cartons..."
+},
+"teacherstory/teacher-story.com/img/items/Glubl.png": {
+"n": "Main collante bleue",
+"d": "Une main gluante bleue. Il y a des miettes collées dessus, c'est vaiment dégueu..."
+},
+"teacherstory/teacher-story.com/img/items/Gluja.png": {
+"n": "Main collante jaune",
+"d": "Une main collante jaune toute crasseuse... mais qui a envie de confisquer ça ?"
+},
+"teacherstory/teacher-story.com/img/items/Gluro.png": {
+"n": "Main collante rose",
+"d": "Une main collante rose. Enfin, rose-gris-jaune-poussière plutôt."
+},
+"teacherstory/teacher-story.com/img/items/Gluve.png": {
+"n": "Main collante verte",
+"d": "Une main collante verte qu'on claque contre le mur. Ou contre ses voisins..."
+},
+"teacherstory/teacher-story.com/img/items/Gomo.png": {
+"n": "Peluche Gomola",
+"d": "Une grosse mouche bleue en peluche. Pardon, pas une mouche, une tzongre."
+},
+"teacherstory/teacher-story.com/img/items/Gort.png": {
+"n": "Plan de Gort",
+"d": "On dirait le plan d'un robot humanoïde... Il est signé chariottte. Pas de doute, c'est bien à elle."
+},
+"teacherstory/teacher-story.com/img/items/GortBD.png": {
+"n": "Bras droit de Gort",
+"d": "Le bras droit d'un robot. On dirait qu'il peut s'enclencher dans une autre partie."
+},
+"teacherstory/teacher-story.com/img/items/GortBG.png": {
+"n": "Bras gauche de Gort",
+"d": "C'est le bras gauche d'un robot."
+},
+"teacherstory/teacher-story.com/img/items/GortBG2.png": {
+"n": "Bras gauche Mark II",
+"d": "Le bouclier de Capitaine Etats-Unis a été fixé sur l'avant bras. Ce n'est qu'une boucle de ceinture, mais l'effet est réussi."
+},
+"teacherstory/teacher-story.com/img/items/GortCorps.png": {
+"n": "Corps de Gort",
+"d": "On dirait le tronc d'un robot. Il manque les bras, les jambes, et la tête."
+},
+"teacherstory/teacher-story.com/img/items/GortCorps2.png": {
+"n": "Corps Mark II",
+"d": "L'écusson des Transformateurs a été fixé sur le plastron du robot. Il représente l'alliance entre les entités robotiques autonomes et les humains dans leur combat pour la Justice et la Liberté."
+},
+"teacherstory/teacher-story.com/img/items/GortJD.png": {
+"n": "Jambe droite de Gort",
+"d": "C'est une jambe de robot. La droite."
+},
+"teacherstory/teacher-story.com/img/items/GortJG.png": {
+"n": "Jambe gauche de Gort",
+"d": "C'est la jambe gauche d'un robot."
+},
+"teacherstory/teacher-story.com/img/items/GortTete.png": {
+"n": "Tête de Gort",
+"d": "C'est la tête d'un robot. Il faudrait trouver le reste."
+},
+"teacherstory/teacher-story.com/img/items/GortTete2.png": {
+"n": "Tête Mark II",
+"d": "Quelqu'un a ajouté un bandeau en tissu avec un coeur dessiné... Ca ne va pas du tout avec le reste !"
+},
+"teacherstory/teacher-story.com/img/items/Grenouille1.png": {
+"n": "Grenouille en papier",
+"d": "Une petite grenouille en papier. Elle saute pour de vrai quand on appuie à l'arrière et qu'on relâche."
+},
+"teacherstory/teacher-story.com/img/items/Grenouille2.png": {
+"n": "Grenouille en papier quadrillé",
+"d": "Une petite grenouille en papier. Celle-ci est faite avec du papier quadrillé, probablement d'un bloc-notes."
+},
+"teacherstory/teacher-story.com/img/items/Grenouille3.png": {
+"n": "Grenouille en papier millimétré",
+"d": "Une petite grenouille en papier. Celle-ci est faite avec du papier millimétré... Bah, c'est de la géométrie en 3D, après tout."
+},
+"teacherstory/teacher-story.com/img/items/Grenouille4.png": {
+"n": "Grenouille turbo",
+"d": "Une petite grenouille faite avec du transparent de rétro-projecteur. Cette matière plastifiée très rigide lui permet de faire des bonds de plusieurs mètres. Impressionnant !"
+},
+"teacherstory/teacher-story.com/img/items/Griffon.png": {
+"n": "The Griffon",
+"d": "The Griffon, mon catcheur préféré ! Il était formidable dans son match contre Super Warrior pour le titre mondial en 1988,"
+},
+"teacherstory/teacher-story.com/img/items/Grobra.png": {
+"n": "Grobra",
+"d": "Venu du nulle part c'est Grooobra ! Plus vif que le serpent c'est Grooobra ! Personne ne l'aperçoit c'est Grooobra ! Mais il est toujours là, c'est Grobra..."
+},
+"teacherstory/teacher-story.com/img/items/Gyro.png": {
+"n": "Gyroscope",
+"d": "Si on le lance, il tournera pendant des heures sans tenir compte de la gravité ou de la rotation de la planète."
+},
+"teacherstory/teacher-story.com/img/items/Igor.png": {
+"n": "peluche Igor",
+"d": "La peluche du plus célèbre bonhomme de neige."
+},
+"teacherstory/teacher-story.com/img/items/Jamb.png": {
+"n": "Jambe de Bonaparte",
+"d": "Voilà la jambe du squelette de la salle d'histoire-géo."
+},
+"teacherstory/teacher-story.com/img/items/Jesus.png": {
+"n": "Peluche de Jésus",
+"d": "Une peluche du petit Jésus. Quand on appuie dessus, il crie."
+},
+"teacherstory/teacher-story.com/img/items/Jetable.png": {
+"n": "Appareil photo jetable",
+"d": "C'est un appareil photo jetable pour enfant."
+},
+"teacherstory/teacher-story.com/img/items/Kalash.png": {
+"n": "Mitraillette en papier",
+"d": "Une mitraillette à l'échelle 1/1, faite entièrement en papier... Il y a presque de quoi être fier."
+},
+"teacherstory/teacher-story.com/img/items/Kazou.png": {
+"n": "Kazou Boy",
+"d": "Une figurine Labrute en latex. Le personnage est sensé taper avec un kazou géant."
+},
+"teacherstory/teacher-story.com/img/items/Ken.png": {
+"n": "Tête de Kon",
+"d": "La tête d'une poupée appelée Kon, le copain de la célèbre Barbibi."
+},
+"teacherstory/teacher-story.com/img/items/KissmB.png": {
+"n": "Blague Kissmar",
+"d": "Petite devinette : Tu connais l'histoire de la feuille de papier ? - Non. - Elle déchire !"
+},
+"teacherstory/teacher-story.com/img/items/KissmJ.png": {
+"n": "Blague Kissmar",
+"d": "Attention, blague jaune : Où les super héros vont-ils faire leurs courses ? Au Super Marché !"
+},
+"teacherstory/teacher-story.com/img/items/KissmN.png": {
+"n": "Blague Kissmar",
+"d": "Julien a une bonne idée pour sécher l'école : - Allô, c'est la maîtresse? Je vous téléphone pour vous dire que Julien est malade. - Et qui est à l'appareil ? - C'est mon papa !... On me l'a fait 7 fois cette semaine, celle-là... Et c'était pas sensé être des blagues."
+},
+"teacherstory/teacher-story.com/img/items/KissmR.png": {
+"n": "Blague Kissmar",
+"d": "Houla, blague rouge... Attention, c'est du lourd : Comment s'appelle la femelle du hamster. Hamsterdame (Amsterdam),"
+},
+"teacherstory/teacher-story.com/img/items/Knife.png": {
+"n": "Bowie",
+"d": "Un couteau australien... Il y a de quoi se débarasser d'un crocodile marin."
+},
+"teacherstory/teacher-story.com/img/items/Kurli.png": {
+"n": "Paquet de Kurli",
+"d": "Un paquet de Kurli coupable de beaucoup de bruit. Il est vide... dommage..."
+},
+"teacherstory/teacher-story.com/img/items/LancePierre.png": {
+"n": "Lance-pierres",
+"d": "Un lance-pierres qui lance des pierres."
+},
+"teacherstory/teacher-story.com/img/items/LaserB.png": {
+"n": "Laser pointeur bleu",
+"d": "Un laser pointeur bleu. On dirait presque un sabre laser, la classe."
+},
+"teacherstory/teacher-story.com/img/items/LaserO.png": {
+"n": "Laser pointeur orange",
+"d": "Un laser pointeur orange. C'est une longueur d'onde plutôt rare pour un laser."
+},
+"teacherstory/teacher-story.com/img/items/LaserR.png": {
+"n": "Laser pointeur rouge",
+"d": "Un laser pointeur rouge. On peut changer l'embout. Celui-ci projette 'SOS'."
+},
+"teacherstory/teacher-story.com/img/items/LaserV.png": {
+"n": "Laser pointeur vert",
+"d": "Un laser pointeur vert. Avec un peu de poussière de craie, on voit très bien le faisceau."
+},
+"teacherstory/teacher-story.com/img/items/Licorne.png": {
+"n": "Licorne gonflable",
+"d": "C'est un ballon de plage gonflable en forme de licorne."
+},
+"teacherstory/teacher-story.com/img/items/LukeL.png": {
+"n": "Luke Logan",
+"d": "C'est une figurine articulée de Luke Logan, une superstar du catch. "
+},
+"teacherstory/teacher-story.com/img/items/Machette.png": {
+"n": "Machette anti-zombies",
+"d": "Un anti-zombies sous forme de machette pour application locale."
+},
+"teacherstory/teacher-story.com/img/items/Mars.png": {
+"n": "Barre chocolatée Janvier",
+"d": "Un Janvier, et ça repart !"
+},
+"teacherstory/teacher-story.com/img/items/Marteau.png": {
+"n": "Marteau",
+"d": "Un marteau. N'importe quoi... Au moins, celui-ci ne me cassera plus la tête."
+},
+"teacherstory/teacher-story.com/img/items/Maurice.png": {
+"n": "Chuck Maurice",
+"d": "C'est la figurine de Chuck Maurice du jeu Labrute. Presque aussi puissant que le vrai."
+},
+"teacherstory/teacher-story.com/img/items/Maxi.png": {
+"n": "Maximan",
+"d": "Un petit gladiateur en latex du jeu Labrute."
+},
+"teacherstory/teacher-story.com/img/items/Mister.png": {
+"n": "Mister V",
+"d": "La figurine de Mister V, un combattant de Labrute très puissant en fin de partie. C'est vraiment... la dernière chance, au dernier moment !"
+},
+"teacherstory/teacher-story.com/img/items/MkbaL.png": {
+"n": "Merkaba Pierre de Lune",
+"d": "C'est une Merkaba en Pierre de Lune. Une roche spirituelle taillée en forme de deux tétraèdres imbriqués l'un dans l'autre. Mais où ont-ils trouvé ça ?"
+},
+"teacherstory/teacher-story.com/img/items/Moise.png": {
+"n": "Peluche de Moïse",
+"d": "La peluche de Moïse, un des premiers X-Man de l'humanité."
+},
+"teacherstory/teacher-story.com/img/items/Moonp.png": {
+"n": "Moon Patrouille",
+"d": "La disquette 5 pouces 1/4 d'un super jeu vidéo ! On controle un véhicule sur un terrain accidenté en tirant des projectiles devant pour detruire les obstacles, et en haut pour tuer les ennemis."
+},
+"teacherstory/teacher-story.com/img/items/Mototr.png": {
+"n": "Moto Tracer",
+"d": "Un des meilleurs jeu de moto avec Hang Off et Motocross Sadness."
+},
+"teacherstory/teacher-story.com/img/items/Mouta.png": {
+"n": "Peluche Chevalier Moutarde",
+"d": "C'est le Chevalier Moutarde de Swapou 2 en peluche."
+},
+"teacherstory/teacher-story.com/img/items/Nba.png": {
+"n": "Cartes de basket",
+"d": "La collection complète des logos des clubs de basket américains ! Quelle chance !"
+},
+"teacherstory/teacher-story.com/img/items/Objectif.png": {
+"n": "Objectif",
+"d": "Un objectif renforcé de caoutchouc pour pouvoir être manipulé en toute sécurité."
+},
+"teacherstory/teacher-story.com/img/items/OrangePong.png": {
+"n": "Balle de ping pong orange",
+"d": "Une balle de ping pong orange trois étoiles."
+},
+"teacherstory/teacher-story.com/img/items/Pablo.png": {
+"n": "Mysterious Pablo",
+"d": "Un jouet représentant Mysterious Pablo, une superstar du catch. Il a été champion en 1986. Mystérieusement, bien sûr."
+},
+"teacherstory/teacher-story.com/img/items/PackP.png": {
+"n": "Pack a poltron",
+"d": "Des bouteilles de lait, un tuyau d'arrosage, et un vinyle scotchés ensemble. Il est écrit dessus 'pac a poltron'. Ca doit sûrement être un 'pack à protons'."
+},
+"teacherstory/teacher-story.com/img/items/Pad.png": {
+"n": "P.A.D.",
+"d": "Planet After Death, un jeu de course futuriste sur une planète du futur détruite par un virus du futur."
+},
+"teacherstory/teacher-story.com/img/items/Pdc.png": {
+"n": "Pot de colle",
+"d": "Le fameux pot de colle qu'il faut étaler avec la palette. Ils sont tous dingues de l'odeur... snif... C'est vrai que ça sent bon... snnnnnnnif !!!"
+},
+"teacherstory/teacher-story.com/img/items/PinkPhone.png": {
+"n": "Téléphone portable",
+"d": "C'est un téléphone portable rose avec un petit troll accroché dessus."
+},
+"teacherstory/teacher-story.com/img/items/Piou.png": {
+"n": "Peluche Pioupiou",
+"d": "Une peluche Pioupiou, fabriquée en France. C'est bon pour l'économie ça !"
+},
+"teacherstory/teacher-story.com/img/items/Pke.png": {
+"n": "pécaheu",
+"d": "Si mes souvenirs sont exacts, ceci est censé représenter un PKE. Un appareil d'analyse spectrale."
+},
+"teacherstory/teacher-story.com/img/items/Pogs.png": {
+"n": "Pozg",
+"d": "Des Pozg authentiques à l'effigie de Frutiparc... Kaluga, Swapou... Il y a même les logos de Burning Kiwi !"
+},
+"teacherstory/teacher-story.com/img/items/Poney1.png": {
+"n": "Petit poney licorne",
+"d": "Un petit poney bleu. Celui-ci possède une corne frontale, probablement pour éventrer ses ennemis. Quelle violence..."
+},
+"teacherstory/teacher-story.com/img/items/Poney2.png": {
+"n": "Maman poney",
+"d": "Un poney rose avec une crinière mauve."
+},
+"teacherstory/teacher-story.com/img/items/Poney3.png": {
+"n": "Poney pégase",
+"d": "Un petit poney jaune. Il possède des ailes, ça doit lui permettre de voler... Voyons ça."
+},
+"teacherstory/teacher-story.com/img/items/Poney4.png": {
+"n": "Petit poney",
+"d": "C'est un petit poney rose pâle avec une crinière verte bleutée."
+},
+"teacherstory/teacher-story.com/img/items/Prehista.png": {
+"n": "Prehista",
+"d": "Une figurine Labrute en latex. On dirait une fille préhistorique avec des cheveux roses, des tongues en bois, et un os... Ils font vraiment n'importe quoi les designers..."
+},
+"teacherstory/teacher-story.com/img/items/Psyco.png": {
+"n": "gigot mette",
+"d": "Si mes souvenirs sont exacts, ceci est censé représenter un gigomètre, un appareil d'analyse spectrale. Celui-ci a été construit avec une moitié de valise de secours, des boites d'allumettes, et des puces."
+},
+"teacherstory/teacher-story.com/img/items/PuceN.png": {
+"n": "Puce noire démoniaque",
+"d": "La puce noire démoniaque ! Ce n'est pas trop tôt. Depuis le temps que vous rêviez de mettre la main dessus..."
+},
+"teacherstory/teacher-story.com/img/items/PuceR.png": {
+"n": "Puce rose",
+"d": "Une puce rose... Heureusement, celle-ci est hors d'état de nuire."
+},
+"teacherstory/teacher-story.com/img/items/PuceV.png": {
+"n": "Puce verte",
+"d": "Une de ces satanées puces... Au moins, celle-ci ne vous embêtera plus."
+},
+"teacherstory/teacher-story.com/img/items/Rabbit.png": {
+"n": "Peluche lapin bleu",
+"d": "Un lapin bleu. Vous aviez le même autrefois."
+},
+"teacherstory/teacher-story.com/img/items/Raider.png": {
+"n": "Catacomb Raider 2",
+"d": "La suite des aventures de la célèbre Lara Drift. Cette fois, l'histoire commence à Venise et se termine en Chine, en passant par les fonds marins. Le jeu tient sur une belle paire de CD."
+},
+"teacherstory/teacher-story.com/img/items/ReBall.png": {
+"n": "Balle rebondissante",
+"d": "Une balle rebondissante. Elle n'était pas facile à attraper !"
+},
+"teacherstory/teacher-story.com/img/items/Ring.png": {
+"n": "Anneau de la table du milieu",
+"d": "Un anneau en plastique doré. Il vient probablement de la table du milieu..."
+},
+"teacherstory/teacher-story.com/img/items/Rototo.png": {
+"n": "Peluche Rototo",
+"d": "Une peluche représentant une étrange créature. Mon voisin avait la même."
+},
+"teacherstory/teacher-story.com/img/items/SchmollB.png": {
+"n": "Schmoll bleu",
+"d": "C'est un Schmoll bleu malpoli qui tire la langue..."
+},
+"teacherstory/teacher-story.com/img/items/SchmollC.png": {
+"n": "Schmoll cyan",
+"d": "Un nouveau Schmoll, il doit faire partie d'une nouvelle collection. Il est vraiment très cyan celui là."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF1.png": {
+"n": "Schmoll phosphorescent",
+"d": "EC'est le Schmoll vert version fluorescente."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF2.png": {
+"n": "Schmoll phosphorescent",
+"d": "Le Schmoll jaune version qui brille dans le noir."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF3.png": {
+"n": "Schmoll phosphorescent",
+"d": "Le Schmoll phosphorescent, il brille dans le noir. Ils m'en ont fait voir de toutes les couleurs ces trucs là..."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF4.png": {
+"n": "Schmoll phosphorescent",
+"d": "C'est le Schmoll orange débile, on le reconnait bien."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF5.png": {
+"n": "Schmoll phosphorescent",
+"d": "C'est le Schmoll rose. Sauf qu'il n'est pas rose et qu'il brille dans le noir."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF6.png": {
+"n": "Schmoll phosphorescent",
+"d": "Un Schmoll lumineux... Beurk, on dirait qu'il a un truc sur la tête..."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF7.png": {
+"n": "Schmoll phosphorescent",
+"d": "C'est la version fluo du Schmoll pourpre mystérieux qui ressemble à une tentacule. Mais où est-ce que je l'ai déjà vu, ce truc ?"
+},
+"teacherstory/teacher-story.com/img/items/SchmollF8.png": {
+"n": "Schmoll phosphorescent",
+"d": "Il a une vraie tête d'illuminé celui-là."
+},
+"teacherstory/teacher-story.com/img/items/SchmollF9.png": {
+"n": "Schmoll phosphorescent",
+"d": "Ce Schmoll est beaucoup moins cyan que son homologue coloré."
+},
+"teacherstory/teacher-story.com/img/items/SchmollJ.png": {
+"n": "Schmoll jaune",
+"d": "Quel beau sourire..."
+},
+"teacherstory/teacher-story.com/img/items/SchmollO.png": {
+"n": "Schmoll orange",
+"d": "Un Schmoll orange. Il a l'air complètement débile."
+},
+"teacherstory/teacher-story.com/img/items/SchmollP.png": {
+"n": "Schmoll pourpre",
+"d": "Ce Schmoll me fait penser à quelque chose, mais je n'arrive pas à mettre le doigt dessus..."
+},
+"teacherstory/teacher-story.com/img/items/SchmollR.png": {
+"n": "Schmoll rose",
+"d": "C'est un truc rose sans cheveux avec un ruban dans les cheveux."
+},
+"teacherstory/teacher-story.com/img/items/SchmollRg.png": {
+"n": "Schmoll rouge",
+"d": "On dirait une espèce de bernard l'hermite débile. Un schmollusque quoi."
+},
+"teacherstory/teacher-story.com/img/items/SchmollV.png": {
+"n": "Schmoll vert",
+"d": "Un petit truc vert qui tire la langue."
+},
+"teacherstory/teacher-story.com/img/items/SchmollVr.png": {
+"n": "Schmoll vert",
+"d": "Encore un Schmoll. Il a l'air d'avoir un sérieux problème mental celui-là."
+},
+"teacherstory/teacher-story.com/img/items/Scoubi2.png": {
+"n": "Scoubidou bleu",
+"d": "Un scoubidou bleu et blanc."
+},
+"teacherstory/teacher-story.com/img/items/Scoubidou.png": {
+"n": "Scoubidou",
+"d": "Un scoubidou rouge et jaune. Un classique de forme carrée avec deux fils."
+},
+"teacherstory/teacher-story.com/img/items/Sheep.png": {
+"n": "Mouton en peluche",
+"d": "Une peluche de mouton. On dirait qu'elle vient de Majority. Il y a un nom écrit au feutre sur l'étiquette : 'Silvertiger'."
+},
+"teacherstory/teacher-story.com/img/items/SnowBall.png": {
+"n": "Boule de neige",
+"d": "Une boule de neige. Ça va pas être facile de la restituer à la fin de l'année scolaire..."
+},
+"teacherstory/teacher-story.com/img/items/Starmas.png": {
+"n": "Etoile de Noël",
+"d": "Une étoile de sapin de Noël qu'on place en haut du sapin. C'est une réprsentation de l'étoile Sirius que les rois mages ont suivi. Eux, ils représentent les trois étoiles de la ceinture d'Orion."
+},
+"teacherstory/teacher-story.com/img/items/Stunts.png": {
+"n": "Stunts 5D",
+"d": "La disquette HD (haute densité) d'un jeu de course en 5 dimensions ! C'est incroyable ! En plus, on peut créer ses propres circuits avec des tremplins, des loopings, des virages levés... Par contre, la musique saoule rapidement... Surtout en PC Speaker."
+},
+"teacherstory/teacher-story.com/img/items/Sucre.png": {
+"n": "Maître du sucre",
+"d": "Vous avez récupéré tous les parfum des sucettes Chupi Chupa. Dans le monde du collège, le maître du sucre est roi !"
+},
+"teacherstory/teacher-story.com/img/items/SuperW.png": {
+"n": "Super Warrior",
+"d": "La figurine de Super Warrior, une star du catch extrêmement célèbre."
+},
+"teacherstory/teacher-story.com/img/items/Taille.png": {
+"n": "Taille crayon chat",
+"d": "C'est un taille crayon en forme de chat."
+},
+"teacherstory/teacher-story.com/img/items/Talkie.png": {
+"n": "Talkie walkie des Forces Spéciales",
+"d": "Un vrai talkie walkie militaire. Il est lourd !"
+},
+"teacherstory/teacher-story.com/img/items/Tamagochi.png": {
+"n": "Tamagochi",
+"d": "C'est un vrai Tamagochi. Il sonne !... Il faut aller le promener. C'est le truc qu'il ne fallait surtout pas confisquer..."
+},
+"teacherstory/teacher-story.com/img/items/Tanka.png": {
+"n": "Tanka le Barbare",
+"d": "Encore une figurine Labrute en latex. C'est Tanka le barbare, la mascotte du jeu."
+},
+"teacherstory/teacher-story.com/img/items/Tdc.png": {
+"n": "Tube de colle",
+"d": "La colle liquide des travaux de bricolage. Ils s'en mettent sur les doigts pour ensuite la décoller comme de la peau... N'importe quoi."
+},
+"teacherstory/teacher-story.com/img/items/Telecran.png": {
+"n": "Télécran",
+"d": "C'est un écran rempli de sable. On peut dessiner des trucs en tournant les molettes !"
+},
+"teacherstory/teacher-story.com/img/items/TennisBall.png": {
+"n": "Balle de tennis",
+"d": "Une balle de tennis. Ça vous rappelle que vous avez un match ce week-end à Roland Garros."
+},
+"teacherstory/teacher-story.com/img/items/Totalin.png": {
+"n": "Total Inhalation",
+"d": "C'est un formidable jeu de stratégie, à couper le souffle."
+},
+"teacherstory/teacher-story.com/img/items/TotocheB.png": {
+"n": "Totoche bleue",
+"d": "Une totoche bleue."
+},
+"teacherstory/teacher-story.com/img/items/TotocheJ.png": {
+"n": "Totoche jaune",
+"d": "Une totoche jaune. C'est la mode en ce moment, les totoches."
+},
+"teacherstory/teacher-story.com/img/items/TotocheN.png": {
+"n": "Totoche noire des Enfers",
+"d": "Une totoche noire des Enfers super rare ! Quelle chance !"
+},
+"teacherstory/teacher-story.com/img/items/TotocheR.png": {
+"n": "Totoche rose",
+"d": "Tiens, une totoche rose. Vous ne l'aviez pas celle-là..."
+},
+"teacherstory/teacher-story.com/img/items/TotocheV.png": {
+"n": "Totoche verte",
+"d": "Une totoche verte. C'est joli le vert. Ca rappelle Frutiparc."
+},
+"teacherstory/teacher-story.com/img/items/ToupieB.png": {
+"n": "Toupie de combat bleue",
+"d": "Une toupie de combat bleue. Ça ne plaisante plus à la récré !"
+},
+"teacherstory/teacher-story.com/img/items/ToupieL1.png": {
+"n": "Toupie lumineuse",
+"d": "Une toupie de combat. Elle est petite, mais elle génère de la lumière quand elle tourne."
+},
+"teacherstory/teacher-story.com/img/items/ToupieL2.png": {
+"n": "Toupie Nébuleuse",
+"d": "La légendaire toupie Nébuleuse. La puissance de l'Univers entre vos mains !"
+},
+"teacherstory/teacher-story.com/img/items/ToupieR.png": {
+"n": "Toupie de combat Titan",
+"d": "Une grosse toupie de combat. Elle doit faire mal celle-là."
+},
+"teacherstory/teacher-story.com/img/items/ToupieV.png": {
+"n": "Toupie de combat verte",
+"d": "Une toupie de combat. Celle-ci est verte."
+},
+"teacherstory/teacher-story.com/img/items/Trap.png": {
+"n": "piaige a feNthome",
+"d": "Une poignée de casserole fixée sur une boite de chaussures. Mmm... Vu l'orthographe et l'ingéniosité, je crois savoir qui a fabriqué ça."
+},
+"teacherstory/teacher-story.com/img/items/Treemas.png": {
+"n": "Branche de sapin",
+"d": "Une arme redoutable ! Une fois plantées, les épines se détachent de la branche, comme le dard d'une abeille."
+},
+"teacherstory/teacher-story.com/img/items/TrollB.png": {
+"n": "Troll aux cheveux bleus",
+"d": "Un petit troll en plastique avec des cheveux bleus."
+},
+"teacherstory/teacher-story.com/img/items/TrollJ.png": {
+"n": "Troll aux cheveux jaunes",
+"d": "Un petit troll en plastique avec des cheveux jaunes."
+},
+"teacherstory/teacher-story.com/img/items/TrollM.png": {
+"n": "Troll aux cheveux mauves",
+"d": "Un petit troll en plastique avec des cheveux mauves."
+},
+"teacherstory/teacher-story.com/img/items/TrollO.png": {
+"n": "Troll aux cheveux orange",
+"d": "Un petit troll en plastique avec des cheveux orange."
+},
+"teacherstory/teacher-story.com/img/items/TrollR.png": {
+"n": "Troll aux cheveux roses",
+"d": "Un petit troll en plastique avec des cheveux roses. Il a une sale tête celui-là..."
+},
+"teacherstory/teacher-story.com/img/items/TrollV.png": {
+"n": "Troll aux cheveux verts",
+"d": "Un petit troll en plastique avec des cheveux verts."
+},
+"teacherstory/teacher-story.com/img/items/Tum.png": {
+"n": "The Unbelievable Machine",
+"d": "C'est la disquette d'un jeu vidéo, une sorte de puzzle. On doit déclencher un mécanisme en plaçant différents objets aux effets divers pour qu'une réaction en chaine se produise jusqu'à l'objectif."
+},
+"teacherstory/teacher-story.com/img/items/Turbo.png": {
+"n": "Motus Turbo Challenge 2",
+"d": "Un jeu de course qui ressemble beaucoup à Outfun. La musique est composée par le célèbre Barry Leitch. Do not copy this game !"
+},
+"teacherstory/teacher-story.com/img/items/Uhu.png": {
+"n": "Baton de colle OUHOU",
+"d": "De la colle. Tout le monde en a de la comme ça."
+},
+"teacherstory/teacher-story.com/img/items/UhuM.png": {
+"n": "Baton de colle OUHOU Magik",
+"d": "La version 'Magik' du célèbre baton de colle. Il y a un colorant pour voir où on applique la colle. On dirait du rouge à lèvres... Ca pourrait être un bon piège pour les bavardes. Il suffirait juste de changer l'étiquette."
+},
+"teacherstory/teacher-story.com/img/items/WaterGun.png": {
+"n": "Pistolet à eau",
+"d": "Un pistolet à eau. Comme tous les pistolets à eau, il fuit... Evidemment..."
+},
+"teacherstory/teacher-story.com/img/items/WhitePong.png": {
+"n": "Balle de ping pong blanche",
+"d": "Une balle de ping pong blanche trois étoiles."
+},
+"teacherstory/teacher-story.com/img/items/XmasBall.png": {
+"n": "Boule de Noël",
+"d": "Une boule de Noël. Elle a l'air fragile, c'est étonnant qu'elle en soit arrivée là en vie."
+},
+"teacherstory/teacher-story.com/img/items/YoyoB.png": {
+"n": "Yoyo bleu",
+"d": "Un yoyo bleu. Il fonctionne bien, et ne s'emmêle pas."
+},
+"teacherstory/teacher-story.com/img/items/YoyoR.png": {
+"n": "Yoyo sonore",
+"d": "Un yoyo rouge et jaune. Il fait un son bizarre quand il remonte."
+},
+"teacherstory/teacher-story.com/img/items/pend.png": {
+"n": "Pendule",
+"d": "Un pendule artisanal fabriqué avec un bout de verre, une ficelle, et un boulon. Ca leur serait utile pour retrouver leurs objets perdus. Dommage qu'ils l'aient perdu aussi."
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/20.png": {
+"n": "20 sur 20",
+"d": "Nombre d'élèves battus en un coup"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Essaye-encore.png": {
+"n": "Essaye encore",
+"d": "Tippex le chien est disponible"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/GrandArt.png": {
+"n": "Du grand art !",
+"d": "Nombre d'élèves envoyés par vos amis que vous avez vaincu"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Incroyable.png": {
+"n": "Incroyable",
+"d": "Monsieur Dwayne le surveillant est disponible"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Non.png": {
+"n": "Non",
+"d": "Nombre d'élèves envoyés par vos amis que vous avez vaincu"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/OldSmiley.png": {
+"n": "Smiley old school",
+"d": "Nombre d'élèves battus en un coup"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Omg.png": {
+"n": "Omg ! ",
+"d": "L'inspecteur d'académie est disponible"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/PeutMieux.png": {
+"n": "Peut mieux faire",
+"d": "Nombre d'élèves battus en un coup"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Plus1.png": {
+"n": "+1",
+"d": "Nombre d'élèves envoyés par vos amis que vous avez vaincu"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Pompe.png": {
+"n": "Pompes",
+"d": "Mme Muzot est disponible"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Tb.png": {
+"n": "Très bien",
+"d": "Nombre d'élèves battus en un coup"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/What.png": {
+"n": "What ? ! ",
+"d": "Monsieur Nuke est disponible"
+},
+"teacherstory/teacher-story.com/img/loc/fr/notes/Zero.png": {
+"n": "Zéro pointé",
+"d": "Nombre d'élèves envoyés par vos amis que vous avez vaincu"
+}
+}
