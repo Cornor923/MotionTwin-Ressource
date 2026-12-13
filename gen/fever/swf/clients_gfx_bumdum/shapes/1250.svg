@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:ffdec="https://www.free-decompiler.com/flash" xmlns:xlink="http://www.w3.org/1999/xlink" ffdec:objectType="shape" height="200.65px" width="240.0px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1.0, 0.0, 0.0, 1.0, 120.0, 100.3)">
+    <path d="M120.0 100.35 L-120.0 100.35 -120.0 -100.3 120.0 -100.3 120.0 100.35" fill="url(#gradient0)" fill-rule="evenodd" stroke="none"/>
+  </g>
+  <defs>
+    <linearGradient gradientTransform="matrix(0.0, 0.0894, -0.1465, 0.0, 0.0, -11.5)" gradientUnits="userSpaceOnUse" id="gradient0" spreadMethod="pad" x1="-819.2" x2="819.2">
+      <stop offset="0.0" stop-color="#acd2dd"/>
+      <stop offset="1.0" stop-color="#e1f3fb"/>
+    </linearGradient>
+  </defs>
+</svg>

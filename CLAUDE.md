@@ -64,7 +64,7 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
 - Planche sans découpe dans le code : `gap` (écart de regroupement) et `groups` (rectangles = un morceau) règlent
   les morceaux ; `marks` peut lister des rectangles qui ne contiennent que des repères (Teacher Story).
 - Découpes lues dans le code d'un jeu : `slices_from` de games.json -> registre `SLICES` de `sheets.py` (Mush :
-  `mush.py`, tiles.xml et Data.hx/Data.ods ; Galaxy55 : `galaxy55.py`).
+  `mush.py`, tiles.xml et Data.hx/Data.ods ; Galaxy55 : `galaxy55.py` ; Fever : `pix_store.py`, `pix.Store` de Gfx.hx).
 - Hors archive : seule source extérieure à l'archive, `extra/` (versionné) : icônes Twinoid (`tools/twinoid_icons.py`)
   et jeux absents (`tools/wayback.py`, `SETS`), copies d'archive.org (`captures.json` -> fichiers, `sources.json`) ;
   jeux `local` de games.json avec `license` (licence Motion Twin, pas CC ; `holder` pour un autre ayant droit : Tower
@@ -72,10 +72,18 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
   vienne pas d'un serveur de Motion Twin ; écarter envois des membres, badges, logos de réseaux sociaux et de sites
   partenaires. Versions : `<nom>@<date>` (4e champ de `captures.json`) ; filtre modifié : `wayback.py
   --refilter`. archive.org refuse les connexions si on va trop vite : trois requêtes à la fois au plus,
-  téléchargements en arrière-plan.
+  téléchargements en arrière-plan. Boîtes des jeux de l'accueil de Twinoid : `twinoid_icons.py --boxes`
+  (`extra/twinoid/boxes.json`, pages en cache dans `MT_WORK/twinoid_accueil`) ; jamais de relevé en bloc de
+  `twinoid.com/file/` (envois des membres).
+- Jeu hors archive dont l'archive a pourtant le dossier (fait : Pioupiouz, Fever ; à faire : Arkadeo, Frutiparc) :
+  le jeu de l'archive prend l'id, l'ensemble archive.org devient `<id>_site` (`section: complements`, même `local`,
+  à sa place dans games.json) ; renommer aussi ses dossiers de MT_WORK (`<id>` -> `<id>_site`, rendu compris).
 - `.fla` : XFL lus par `xfl.py` ; binaires par `tools/fla_decoder/` (MIT, ne pas modifier) corrigé à l'import par
   `fla_patch.py` (formes, instances), `fla_archive.py` (numéros MFC, calques, bitmaps posés) et `fla_filters.py`
   (filtres) ; dans les deux cas symboles composés (`fla_compose.py`), animés image par image (`fla_timeline.py`,
   planche SVG `_planche.svg`). Une correction se vérifie contre un SWF compilé depuis le même `.fla` (FFDec
   `-swf2xml` : filtres, modes de fusion, matrices de chaque image des `DefineSprite`). Ne jamais lancer
   `build_catalog.py` derrière `| grep | head` : il vide `gen/` d'abord.
+- Bitmaps des `.fla` : souvent des images de référence d'autres auteurs (captures d'autres jeux, photos, illustrations
+  signées). Les revoir sur une planche contact à chaque intégration et les exclure par `chemin.fla#nom` (copies
+  comprises : un doublon d'un élément exclu devient sinon l'élément) ; vérifier aussi les symboles qui les posent.

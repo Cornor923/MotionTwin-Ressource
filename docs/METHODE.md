@@ -299,6 +299,16 @@ code, sont découpées par groupes de pixels ; pour `pictos.png`, `gap: 3` garde
 du professeur (« peut mieux faire », « non non et non !! ») et `groups` regroupe « du grand art », aux mots plus
 espacés. Aucun pixel n'est modifié : seul le cadrage des morceaux change.
 
+**Planches de Fever** (`slices_from: ["pix_store", "clients/run/src/Gfx.hx", "<store>"]`, `pix_store.py`) : le client
+remplit un `pix.Store` par planche (`games`, `hero`, `mod`, `inter`, `monsters`, `world`, `fx`, `illus`) ;
+`addIndex(nom)` nomme les images qui suivent et `slice(x, y, l, h, nb_x, nb_y)` découpe une case ou une rangée de
+cases. `pix_store.py` déroule les boucles `for (i in a...b)` et évalue les variables simples (listes de noms) ; une
+découpe retournée (`flipX`, `flipY`) ou refaite sur le même rectangle redessine les mêmes pixels et n'est pas reprise.
+736 morceaux nommés par le code, 46 morceaux de pixels hors découpes et la planche entière de `monsters.png` ; les sept
+premières planches ont un fond blanc (`background`), pas `illus.png`. Les bitmaps de
+`clients/run/obj/runResources.swf` sont ces mêmes planches (notées sur leurs morceaux) ; ceux de la visionneuse du monde
+(`clients/viewer/obj/runResources.swf`) en sont d'autres versions (autre taille ou autres pixels), montrées entières.
+
 **Planches à fond** (`background`, Snake et Odyssey) : le code du jeu rend transparent le blanc pur
 (`makeTransp(…, 0xFFFFFFFF)`). Ce blanc est ignoré pour trouver les morceaux et pour sauter les cases vides, mais il
 reste dans les pixels montrés. Un morceau dont le dessin (fond ôté) est identique à une ressource déjà présente,
@@ -336,7 +346,7 @@ décodés.
 ### 5.9 Fichiers .fla (`fla_items.py`, `xfl.py`, `fla_bin.py`, `fla_compose.py`, `vector_svg.py`)
 
 Tous les `.fla` du dossier d'un jeu sont lus (sauf `exclude`) : leurs symboles sont rendus en SVG, leurs bitmaps
-et leurs sons extraits. Deux formats :
+et leurs sons extraits. Un élément d'un `.fla` s'exclut seul par `chemin.fla#nom` dans `exclude`. Deux formats :
 - **XFL** (Flash CS5 et plus, archive ZIP de XML : les `.fla` d'Odyssey) — `xfl.py`. Flash écrit un répertoire
   central ZIP non standard : l'archive est lue par ses en-têtes locaux. Formes `DOMShape` (bords en twips :
   « ! x y », « | x y », « [ cx cy x y », nombres décimaux ou « #hex.hex » sur 24 bits signés, fraction en 256ᵉ),
@@ -417,9 +427,10 @@ Ce que l'archive Motion Twin n'a pas, la Wayback Machine l'a souvent gardé à l
 un jeu `local` de `games.json` (dossier `extra/<id>` du dépôt au lieu de l'archive), avec `license` : sous licence
 Motion Twin, pas sous CC BY-NC-SA (ligne « Licence » de la fiche, attribution copiée en conséquence, mention dans le
 pied de page). Les fichiers sont versionnés dans le dépôt : ils ne sont dans aucune archive à récupérer. Dans la page,
-ils restent à part de l'archive : la liste des jeux a une section « Archive Motion Twin », puis trois sections hors
-archive (`section` de `games.json`) : « Twinoid » (icônes et pictos), « Jeux absents de l'archive » et « Motion Twin »
-(site, publicités) ; un titre de section filtre toute la section (`#section=…`). L'en-tête compte à part l'archive
+ils restent à part de l'archive : la liste des jeux a une section « Archive Motion Twin », puis quatre sections hors
+archive (`section` de `games.json`) : « Compléments de l'archive » (fichiers des sites de jeux dont l'archive a le
+dossier), « Twinoid » (icônes et pictos), « Jeux absents de l'archive » et « Motion Twin » (site, publicités) ; un
+titre de section filtre toute la section (`#section=…`). L'en-tête compte à part l'archive
 officielle et le hors archive, et le pied de page donne la licence de chaque ensemble.
 
 Téléchargement commun (`wayback.py`) : chaque fichier tel que servi (`web.archive.org/web/<date>id_/<adresse>`, sans
@@ -461,10 +472,36 @@ nom de fichier de chaque icône) et les adresses des smileys. Adresses :
 `captures.json` liste les captures retenues ; `names.json` donne le nom et la description de chaque récompense, lus
 dans les listes de succès balise par balise (certaines ne sont pas du XML valide). Un sous-jeu par jeu.
 
+**Boîtes des jeux** (`twinoid_icons.py --boxes`, `extra/twinoid/twinoid/twinoid.com/file/`) : la liste des jeux de
+l'accueil de Twinoid montrait chaque jeu en boîte, image `twinoid.com/file/<n>_<clé>.png` (servie aussi par
+`data.twinoid.com/file/` à partir de 2014, même fichier) posée sur la boîte vide `img/design/gbox_bg.png`, sous
+`gbox_mask.png` (logo Twinoid, reflet) ; ces trois images d'interface sont déjà parmi les icônes. Ces adresses ne sont
+dans aucun dossier d'icônes (`/file/` sert aussi les envois des membres, jamais relevés en bloc) : le relevé lit les
+pages d'accueil archivées, une capture par mois et par langue (`twinoid.com/fr`, `en`, `es`, `de`, API CDX
+`collapse=timestamp:6`, pages gardées dans `MT_WORK/twinoid_accueil`), et prend dans chaque `tid_gameBox` l'image
+(`tid_boxArt`) et le nom du jeu (une lettre par balise `tid_chN`) ; jusqu'à fin novembre 2011, `tidBox`, `tidArt`
+et `chN`. Les pages de la racine `twinoid.com/` n'ajoutent rien (redirection vers une langue), celles d'après 2020
+n'ont plus la liste. `boxes.json` garde chaque boîte : adresses, nom du jeu sur l'accueil français (sinon le premier
+relevé), noms dans les autres langues, numéro du jeu dans chaque langue (il diffère : Galaxy55 est le 63 en
+français, le 65 en allemand), langues, première et dernière capture où elle figure, adresse de la copie
+(`twinoid.com` puis `data.twinoid.com`, essayés tous deux) ; l'image est copiée à sa première capture. Relevé de
+décembre 2026 : 44 boîtes sur 440 pages, dont deux sans copie sur archive.org (Arkadeo vue le 2 avril 2013 sur
+l'accueil français, première boîte de Die Verdammten en février-mars 2012) ; celle de TowerQuest va à l'ensemble
+`towerquest` de `wayback.py` (son adresse est dans ses `domains`, son nom dans `extra/towerquest/names.json`).
+Fiche : « Boîte de <jeu> » ; un jeu qui a eu plusieurs boîtes sous le même nom les distingue par leurs langues si
+elles ne se recoupent pas (Teacher Story, AlphaBounce, MiniTroopers), sinon par la date de leur première capture
+(boîtes refaites : Mush, Arkadeo, Die Verdammten). Pas encore relevées : les grandes images du carrousel de
+l'accueil (`#feat .art`, aussi sous `/file/`).
+
 **Jeux absents de l'archive** (`SETS` de `wayback.py`, `extra/<id>/<site>/<chemin>`) : Frutiparc, Mon Lapin (créé par
 Seb33, repris par Motion Twin en 2004), Naturalchimie (et Naturalchemist), Pioupiouz, Popotamo, CroqueMonster, Studio
 Quiz, Hyperliner, Antiville, Carapass, Conquisla, Fever, Majority, MotionBall 2, Mini Troopers (quatre serveurs),
-Arkadeo, Street Writer, Braziball, Drakarnage, Tower Quest et le site de Motion Twin. Jeux trouvés dans la liste de
+Arkadeo, Street Writer, Braziball, Drakarnage, Tower Quest et le site de Motion Twin. Pioupiouz, dont l'archive a le
+dossier (intégré depuis), est passé dans la section « Compléments de l'archive » (`pioupiouz_site` dans `games.json`,
+ensemble `pioupiouz` de `wayback.py`, placé après le jeu de l'archive : un fichier identique à celui de l'archive n'est
+noté que sur la fiche de l'archive) ; Arkadeo, Fever et Frutiparc ont eux aussi un dossier dans l'archive, pas encore
+intégré, et y passeront de même. Naturalchimie reste ici : sa première version manque à l'archive, qui n'a de la
+seconde que le client Flash (« Naturalchimie 2 »). Jeux trouvés dans la liste de
 Wikipédia (article Motion Twin) ; Tower Quest, développé par Carpe Ludem et édité par Motion Twin (Muxxu, 2011), est
 repris à la demande de l'utilisateur avec sa licence propre (`license.holder` dans `games.json` : « © Carpe Ludem /
 Motion Twin ») : icône de son site, bannières de Muxxu (retirées des icônes Twinoid) et vignette des actualités de
@@ -562,7 +599,7 @@ rendu » ; la solution de kadokadeo est de faire rendre ce clip image par image 
 | `license` | nom, adresse et texte d'attribution affichés |
 | `games[].id`, `name`, `year`, `folder`, `summary`, `notes` | identité du jeu, dossier dans l'archive, textes de la page |
 | `games[].scan` | dossiers parcourus (relatifs au dossier du jeu) |
-| `games[].exclude` | motifs `fnmatch` exclus (éléments tiers) |
+| `games[].exclude` | motifs `fnmatch` exclus (éléments tiers) ; `chemin.fla#nom` pour un bitmap, un son ou un symbole d'un `.fla` |
 | `games[].swf[]` | `file`, `work`, et au besoin `also` (copies identiques) ou `variant_of` (autre version) |
 | `games[].sheets[]` | planches à découper : `file`, `slices` (`name`, `rect`, `cols`, `rows`, `names`), `slices_from`, `grid`, `cells`, `marks`, `gap`, `groups`, `bleed`, `background` (§5.7) |
 | `games[].models[]` | modèles 3D : `file`, et pour un `.md` `texture` + `cell` (§5.8) |
@@ -570,7 +607,7 @@ rendu » ; la solution de kadokadeo est de faire rendre ce clip image par image 
 | `games[].collections` | préfixe de chemin → nom de collection |
 | `games[].parts`, `root_part` | jeux d'une plateforme (`id`, `name`, `path`) ; nom des ressources hors de ces jeux |
 | `games[].fetch` | sous-dossiers à récupérer au lieu de tout `folder` (KadoKado : `KadoKado/Games/Alphabounce`) |
-| `games[].local`, `license`, `section` | hors archive (§5.10) : dossier `extra/<id>`, licence propre, section de la liste des jeux (`twinoid`, `jeux`, `site`) |
+| `games[].local`, `license`, `section` | hors archive (§5.10) : dossier `extra/<id>`, licence propre, section de la liste des jeux (`complements`, `twinoid`, `jeux`, `site`) |
 
 ## 8. `catalog.js`
 
@@ -590,8 +627,9 @@ d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` caden
   Game-Guide, Gameblog, Gamer News, GameSphere, Gaminfo, Gamingway, Indie Statik, JeuxCapt, JeuxOnline, jeuxvideo.com,
   IG Magazine, Canard PC, Massively, N-Gamz, Rock Paper Shotgun, RomStation, Selectbutton, USgamer). Gardés : l'image
   Facebook, la boîte et les captures du jeu.
-- Alphabounce : `web/img/bank/cat_cb*` (bannières de paiement avec les logos PayPal, Visa et MasterCard).
-  `web/swf/adtk.swf` n'a que du code (aucun dessin).
+- Alphabounce : `web/img/bank/cat_cb*` (bannières de paiement avec les logos PayPal, Visa et MasterCard) ; dans
+  `client/fla/planet.fla`, un rendu 3D de la Terre gardé comme modèle (`Sphere.JPG`, au format d'une image vidéo
+  480 × 360) et le symbole `terre` qui ne pose que lui. `web/swf/adtk.swf` n'a que du code (aucun dessin).
 - Kube : `gfx/events/*` (56 captures de constructions de joueurs pour des événements de la communauté, dont des
   personnages d'autres sociétés), dossier non parcouru.
 - Odyssey `fla/client/gfx/icons.gal` et Snake `clients/playground/gfx/src/elements.gal` : sources GraphicsGale des
@@ -616,11 +654,30 @@ d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` caden
 - La Bourinette : rien d'exclu. Les trois `.xcf` de `www/img/help` (fichiers GIMP) sont lus par `xcf.py` (§5.6).
 - SkyWar : `web/www/gfx/flags/` (141 drapeaux de pays et 104 emblèmes d'organisations : ONU, OTAN, Croix-Rouge,
   anneaux olympiques…), jeux d'icônes génériques d'un tiers, pas des dessins de Motion Twin.
-- Dinocard : rien d'exclu ; `client/swf/code.swf` et `client/fla/portrait/portrait.swf` n'ont que du code (non rendus).
-- Miniville, Socrate : rien d'exclu. TwinoidGoals : pas de ressource graphique (textes et adresses d'icônes).
-- Hammerfest : rien d'exclu (`fondSonic.png` est une texture de briques dessinée par Motion Twin).
-- DinoRPG : rien d'exclu. Quelques PNJ et monstres parodient des personnages connus (Monstre en spaghettis volant…) :
-  dessins de Motion Twin, gardés.
+- Dinocard : les images d'autres auteurs gardées comme modèles dans les `.fla` : Yoda de Star Wars (dessin signé
+  toonzone.net) et Superman dans `persosSketches.fla`, Sakura de Naruto au visage de Guu (Haré+Guu) dans
+  `charSelect/characterSelect.fla` (`art_guu.png`, aussi en fichier dans `charSelect/bitmaps/`), deux morceaux
+  d'illustrations (pied aux jambières roses, pattes vertes) copiés dans `bouilles.fla`, `milo.fla` et
+  `persosSketches.fla`, un tatouage tribal de banque d'images dans `dino/dino.fla`. Aucun symbole ne les pose.
+  `client/swf/code.swf` et `client/fla/portrait/portrait.swf` n'ont que du code (non rendus).
+- DinoRPG : dans `gfx/pnj/PNJ_01.fla` (gabarit des PNJ), les images gardées comme modèles : capture du dessin animé
+  Goldorak (Hydargos), deux créatures peintes, un croquis au crayon (copié dans `all.fla`), et les symboles `jhkl` et
+  `bel model` qui ne posent que la capture et le croquis. Gardées : la maquette de l'interface et la palette du même
+  `.fla`. Quelques PNJ et monstres parodient des personnages connus (Monstre en spaghettis volant…) : dessins de
+  Motion Twin, gardés.
+- Fever : dans `clients/gfx/fla/bumdum.fla`, une capture d'écran de bureau (3 200 × 1 200 : Windows XP, navigateur et
+  éditeur de code autour de la page d'accueil de CroqueMonster), gardée comme modèle ; aucun symbole ne la pose.
+  Gardés : les portraits en pixel art de l'équipe de `white.fla` (aussi dans `white.swf`), les images des taquins, les
+  fruits et Gromelin de `bumdum.fla`, le fond `corde-BG` de `hiko.fla`, le logo de CroqueMonster.
+- Bitmaps des `.fla` des autres jeux (CaféJeux, CroqueMotel, Hammerfest, Hordes, Intrusion, KadoKado, Kingdom,
+  La Brute, Miniville, Odyssey, SkyWar, Socrate, Teacher Story) : revus sur planche contact, rien d'exclu. Les photos
+  et rendus que le jeu compilé contient aussi (même image dans un SWF du jeu : montre à gousset et zombie du Hordes de
+  CaféJeux, ascenseur de Hammerfest, icônes et photo d'appel d'Intrusion) ont été publiés avec lui : gardés, comme
+  les autres images de banques d'Intrusion (le clap de cinéma de `gfx.fla` compris) et la texture de fond du
+  chargeur de l'exploration de Hordes. Une image d'un autre auteur ou d'une autre œuvre qui n'est que dans un `.fla`
+  est un modèle : exclue avec ses copies, fichier de l'archive compris (une copie aux pixels presque identiques
+  n'est pas vue comme un doublon : comparer à toutes les images de même taille), et les symboles qui la posent
+  (images `data:image` des SVG de `gen/<jeu>/fla/*/symboles/`).
 - Partout : polices embarquées, `Thumbs.db`, tableurs de données.
 
 ## 10. Limites connues
@@ -666,7 +723,9 @@ planches d'animation en WebP sans perte (§5.6) : 19 992 ressources, `catalog.js
 47,7 Mo au lieu de 84 Mo), une seule planche reste en PNG ; `build_catalog.py` environ 13 minutes. Le premier
 encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de minutes ; ensuite le cache sert. Avec
 le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
-(planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz).
+(planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz). Avec
+Pioupiouz et Naturalchimie 2 (71 471 ressources) : `gen/` 1 527 Mo, `catalog.js` 39 Mo ; le premier passage de
+`build_catalog.py` a pris 4 h 40.
 
 ## 13. Historique
 
@@ -836,3 +895,48 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
    (`Hchain3D#.mp3` de Monster Hotel ne se chargeait pas). 51 884 ressources dans l'archive, 14 368 hors archive,
    66 252 en tout ; `gen/` 1 241 Mo
    (hors archive 283 Mo, dont Studio Quiz 142 Mo de planches d'animation), `extra/` 113 Mo, `catalog.js` 36 Mo.
+
+**2026-12-12** — Pioupiouz et Naturalchimie 2 :
+1. Pioupiouz (dossier `Pioupiouz/` : images du site, SWF et `.fla` du jeu et de l'éditeur de niveaux) : 2 299
+   ressources (471 images, 6 GIF, 116 clips, 1 706 formes et symboles). `temple.swf` (jeu et éditeur) et
+   `pioupiouz.swf` reprennent les dessins des autres SWF : seuls six éléments de `pioupiouz.swf` s'ajoutent. Les
+   copies d'archive.org du site passent dans la nouvelle section « Compléments de l'archive » (`pioupiouz_site`) :
+   755 fiches au lieu de 1 013, les fichiers identiques à ceux de l'archive n'étant plus notés que sur sa fiche.
+2. Naturalchimie 2 (dossier `Naturalchimie2/` : client Flash et illustrations `com/`) : 3 195 ressources (121
+   images, 139 clips, 2 918 formes et symboles, 17 sons) ; démonstration `botGame` en trois habillages, versions de
+   travail en `variant_of`.
+3. Bitmaps des `.fla` passés en revue (planche contact) : beaucoup d'images de référence d'autres auteurs (captures
+   d'autres jeux, photos, illustrations) ; `exclude` vise désormais aussi un élément d'un `.fla` (`chemin.fla#nom`,
+   bitmap, son ou symbole), 29 fiches retirées (§9). Les `.fla` des autres jeux sont à revoir de même.
+4. Doublons avec les autres ensembles hors archive : Twinoid −9 fiches, site de Motion Twin −7, Naturalchimie −1.
+   57 378 ressources dans l'archive, 14 093 hors archive, 71 471 en tout ; `gen/` 1 527 Mo (Naturalchimie 2 229 Mo,
+   surtout les `.fla` des personnages), `catalog.js` 39 Mo.
+
+**2026-12-12** — bitmaps des `.fla` des jeux intégrés avant Pioupiouz :
+1. 1 371 bitmaps de seize jeux (Alphabounce, CaféJeux, CroqueMotel, Dinocard, DinoRPG, Hammerfest, Hordes,
+   Intrusion, KadoKado, Kingdom, La Brute, Miniville, Odyssey, SkyWar, Socrate, Teacher Story) revus sur planches
+   contact numérotées, les douteux à pleine taille. Une image aussi présente dans un SWF compilé du jeu (même
+   taille, mêmes pixels à la compression près) a été publiée avec lui et reste ; les images `data:image` des
+   symboles des `.fla` concernés sont comparées aux bitmaps exclus, et un symbole qui ne pose qu'un modèle part avec
+   lui.
+2. Exclus (§9) : 15 fiches et 5 copies. Alphabounce 2 (rendu 3D de la Terre et son symbole), Dinocard 7 (Yoda,
+   Superman, Sakura de Naruto et sa copie en fichier, deux morceaux d'illustrations, tatouage tribal), DinoRPG 6
+   (capture de Goldorak, deux créatures peintes, un croquis, deux symboles). Rien de tiers dans les autres jeux.
+3. 57 363 ressources dans l'archive, 14 093 hors archive, 71 456 en tout ; `gen/` environ 1 526 Mo, `catalog.js`
+   39 Mo ; `build_catalog.py` 1 h 05 avec les caches remplis.
+
+**2026-12-13** — Fever et boîtes des jeux de Twinoid :
+1. Fever (dossier `Muxxu/Fever` : client, mini-jeux, site) : 5 371 ressources (1 208 images, 2 GIF, 53 animations
+   GraphicsGale, 645 clips, 3 463 formes et symboles), pas de son. Les huit planches du client sont découpées d'après
+   `clients/run/src/Gfx.hx` (`pix_store.py`, §5.7) : 736 morceaux nommés par le code. `clients/run/swf/game.swf`
+   réunit les SWF des mini-jeux (tous ses éléments sont des doublons) ; `www/swf/<langue>/game.swf` (noms brouillés)
+   et `clients/viewer/swf/game.swf` reprennent les mêmes dessins sous d'autres numéros (contenus comparés) et ne sont
+   pas rendus. 206 bitmaps des `.fla` revus sur planche contact : une capture d'écran de bureau exclue (§9). Exports
+   et rendus environ 25 minutes.
+2. Les copies d'archive.org du site passent dans « Compléments de l'archive » (`fever_site`) : 5 fiches au lieu de
+   40. Les icônes du site déjà dans l'archive retirent aussi 77 fiches de Twinoid.
+3. Boîtes des jeux de l'accueil de Twinoid (`twinoid_icons.py --boxes`, §5.10) : 44 boîtes relevées sur 440 pages,
+   41 copiées ; 37 fiches dans « Boîtes des jeux », 4 identiques à un fichier de l'archive (Snake, Fever, Teacher
+   Story, Rockfaller) et notées sur sa fiche ; la boîte de Tower Quest rejoint son ensemble (6 fiches).
+4. 62 734 ressources dans l'archive, 14 019 hors archive, 76 753 en tout ; `gen/` 1 601 Mo (Fever 75 Mo),
+   `catalog.js` 42 Mo ; `build_catalog.py` 1 h 19 avec les caches remplis.

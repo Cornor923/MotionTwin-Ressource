@@ -1,4 +1,5 @@
 """Ressources des .fla d'un jeu : tous les .fla de son dossier (moins `exclude`), symboles en SVG, bitmaps, sons.
+`exclude` peut aussi viser un élément d'un .fla : `chemin.fla#nom` (bitmap, son ou symbole).
 
 XFL (ZIP, CS5+) : xfl.py. Binaire (OLE, Flash 5 à CS4) : fla_bin.py (fla-decoder, corrigé par fla_patch.py,
 fla_archive.py, fla_filters.py). Dans les deux cas les symboles sont composés entiers (instances, bitmaps posés,
@@ -32,6 +33,8 @@ def add_one(game, ctx, full, path):
     os.makedirs(os.path.join(out, 'bitmaps'), exist_ok=True)
     for k, (name, im) in enumerate(sorted(doc['raw_bitmaps'].items())):
         ref = '%s#%s' % (path, name)
+        if game.excluded(ref):  # élément tiers d'un .fla : `chemin.fla#nom` dans exclude
+            continue
         same = game.by_hash.get(ctx.pixel_hash(im)) or game.same_as_file(im)
         if same is not None:
             same.setdefault('dup', []).append(ref)
@@ -44,6 +47,8 @@ def add_one(game, ctx, full, path):
     sounds = sound_index(game)
     for snd in doc.get('sounds', []):
         ref = '%s#%s' % (path, snd['name'])
+        if game.excluded(ref):
+            continue
         h = hashlib.sha1(open(snd['path'], 'rb').read()).hexdigest()
         if h in sounds:
             sounds[h].setdefault('dup', []).append(ref)
@@ -65,6 +70,9 @@ def add_symbols(game, ctx, doc, path, out, coll, kind, base):
                 swf_names.setdefault(it['n'], []).append(it['p'])
     os.makedirs(os.path.join(out, 'symboles'), exist_ok=True)
     for k, name in enumerate(sorted(doc['symbols'])):
+        ref = '%s#%s' % (path, name)
+        if game.excluded(ref):
+            continue
         try:
             anim = fla_compose.animate(doc, name)
             svg = fla_compose.render(doc, name, anim and anim['box'])
@@ -72,8 +80,7 @@ def add_symbols(game, ctx, doc, path, out, coll, kind, base):
             anim, svg = None, None
         if not svg:
             continue
-        ref = '%s#%s' % (path, name)
-        h = hashlib.sha1((anim['sheet'] if anim else svg).encode('utf-8')).hexdigest()
+        h =hashlib.sha1((anim['sheet'] if anim else svg).encode('utf-8')).hexdigest()
         if h in seen:
             seen[h].setdefault('dup', []).append(ref)
             continue

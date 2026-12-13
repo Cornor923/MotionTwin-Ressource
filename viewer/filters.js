@@ -3,8 +3,8 @@ MT.state = { q: '', sec: '', game: '', sub: '', types: new Set(), coll: '', sort
   thumb: 136 };
 
 // sections de la liste des jeux : l'archive, puis le hors archive (copies d'archive.org, `section` de games.json)
-MT.SECTIONS = { archive: 'Archive Motion Twin', twinoid: 'Hors archive · Twinoid',
-  jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin' };
+MT.SECTIONS = { archive: 'Archive Motion Twin', complements: 'Hors archive · Compléments de l’archive',
+  twinoid: 'Hors archive · Twinoid', jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin' };
 MT.sectionOf = (game) => game.section || 'archive';
 
 MT.prepare = () => {

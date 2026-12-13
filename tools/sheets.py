@@ -5,7 +5,7 @@ Entrée `sheets` d'un jeu dans games.json :
   slices      découpes reprises du code du jeu : {"name", "rect": [x, y, l, h], "cols", "rows"} (images en grille,
               ligne par ligne ; "n" = "cols"), "names" : nom de chaque image (liste, ou {"ods", "sheet", "column"})
   slices_from découpes lues par le module d'un jeu : ["mush_tiles", "BmpGfx2"] (tiles.xml), ["mush_chars"],
-              ["texturepacker", "chemin/atlas.xml"] (atlas.py)
+              ["texturepacker", "chemin/atlas.xml"] (atlas.py) ; ["pix_store", "chemin/Gfx.hx", "store"] (pix_store.py)
   grid        taille de case quand le jeu adresse la planche par cases ; `cells` = nommage des cases (voir CELLS)
   marks       repères de travail peints dans la planche (voir MARKS) : un repère seul est écarté ; ou rectangles
               [[x, y, l, h], …] hors de toute découpe, qui ne contiennent que des repères : tout y est écarté
@@ -22,12 +22,13 @@ import os
 import numpy as np
 from PIL import Image
 
-import atlas, galaxy55, mush
+import atlas, galaxy55, mush, pix_store
 from ods import rows as ods_rows
 from pixels import components, drawing_key, groups, grow, rects_mask
 
 CELLS = {'galaxy55_blocks': galaxy55.block_cells}
-SLICES = {'mush_tiles': mush.tile_slices, 'mush_chars': mush.char_slices, 'texturepacker': atlas.texturepacker}
+SLICES = {'mush_tiles': mush.tile_slices, 'mush_chars': mush.char_slices, 'texturepacker': atlas.texturepacker,
+          'pix_store': pix_store.slices}
 MARKS = {'galaxy55_marks': galaxy55.texture_marks}
 OTHER = ' · autres éléments de la planche'
 

@@ -63,11 +63,13 @@ SETS = {
     'streetwriter': dict(domains=['street-writer.com']),
     'braziball': dict(domains=['braziball.com'], hosts=r'^(data\.)?braziball\.com$'),  # ww11. : domaine parqué
     'drakarnage': dict(domains=['drakarnage.com']),
-    # développé par Carpe Ludem, édité par Motion Twin (Muxxu, 2011) : son site, ses bannières de Muxxu (retirées des
-    # icônes Twinoid) et sa vignette des actualités de Motion Twin ; avant 2023 (page de fermeture, logo de Motion
-    # Twin) ; towerquest.com : autres sociétés
+    # développé par Carpe Ludem, édité par Motion Twin (Muxxu, 2011) : son site, ses bannières de Muxxu et sa boîte de
+    # l'accueil de Twinoid (retirées des icônes Twinoid ; boîte relevée par twinoid_icons.py --boxes) et sa vignette
+    # des actualités de Motion Twin ; avant 2023 (page de fermeture, logo de Motion Twin) ; towerquest.com : autres
+    # sociétés
     'towerquest': dict(domains=['towerquest.muxxu.com', 'data.muxxu.com/img/games/towerquest/',
-                                'data.motion-twin.com/news/Vignette-TQ'], since='2011', until='2023'),
+                                'twinoid.com/file/122_4dcb.png', 'data.motion-twin.com/news/Vignette-TQ'],
+                       since='2011', until='2023'),
     'motiontwin': dict(domains=['motion-twin.com'], hosts=r'^(data\.|support\.|presse\.|aquapub\.|pub\.|phptal\.)?'
                                                          r'motion-twin\.com$', exclude=MT_SITE + TQ),
 }

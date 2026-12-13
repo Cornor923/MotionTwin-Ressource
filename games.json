@@ -103,10 +103,11 @@
       "summary": "Casse-briques d'exploration spatiale.",
       "notes": [
         "Pas de son dans l'archive.",
-        "Formes vectorielles en SVG."
+        "Formes vectorielles en SVG.",
+        "Exclus : les bannières de paiement (logos PayPal, Visa, MasterCard) et, dans planet.fla, un rendu 3D de la Terre gardé comme modèle (avec le symbole « terre » qui le pose)."
       ],
       "scan": ["web/img", "client/bmp", "design/fla"],
-      "exclude": ["web/img/bank/cat_cb*", "**/Thumbs.db"],
+      "exclude": ["web/img/bank/cat_cb*", "**/Thumbs.db", "client/fla/planet.fla#Sphere.JPG", "client/fla/planet.fla#terre"],
       "swf": [
         {"file": "web/swf/game.swf", "work": "alphabounce/game"},
         {"file": "client/swf/gfx.swf", "work": "alphabounce/gfx", "variant_of": "web/swf/game.swf"},
@@ -630,6 +631,79 @@
       }
     },
     {
+      "id": "fever",
+      "name": "Fever",
+      "year": 2009,
+      "folder": "Muxxu/Fever",
+      "summary": "Fever!, aventure en 104 mini-jeux sur Muxxu.",
+      "notes": [
+        "Planches du client (héros, monstres, monde, mini-jeux…) découpées d'après le code du jeu (clients/run/src/Gfx.hx) : chaque morceau porte le nom que lui donne le code.",
+        "clients/run/swf/game.swf réunit les SWF des mini-jeux : ses éléments n'apparaissent que sur leurs fiches (« Aussi dans »). Les autres compilations du jeu (www/swf/<langue>/game.swf, aux noms brouillés, et clients/viewer/swf/game.swf) reprennent les mêmes dessins sous d'autres numéros et ne sont pas rendues.",
+        "Exclue : une capture d'écran de bureau gardée dans bumdum.fla (logiciels d'autres éditeurs autour de la page d'accueil de CroqueMonster).",
+        "Les fichiers du site absents de l'archive (copies d'archive.org) sont dans la section « Compléments de l'archive ».",
+        "Pas de son dans l'archive."
+      ],
+      "scan": [
+        "clients/gfx",
+        "gfx",
+        "www/img"
+      ],
+      "exclude": [
+        "**/Thumbs.db",
+        "clients/gfx/fla/bumdum.fla#M 253 1283697720"
+      ],
+      "sheets": [
+        {"file": "clients/gfx/games.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "games"], "background": "#ffffff"},
+        {"file": "clients/gfx/hero.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "hero"], "background": "#ffffff"},
+        {"file": "clients/gfx/module.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "mod"], "background": "#ffffff"},
+        {"file": "clients/gfx/inter.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "inter"], "background": "#ffffff"},
+        {"file": "clients/gfx/monsters.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "monsters"], "background": "#ffffff"},
+        {"file": "clients/gfx/world.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "world"], "background": "#ffffff"},
+        {"file": "clients/gfx/fx.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "fx"], "background": "#ffffff"},
+        {"file": "clients/gfx/illus.png", "slices_from": ["pix_store", "clients/run/src/Gfx.hx", "illus"]}
+      ],
+      "swf": [
+        {"file": "clients/gfx/bumdum.swf", "work": "fever/bumdum"},
+        {"file": "clients/gfx/bumdum2.swf", "work": "fever/bumdum2"},
+        {"file": "clients/gfx/hiko.swf", "work": "fever/hiko"},
+        {"file": "clients/gfx/white.swf", "work": "fever/white"},
+        {"file": "clients/gfx/com.swf", "work": "fever/com"},
+        {"file": "clients/run/obj/runResources.swf", "work": "fever/run_res"},
+        {"file": "clients/viewer/obj/runResources.swf", "work": "fever/viewer_res"},
+        {"file": "clients/viewer/obj/worldViewerResources.swf", "work": "fever/worldviewer_res"},
+        {"file": "clients/run/swf/game.swf", "work": "fever/game"},
+        {"file": "clients/loader/mloader.swf", "work": "fever/mloader",
+         "also": ["www/swf/fr/mloader.swf", "www/swf/en/mloader.swf", "www/swf/de/mloader.swf", "www/swf/es/mloader.swf"]},
+        {"file": "www/swf/fr/ranking.swf", "work": "fever/ranking_fr"},
+        {"file": "www/swf/en/ranking.swf", "work": "fever/ranking_en", "variant_of": "www/swf/fr/ranking.swf"},
+        {"file": "www/swf/de/ranking.swf", "work": "fever/ranking_de", "variant_of": "www/swf/fr/ranking.swf"},
+        {"file": "www/swf/es/ranking.swf", "work": "fever/ranking_es", "variant_of": "www/swf/fr/ranking.swf"},
+        {"file": "www/swf/screenshots.swf", "work": "fever/screenshots"}
+      ],
+      "collections": {
+        "clients/gfx/bumdum.swf": "Mini-jeux · bumdum (SWF)",
+        "clients/gfx/bumdum2.swf": "Mini-jeux · bumdum2 (SWF)",
+        "clients/gfx/hiko.swf": "Mini-jeux · hiko (SWF)",
+        "clients/gfx/white.swf": "Mini-jeux · white (SWF)",
+        "clients/gfx/com.swf": "Mini-jeux · éléments communs (SWF)",
+        "clients/gfx/fla": "Mini-jeux (.fla)",
+        "clients/gfx/gal": "Jeu · animations",
+        "clients/gfx/icons": "Jeu · icônes",
+        "clients/gfx": "Jeu · graphismes",
+        "clients/run/obj/runResources.swf": "Jeu · planches (SWF)",
+        "clients/run/swf/game.swf": "Jeu complet (SWF)",
+        "clients/viewer": "Visionneuse du monde (SWF)",
+        "clients/loader": "Chargement",
+        "www/swf/screenshots.swf": "Site · captures (SWF)",
+        "www/swf": "Site · classement (SWF)",
+        "gfx": "Illustrations",
+        "www/img/icons": "Site · icônes",
+        "www/img/muxxu": "Site · Muxxu",
+        "www/img/screenshots": "Site · captures",
+        "www/img": "Site"
+      }
+    },
+    {
       "id": "hordes",
       "name": "Hordes",
       "year": 2008,
@@ -1054,9 +1128,18 @@
       "folder": "Dinocard",
       "summary": "Jeu de cartes à collectionner dans l'univers des dinoz.",
       "notes": [
-        "Pas de son dans l'archive."
+        "Pas de son dans l'archive.",
+        "Exclues : les images d'autres auteurs gardées comme modèles dans les .fla (Yoda de Star Wars, Superman, Sakura de Naruto, morceaux d'illustrations, tatouage tribal)."
       ],
       "scan": ["gfx", "client/bmp", "client/fla"],
+      "exclude": [
+        "client/fla/persosSketches.fla#Bitmap [1-4]",
+        "client/fla/bouilles.fla#Bitmap [12]",
+        "client/fla/milo.fla#Bitmap [12]",
+        "client/fla/charSelect/characterSelect.fla#art_guu.png",
+        "client/fla/charSelect/bitmaps/art_guu.png",
+        "client/fla/dino/dino.fla#Media 30"
+      ],
       "swf": [
         {"file": "client/swf/gfx.swf", "work": "dinocard/gfx"},
         {"file": "client/swf/temple.swf", "work": "dinocard/temple"},
@@ -1109,10 +1192,17 @@
       "notes": [
         "Les dinoz eux-mêmes ne sont pas dans l'archive (le jeu charge leur SWF à part) : ici les portraits animés des PNJ, les combats, la carte et les donjons.",
         "Quelques PNJ et monstres parodient des personnages connus (Monstre en spaghettis volant…) : dessins de Motion Twin, gardés.",
+        "Exclues : les images d'autres auteurs gardées comme modèles dans PNJ_01.fla (capture de Goldorak, créatures peintes, croquis) et les symboles qui les posent.",
         "Pas de son dans l'archive."
       ],
       "scan": [
         "gfx"
+      ],
+      "exclude": [
+        "gfx/pnj/PNJ_01.fla#Bitmap [1245]",
+        "gfx/pnj/all.fla#Bitmap 5",
+        "gfx/pnj/PNJ_01.fla#jhkl",
+        "gfx/pnj/PNJ_01.fla#bel model"
       ],
       "swf": [
         {"file": "gfx/fight/swf/gfx.swf", "work": "dinorpg/fight"},
@@ -1217,6 +1307,181 @@
       "collections": {
         "motif": "Motif de fond",
         "8ball.fla": "Oracle"
+      }
+    },
+    {
+      "id": "pioupiouz",
+      "name": "Pioupiouz",
+      "year": 2006,
+      "folder": "Pioupiouz",
+      "summary": "Jeu de réflexion : mener les pioupiouz jusqu'à la sortie en leur donnant des actions, et créer ses propres niveaux.",
+      "notes": [
+        "Exclus : les drapeaux de pays (gfx/flags), jeu d'icônes générique d'un tiers, et les images d'autres auteurs gardées comme modèles dans les .fla (captures d'autres jeux dont Lemmings, jaquette de Ranma ½, photos, illustrations signées, meubles en 3D).",
+        "temple.swf (jeu et éditeur) et pioupiouz.swf reprennent les dessins des autres SWF : seuls six éléments de pioupiouz.swf n'y sont pas. code.swf (jeu et éditeur) ne contient que du code.",
+        "Les fichiers du site absents de l'archive (copies d'archive.org) sont dans la section « Compléments de l'archive ».",
+        "Pas de son dans l'archive."
+      ],
+      "scan": [
+        "gfx"
+      ],
+      "exclude": [
+        "gfx/flags/*",
+        "*.fla#Lemmings.gif",
+        "game/fla/tiles.fla#Media 15",
+        "game/fla/tiles_bumdum.fla#Media 15",
+        "game/fla/tiles-insectes.fla#Media [1-4]",
+        "game/fla/tiles.fla#Bitmap 2[1-4]",
+        "game/fla/tiles.fla#Bitmap 2[67]",
+        "game/fla/tiles.fla#Bitmap 3[34]",
+        "game/fla/tiles.fla#Media 1[89]",
+        "game/fla/tiles.fla#Media 2[089]",
+        "game/fla/tiles.fla#Media 39",
+        "game/fla/tiles.fla#Media 4[0-4]",
+        "game/fla/tiles.fla#Media 3[5-7]"
+      ],
+      "swf": [
+        {"file": "game/swf/gfx.swf", "work": "pioupiouz/game_gfx"},
+        {"file": "game/swf/artwork.swf", "work": "pioupiouz/artwork"},
+        {"file": "game/swf/decor.swf", "work": "pioupiouz/decor"},
+        {"file": "game/swf/tiles.swf", "work": "pioupiouz/tiles"},
+        {"file": "game/swf/tiles2.swf", "work": "pioupiouz/tiles2"},
+        {"file": "game/swf/tiles3.swf", "work": "pioupiouz/tiles3"},
+        {"file": "game/swf/tiles4.swf", "work": "pioupiouz/tiles4"},
+        {"file": "game/swf/temple.swf", "work": "pioupiouz/temple"},
+        {"file": "game/swf/pioupiouz.swf", "work": "pioupiouz/pioupiouz"},
+        {"file": "editor/swf/gfx.swf", "work": "pioupiouz/editor_gfx"},
+        {"file": "editor/swf/temple.swf", "work": "pioupiouz/editor_temple"}
+      ],
+      "collections": {
+        "gfx": "Site",
+        "gfx/cards": "Site · cartes",
+        "gfx/forum": "Site · forum",
+        "gfx/gui": "Site · interface",
+        "gfx/help": "Site · aide",
+        "gfx/icons": "Site · icônes",
+        "gfx/levels": "Site · niveaux",
+        "gfx/menu": "Site · menus",
+        "gfx/news": "Site · actualités",
+        "gfx/preview": "Site · aperçus",
+        "game/fla": "Jeu",
+        "game/loader": "Chargement",
+        "game/swf/gfx.swf": "Jeu · graphismes (SWF)",
+        "game/swf/artwork.swf": "Jeu · décor (SWF)",
+        "game/swf/decor.swf": "Jeu · fonds (SWF)",
+        "game/swf/tiles.swf": "Jeu · briques (SWF)",
+        "game/swf/tiles2.swf": "Jeu · briques 2 (SWF)",
+        "game/swf/tiles3.swf": "Jeu · briques 3 (SWF)",
+        "game/swf/tiles4.swf": "Jeu · briques 4 (SWF)",
+        "game/swf/temple.swf": "Jeu · temple (SWF)",
+        "game/swf/pioupiouz.swf": "Jeu complet (SWF)",
+        "editor/fla": "Éditeur de niveaux",
+        "editor/level src": "Éditeur de niveaux · niveau",
+        "editor/swf/gfx.swf": "Éditeur de niveaux · graphismes (SWF)",
+        "editor/swf/temple.swf": "Éditeur de niveaux · temple (SWF)"
+      }
+    },
+    {
+      "id": "naturalchimie2",
+      "name": "Naturalchimie 2",
+      "year": 2010,
+      "folder": "Naturalchimie2",
+      "summary": "Suite de Naturalchimie : jeu de réflexion d'alchimie où l'on assemble et transmute des éléments, avec quêtes, écoles et personnages.",
+      "notes": [
+        "Seulement le client Flash (SWF et .fla) et des illustrations (com/) : le site du jeu n'est pas dans l'archive ; ses fichiers gardés par archive.org sont dans « Naturalchimie » (hors archive).",
+        "Démonstration (botGame) : partie jouée par un automate sur la page d'accueil, en trois habillages (normal, Halloween, Noël).",
+        "miniMap.swf, object.swf, display.swf, pnj.swf et les *_code.swf ne contiennent que du code ; grim_title.swf et grim_title_small.swf, qu'une police et des champs de texte.",
+        "Sons : ceux de fla/game (sound.swf, sound.fla).",
+        "Exclues : les images d'autres auteurs gardées comme modèles dans les .fla des personnages non joueurs (photos, Link de Zelda, gravure ancienne)."
+      ],
+      "scan": [
+        "com",
+        "fla"
+      ],
+      "exclude": [
+        "fla/persos/library/pnj*.fla#2p7iw2qb.bmp",
+        "fla/persos/library/pnj*.fla#sbp0hrmh.bmp",
+        "fla/persos/library/pnj*.fla#sx2fko4r.bmp",
+        "fla/persos/library/pnj[AGJ]*.fla#Bitmap 2",
+        "fla/persos/library/pnjSk.fla#M 2 1241184004",
+        "fla/persos/library/pnjSk.fla#M 3 1253803516",
+        "fla/persos/library/pnjSk.fla#M 4 1258467752",
+        "fla/persos/library/pnjSk.fla#M 5 1258652470",
+        "fla/persos/library/pnjSk.fla#S 91 1258652488"
+      ],
+      "swf": [
+        {"file": "fla/game/swf/gfx.swf", "work": "naturalchimie2/game_gfx"},
+        {"file": "fla/game/swf/sound.swf", "work": "naturalchimie2/game_sound"},
+        {"file": "fla/botGame/swf/gfx.swf", "work": "naturalchimie2/botgame_gfx"},
+        {"file": "fla/botGame/swf/gfx_hl.swf", "work": "naturalchimie2/botgame_gfx_hl"},
+        {"file": "fla/botGame/swf/gfx_xm.swf", "work": "naturalchimie2/botgame_gfx_xm"},
+        {"file": "fla/botGame/swf/botGame.swf", "work": "naturalchimie2/botgame", "variant_of": "fla/botGame/swf/gfx.swf"},
+        {"file": "fla/botGame/swf/botGame_hl.swf", "work": "naturalchimie2/botgame_hl", "variant_of": "fla/botGame/swf/gfx_hl.swf"},
+        {"file": "fla/botGame/swf/botGame_xm.swf", "work": "naturalchimie2/botgame_xm", "variant_of": "fla/botGame/swf/gfx_xm.swf"},
+        {"file": "fla/botGame/swf/game.swf", "work": "naturalchimie2/botgame_game"},
+        {"file": "fla/botGame/swf/btGame.swf", "work": "naturalchimie2/botgame_btgame", "variant_of": "fla/botGame/swf/game.swf"},
+        {"file": "fla/cauldron/swf/gfx.swf", "work": "naturalchimie2/cauldron"},
+        {"file": "fla/map/swf/gfx.swf", "work": "naturalchimie2/map"},
+        {"file": "fla/zone/swf/gfx.swf", "work": "naturalchimie2/zone_gfx"},
+        {"file": "fla/zone/swf/zone.swf", "work": "naturalchimie2/zone"},
+        {"file": "fla/wheel/swf/gfx.swf", "work": "naturalchimie2/wheel"},
+        {"file": "fla/schoolCup/swf/gfx.swf", "work": "naturalchimie2/schoolcup_gfx"},
+        {"file": "fla/schoolCup/swf/schoolCup.swf", "work": "naturalchimie2/schoolcup", "variant_of": "fla/schoolCup/swf/gfx.swf"},
+        {"file": "fla/persos/swf/persos_lib.swf", "work": "naturalchimie2/persos_lib"},
+        {"file": "fla/persos/swf/display_lib.swf", "work": "naturalchimie2/display_lib"},
+        {"file": "fla/persos/swf/viewerthumb.swf", "work": "naturalchimie2/viewerthumb", "variant_of": "fla/persos/swf/display_lib.swf"},
+        {"file": "fla/persos/swf/viewerforum.swf", "work": "naturalchimie2/viewerforum", "variant_of": "fla/persos/swf/display_lib.swf"},
+        {"file": "fla/pnj/swf/pnjViewer.swf", "work": "naturalchimie2/pnjviewer", "variant_of": "fla/persos/swf/display_lib.swf"},
+        {"file": "fla/persos/swf/userViewer.swf", "work": "naturalchimie2/userviewer"},
+        {"file": "fla/persos/swf/viewer.swf", "work": "naturalchimie2/viewer"},
+        {"file": "fla/persos/swf/editor_lib.swf", "work": "naturalchimie2/editor_lib"},
+        {"file": "fla/persos/swf/editor.swf", "work": "naturalchimie2/editor"},
+        {"file": "fla/persos/library/map_design.swf", "work": "naturalchimie2/map_design"},
+        {"file": "fla/misc/swf/userViewer.swf", "work": "naturalchimie2/misc_userviewer"}
+      ],
+      "collections": {
+        "com": "Écoles",
+        "com/Hero": "Héros",
+        "com/PNJ": "Personnages",
+        "com/elements HD": "Éléments (HD)",
+        "com/export": "Bannières",
+        "fla/game": "Jeu",
+        "fla/game/swf/gfx.swf": "Jeu (SWF)",
+        "fla/game/swf/sound.swf": "Jeu · sons (SWF)",
+        "fla/botGame": "Démonstration",
+        "fla/botGame/swf/gfx.swf": "Démonstration (SWF)",
+        "fla/botGame/swf/gfx_hl.swf": "Démonstration, Halloween (SWF)",
+        "fla/botGame/swf/gfx_xm.swf": "Démonstration, Noël (SWF)",
+        "fla/botGame/swf/botGame.swf": "Démonstration, client complet (SWF)",
+        "fla/botGame/swf/botGame_hl.swf": "Démonstration, Halloween, client complet (SWF)",
+        "fla/botGame/swf/botGame_xm.swf": "Démonstration, Noël, client complet (SWF)",
+        "fla/botGame/swf/game.swf": "Démonstration · plateau (SWF)",
+        "fla/botGame/swf/btGame.swf": "Démonstration · plateau (SWF de travail)",
+        "fla/cauldron": "Chaudron",
+        "fla/cauldron/swf/gfx.swf": "Chaudron (SWF)",
+        "fla/map": "Carte",
+        "fla/map/swf/gfx.swf": "Carte (SWF)",
+        "fla/zone": "Lieux",
+        "fla/zone/swf/gfx.swf": "Lieux (SWF)",
+        "fla/zone/swf/zone.swf": "Lieux, client complet (SWF)",
+        "fla/wheel": "Roue",
+        "fla/wheel/swf/gfx.swf": "Roue (SWF)",
+        "fla/schoolCup": "Coupe des écoles",
+        "fla/schoolCup/swf/gfx.swf": "Coupe des écoles (SWF)",
+        "fla/schoolCup/swf/schoolCup.swf": "Coupe des écoles, client complet (SWF)",
+        "fla/persos": "Personnages et avatars",
+        "fla/persos/swf/persos_lib.swf": "Personnages et avatars · bibliothèque (SWF)",
+        "fla/persos/swf/display_lib.swf": "Personnages et avatars · affichage (SWF)",
+        "fla/persos/swf/viewerthumb.swf": "Personnages et avatars · vignette (SWF)",
+        "fla/persos/swf/viewerforum.swf": "Personnages et avatars · forum (SWF)",
+        "fla/persos/swf/userViewer.swf": "Personnages et avatars · fiche du joueur (SWF)",
+        "fla/persos/swf/viewer.swf": "Personnages et avatars · visionneuse (SWF)",
+        "fla/persos/swf/editor_lib.swf": "Personnages et avatars · éditeur, bibliothèque (SWF)",
+        "fla/persos/swf/editor.swf": "Personnages et avatars · éditeur (SWF)",
+        "fla/persos/library/map_design.swf": "Personnages et avatars · map_design (SWF)",
+        "fla/pnj": "Personnages non joueurs",
+        "fla/pnj/swf/pnjViewer.swf": "Personnages non joueurs (SWF)",
+        "fla/misc": "Divers",
+        "fla/misc/swf/userViewer.swf": "Divers · fiche du joueur (SWF)"
       }
     },
     {
@@ -1348,6 +1613,7 @@
       "notes": [
         "Seule source extérieure à l'archive Motion Twin : chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie d'archive.org.",
         "Adresses relevées sur les sites (dossiers d'icônes) et sur les pages archivées de Pictoid, le classement des pictos de tous les jeux Twinoid ; noms et descriptions des récompenses tirés des listes de succès de l'archive (TwinoidGoals). Une icône redessinée garde chacune de ses versions (<nom>@<date>), avec le nom de sa récompense.",
+        "Boîtes des jeux : image de chaque jeu dans la liste de l'accueil de Twinoid (posée sur la boîte vide gbox_bg.png, sous gbox_mask.png), relevées sur les pages d'accueil archivées de chaque langue, avec leurs dates.",
         "Badges des boutiques d'applications, logos de réseaux sociaux et drapeaux génériques écartés ; une icône déjà présente dans l'archive Motion Twin est seulement notée sur sa fiche (« Aussi dans l'archive »)."
       ],
       "scan": [""],
@@ -1376,7 +1642,7 @@
         {"id": "majority", "name": "Majority", "path": "majority"},
         {"id": "uppercup", "name": "Uppercup Football", "path": "uppercup"}
       ],
-      "collections": {}
+      "collections": {"twinoid/twinoid.com/file": "Boîtes des jeux", "twinoid/data.twinoid.com/file": "Boîtes des jeux"}
     },
     {
       "id": "frutiparc",
@@ -1426,7 +1692,7 @@
       "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Naturalchimie (V1 2005, V2 2010), jeu de réflexion d'alchimie : interface, inventaire, ingrédients, écoles, SWF du jeu (versions française et anglaise, Naturalchemist).",
       "notes": [
-        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "La première version est absente de l'archive Motion Twin, et de la seconde l'archive n'a que le client Flash (« Naturalchimie 2 ») : copies des fichiers servis par les sites, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
         "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
       ],
@@ -1434,17 +1700,17 @@
       "collections": {}
     },
     {
-      "id": "pioupiouz",
-      "name": "Pioupiouz",
+      "id": "pioupiouz_site",
+      "name": "Pioupiouz (site)",
       "year": 2006,
       "folder": "",
       "fetch": [],
       "local": "extra/pioupiouz",
-      "section": "jeux",
+      "section": "complements",
       "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Pioupiouz, jeu de réflexion et de création de niveaux : interface, cartes, menus, niveaux, SWF du jeu.",
+      "summary": "Pioupiouz, jeu de réflexion et de création de niveaux : fichiers du site qui manquent au dossier Pioupiouz de l'archive.",
       "notes": [
-        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Complète le dossier Pioupiouz de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie. Un fichier identique à celui de l'archive n'apparaît que sur la fiche de l'archive (« Aussi dans »).",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
         "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
       ],
@@ -1578,17 +1844,17 @@
       "collections": {}
     },
     {
-      "id": "fever",
-      "name": "Fever",
+      "id": "fever_site",
+      "name": "Fever (site)",
       "year": 2009,
       "folder": "",
       "fetch": [],
       "local": "extra/fever",
-      "section": "jeux",
+      "section": "complements",
       "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Fever!, aventure en 104 mini-jeux sur Muxxu : interface, icônes, SWF du jeu.",
+      "summary": "Fever!, aventure en 104 mini-jeux sur Muxxu : fichiers du site qui manquent au dossier Fever de l'archive.",
       "notes": [
-        "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Complète le dossier Fever de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie. Un fichier identique à celui de l'archive n'apparaît que sur la fiche de l'archive (« Aussi dans »).",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
         "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
       ],
@@ -1730,15 +1996,15 @@
       "local": "extra/towerquest",
       "section": "jeux",
       "license": {"name": "Licence Carpe Ludem / Motion Twin", "holder": "Carpe Ludem / Motion Twin", "note": "© Carpe Ludem (développeur) et Motion Twin (éditeur), hors archive : copie d'archive.org, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Tower Quest, tower defense multijoueur développé par Carpe Ludem et édité par Motion Twin sur Muxxu (2011) : icône du site, bannières de Muxxu et vignette des actualités de Motion Twin.",
+      "summary": "Tower Quest, tower defense multijoueur développé par Carpe Ludem et édité par Motion Twin sur Muxxu (2011) : icône du site, bannières de Muxxu, boîte de l'accueil de Twinoid et vignette des actualités de Motion Twin.",
       "notes": [
-        "Absent de l'archive Motion Twin : copies des fichiers servis par towerquest.muxxu.com, data.muxxu.com (bannières) et data.motion-twin.com (vignette des actualités), gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
+        "Absent de l'archive Motion Twin : copies des fichiers servis par towerquest.muxxu.com, data.muxxu.com (bannières), twinoid.com (boîte de la liste des jeux) et data.motion-twin.com (vignette des actualités), gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Développé par Carpe Ludem, édité par Motion Twin : ni licence Motion Twin seule, ni CC BY-NC-SA 4.0.",
         "Peu de fichiers capturés : les pages du jeu demandaient une connexion. Écartés : towerquest.com, jamais le site du jeu (d'autres sociétés en 2004 et à partir de 2013), et la page de fermeture de 2023 (logo de Motion Twin seul).",
         "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), de 2011 à 2022 ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
       ],
       "scan": [""],
-      "collections": {}
+      "collections": {"twinoid.com/file": "Boîte de l'accueil de Twinoid"}
     },
     {
       "id": "motiontwin",
