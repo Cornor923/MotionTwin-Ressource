@@ -106,6 +106,10 @@ class Game:
     def excluded(self, path):
         return any(fnmatch.fnmatch(path, pat) for pat in self.cfg.get('exclude', []))
 
+    def excluded_part(self, ref):
+        """élément tiers d'un SWF : `chemin.swf#bitmap12`, `#shape12`, `#sound12` ou `#12` (clip) dans exclude"""
+        return any('#' in pat and fnmatch.fnmatch(ref, pat) for pat in self.cfg.get('exclude', []))
+
     def add(self, item, phash=None):
         item.setdefault('c', collection(self.cfg, item['p'].split('#')[0]))
         item['g'] = self.cfg['id']

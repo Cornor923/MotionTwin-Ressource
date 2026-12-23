@@ -15,7 +15,7 @@ catégorie Twinoid (twinoid_icons.py) n'est pas reprise. Téléchargement :
 https://web.archive.org/web/<horodatage>id_/<adresse>, le fichier tel que servi ; trois requêtes à la fois, une
 seconde entre deux pour chacune ; un fichier déjà téléchargé n'est pas refait.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import base64, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -72,6 +72,14 @@ SETS = {
                        since='2011', until='2023'),
     'motiontwin': dict(domains=['motion-twin.com'], hosts=r'^(data\.|support\.|presse\.|aquapub\.|pub\.|phptal\.)?'
                                                          r'motion-twin\.com$', exclude=MT_SITE + TQ),
+    # site de Hordes (images sous /gfx/) : complète les copies reprises du GitLab d'Eternaltwin (mirrors.json) ;
+    # `only_missing` : seulement les contenus que rien d'autre n'a, ni le dossier de l'archive ainsi nommé
+    'hordes': dict(domains=[h + '/gfx/' for d in ('hordes.fr', 'die2nite.com', 'zombinoia.com', 'dieverdammten.de')
+                            for h in (d, 'data.' + d)], only_missing='Hordes',
+                   # logos de presse, de prix et du PEGI, drapeaux génériques, couverture d'un livre Disney, photo d'une
+                   # personne tirée d'une vidéo (fond du lecteur de l'accueil)
+                   exclude=r'/gfx/press/|gn_award|/gfx/design/(pegi\.gif|flag_(de|fr|uk|us)\.png|bg_video_offline\.)|'
+                           r'/gfx/art/hunterBook\.'),
 }
 # envois des membres, éléments tiers (badges des boutiques d'applications et des navigateurs, réseaux sociaux,
 # drapeaux génériques, pages d'erreur de Cloudflare, logos de sites partenaires, photos de lots de concours,
@@ -206,6 +214,50 @@ def save(sid, rows):
         json.dump(rows, f, ensure_ascii=False, indent=0)
 
 
+def known_roots(folder):
+    """dossiers dont les contenus ne sont pas repris par un ensemble `only_missing`"""
+    return [EXTRA, os.path.join(ROOT, 'sources', 'WebGamesArchives', folder)]
+
+
+def mirrored(sid):
+    """chemins des fichiers d'un ensemble repris d'un GitLab (gitlab_mirror.py)"""
+    path = os.path.join(EXTRA, sid, 'mirrors.json')
+    return set(json.load(open(path, encoding='utf-8'))['fichiers']) if os.path.exists(path) else set()
+
+
+def contents(sid, folder):
+    """empreintes (SHA-1 en base32, comme l'API CDX) des fichiers des autres ensembles, des copies reprises d'un GitLab
+    et du dossier de l'archive ; les fichiers de ce relevé lui-même (sources.json) ne comptent pas, pour qu'un relevé
+    refait les retrouve"""
+    path = os.path.join(EXTRA, sid, 'sources.json')
+    mine = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+    mine = {os.path.normcase(os.path.abspath(os.path.join(EXTRA, sid, rel))) for rel in mine}
+    found = set()
+    for root in known_roots(folder):
+        if not os.path.isdir(root):
+            print('  absent, non comparé : %s' % os.path.relpath(root, ROOT), flush=True)
+        for dirpath, _, files in os.walk(root):
+            for fn in files:
+                path = os.path.join(dirpath, fn)
+                if os.path.normcase(os.path.abspath(path)) not in mine:
+                    with open(path, 'rb') as f:
+                        found.add(base64.b32encode(hashlib.sha1(f.read()).digest()).decode())
+    return found
+
+
+def aside(rows, taken):
+    """une adresse dont le fichier repris d'un GitLab diffère de la capture : la capture est rangée à côté, sous
+    <nom>@<date>"""
+    place = lambda r: typed(r[3] if len(r) > 3 else local_path(r[0]), r[2])  # noqa: E731
+    used = taken | {place(r) for r in rows}
+    out = []
+    for r in rows:
+        if place(r) in taken:
+            r = [r[0], r[1], r[2], versioned(typed(local_path(r[0]), r[2]), r[1], used)]
+        out.append(r)
+    return out
+
+
 def discover(sid):
     """relevé d'un ensemble ; False si archive.org n'a pas répondu (à relancer)"""
     cfg, wanted = SETS[sid], filters(sid)
@@ -220,7 +272,10 @@ def discover(sid):
             return False
         found += [r for r in rows if wanted(r[0], r[1])]
         time.sleep(3)
-    rows = with_versions(found, key, local_path)
+    if cfg.get('only_missing'):
+        have = contents(sid, cfg['only_missing'])
+        found = [r for r in found if r[3] not in have]
+    rows = aside(with_versions(found, key, local_path), mirrored(sid))
     save(sid, rows)
     print('%-14s %d adresses' % (sid, len(rows)), flush=True)
     return True

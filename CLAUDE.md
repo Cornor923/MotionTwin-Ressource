@@ -88,5 +88,5 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
   `-swf2xml` : filtres, modes de fusion, matrices de chaque image des `DefineSprite`). Ne jamais lancer
   `build_catalog.py` derrière `| grep | head` : il vide `gen/` d'abord.
 - Bitmaps des `.fla` : souvent des images de référence d'autres auteurs (captures d'autres jeux, photos, illustrations
-  signées). Les revoir sur une planche contact à chaque intégration et les exclure par `chemin.fla#nom` (copies
+  signées). Les revoir sur une planche contact à chaque intégration et les exclure par `chemin.fla#nom` (`chemin.swf#bitmap12`, `#shape12` dans un SWF ; copies
   comprises : un doublon d'un élément exclu devient sinon l'élément) ; vérifier aussi les symboles qui les posent.

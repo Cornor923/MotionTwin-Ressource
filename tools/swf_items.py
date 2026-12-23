@@ -48,6 +48,8 @@ def add_swf(game, entry, ctx):
         sid = s['id']
         rendered.add(sid)
         ref = '%s#%d' % (path, sid)
+        if game.excluded_part(ref):
+            continue
         h = render_hash(render, s)
         if sid in primary and primary[sid][1] == h:
             primary[sid][0].setdefault('dup', []).extend(copies(sid))
@@ -96,6 +98,9 @@ def add_shapes(game, swf, path, work, out, coll, ctx):
     seen = game.svg_seen
     for fn in sorted(os.listdir(svg_dir), key=lambda f: int(re.match(r'\d+', f).group())):
         sid = int(re.match(r'\d+', fn).group())
+        ref = '%s#shape%d' % (path, sid)
+        if game.excluded_part(ref):
+            continue
         data = open(os.path.join(svg_dir, fn), 'rb').read()
         # empreinte sans les numéros de la forme et du bitmap de remplissage (le bitmap est inclus dans le SVG) : même
         # dessin renuméroté d'une version à l'autre
@@ -115,7 +120,6 @@ def add_shapes(game, swf, path, work, out, coll, ctx):
         open(dst, 'wb').write(data)
         owners = sorted(used.get(sid, ()))
         name = swf.exports.get(sid) or 'forme %d' % sid
-        ref = '%s#shape%d' % (path, sid)
         item = dict(i=ref, t='svg', n=name, s=ctx.rel(dst), p=ref, w=round(w, 2), h=round(h, 2), z=len(data),
                     c=coll + ' · formes vectorielles', u=game.source_url(path), x=dict(swf=path, id=sid, owners=owners),
                     k=ctx.words(name, *owners), vec=1)
@@ -127,10 +131,12 @@ def add_bitmaps(game, swf, path, work, out, coll, ctx):
     img_dir = os.path.join(work, 'img')
     for fn in sorted(os.listdir(img_dir)) if os.path.isdir(img_dir) else []:
         full = os.path.join(img_dir, fn)
-        im = Image.open(full)
-        ph = ctx.pixel_hash(im)
         sid = int(re.match(r'\d+', fn).group())
         ref = '%s#bitmap%d' % (path, sid)
+        if game.excluded_part(ref):
+            continue
+        im = Image.open(full)
+        ph = ctx.pixel_hash(im)
         same = game.by_hash.get(ph) or game.same_as_file(im)
         if same is not None:
             same.setdefault('dup', []).append(ref)
@@ -156,6 +162,8 @@ def add_sounds(game, path, work, out, coll, ctx):
         m = re.match(r'-?\d+', fn)
         sid = int(m.group()) if m else -1  # -1 : son en flux de la scène (sans numéro de caractère)
         ref = '%s#sound%d' % (path, sid) if sid >= 0 else '%s#%s' % (path, os.path.splitext(fn)[0])
+        if game.excluded_part(ref):
+            continue
         h = hashlib.sha1(open(src, 'rb').read()).hexdigest()
         if h in index:
             index[h].setdefault('dup', []).append(ref)

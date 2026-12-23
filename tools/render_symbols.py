@@ -17,6 +17,7 @@ SCALE = 2          # pixels par pixel Flash
 MAX_FRAMES = 120
 MAX_NESTED = 60
 SHEET_MAX = 8192
+MAX_PIXELS = 1e9     # images d'un clip à la fois en mémoire (4 octets par pixel)
 
 
 def frame_rate(path):
@@ -49,6 +50,28 @@ def states(swf, sid):
         snaps.append(R._snap(inst))
         inst.tick()
     return snaps, sd.nframes
+
+
+def fitting(rd, snaps):
+    """clip géant (décor parcouru par une caméra, plus de MAX_PIXELS en tout) : seulement ses premières images, autant
+    que la planche en accepte ; les autres clips sont rendus en entier et coupés par sheet()"""
+    size, count = None, 0
+    box = None
+    for n, inst in enumerate(snaps, 1):
+        if inst.sid in rd.swf.leaves:
+            return snaps
+        cmds = []
+        rd.collect(inst, R.IDENT, R.NOCX, set(), cmds)
+        b = rd.bounds(cmds)
+        if b:
+            box = b if box is None else (min(box[0], b[0]), min(box[1], b[1]), max(box[2], b[2]), max(box[3], b[3]))
+        if box:
+            size = [max(1, int((box[k + 2] - box[k] + 2) * SCALE)) for k in (0, 1)]
+            if (SHEET_MAX // size[0]) * (SHEET_MAX // size[1]) >= n:
+                count = n
+    if not size or size[0] * size[1] * len(snaps) <= MAX_PIXELS:
+        return snaps
+    return snaps[:max(1, count)]
 
 
 def sheet(frames):
@@ -96,7 +119,7 @@ def main(work, out, only=None):
         try:
             if cid in swf.sprites:
                 snaps, timeline_frames = states(swf, cid)
-                imgs, reg = rd.render_frames(snaps)
+                imgs, reg = rd.render_frames(fitting(rd, snaps))
                 uniq = [imgs[0]]
                 if any(im.tobytes() != imgs[0].tobytes() for im in imgs[1:]):
                     uniq = imgs
