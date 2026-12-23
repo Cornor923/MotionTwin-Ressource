@@ -51,7 +51,7 @@ MT.detailInfo = (item, $) => {
   if (game.license) rows.push(['Licence', game.license.note || game.license.name]);
   if (x.mirror) {
     rows.push(['Adresse d\'origine', x.origin || 'inconnue']);
-    rows.push(['Copie', `GitLab d'Eternaltwin, ${x.mirror} (${x.commit})`]);
+    rows.push(['Copie', x.commit ? `GitLab d'Eternaltwin, ${x.mirror} (${x.commit})` : x.mirror]);
     rows.push(['Fiabilité', x.proof]);
   } else if (x.origin) {
     const c = x.capture;
@@ -90,7 +90,7 @@ MT.detailInfo = (item, $) => {
     }
   }
   rows.push(['Archive', el('a', { href: item.u, target: '_blank', rel: 'noopener',
-    text: x.mirror ? 'copie sur GitLab' : x.origin ? 'copie sur archive.org' : x.swf || x.sheet || item.p })]);
+    text: x.commit ? 'copie sur GitLab' : x.mirror ? `copie sur ${x.mirror.split(',')[0]}` : x.origin ? 'copie sur archive.org' : x.swf || x.sheet || item.p })]);
   $('d-meta').replaceChildren(...rows.flatMap(([k, v]) => [el('dt', { text: k }), el('dd', {}, v)]));
 
   const ext = item.s.slice(item.s.lastIndexOf('.'));

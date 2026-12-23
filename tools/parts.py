@@ -32,14 +32,15 @@ def assign(cfg, items):
 
 
 def summary(cfg, items):
-    """liste des sous-jeux pour catalog.js (ordre de games.json, nombre de ressources)"""
+    """liste des sous-jeux qui ont des ressources, pour catalog.js (ordre de games.json, nombre de ressources)"""
     if not cfg.get('parts'):
         return {}
     counts = {}
     for item in items:
         for key in [item.get('sg', '-')] + item.get('sgx', []):
             counts[key] = counts.get(key, 0) + 1
-    out = dict(parts=[dict(id=p['id'], name=p['name'], count=counts.get(p['id'], 0)) for p in cfg['parts']])
+    # sous-jeu vide (toutes ses images sont déjà dans l'archive, donc sur les fiches de son jeu) : pas de ligne
+    out = dict(parts=[dict(id=p['id'], name=p['name'], count=counts[p['id']]) for p in cfg['parts'] if counts.get(p['id'])])
     if cfg.get('root_part'):
         out['root'] = dict(name=cfg['root_part'], count=counts.get('-', 0))
     return out

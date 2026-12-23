@@ -1,12 +1,15 @@
 """Construit catalog.js : toutes les ressources graphiques et sonores officielles des jeux listés dans games.json.
 
-usage : python build_catalog.py            (depuis n'importe où ; MT_WORK = dossier des exports FFDec et rendus)
+usage : python build_catalog.py [--hors-archive]  (depuis n'importe où ; MT_WORK = dossier des exports FFDec et rendus,
+                                            MT_JOBS = jeux de l'archive traités en même temps, 4 au plus par défaut ;
+                                            --hors-archive : jeux de `extra/` seulement, voir main())
 Sources : fichiers de l'archive Motion Twin (référencés sur place), animations GraphicsGale décodées, clips Flash
 rendus par render_symbols.py, formes SVG / bitmaps / sons exportés par FFDec (rebuild.py), copiés dans gen/, morceaux
 des planches découpées (sheets.py), modèles 3D (models.py), réglages de son LabChirp (.lch, avec le son du même nom),
 symboles, bitmaps et sons des .fla (fla_items.py).
 """
-import collections, fnmatch, hashlib, json, os, re, shutil, subprocess, sys, time
+import collections, fnmatch, hashlib, json, os, pickle, re, shutil, subprocess, sys, time
+from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from PIL import Image
 
@@ -18,6 +21,7 @@ import audio, cdb_images, fla_items, gal, gitlab_mirror, models, parts, presets,
 
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 GEN = os.path.join(ROOT, 'gen')
+STATE = os.path.join(WORK, 'catalogue', 'archive.pickle')  # fiches des jeux de l'archive, pour --hors-archive
 RASTER = {'.png', '.jpg', '.jpeg', '.gif', '.bmp', '.ico', '.webp', '.tga'}  # .tga : copie PNG dans gen/
 AUDIO = {'.mp3', '.wav', '.ogg'}
 
@@ -176,38 +180,87 @@ def git_commit(path):
     return out.stdout.strip() or None
 
 
+def build_game(gcfg, archive, repo):
+    """un jeu -> (entrée de `games`, ressources, images vues la première fois dans ce jeu : empreinte -> ressource)"""
+    t0, known = time.time(), set(SEEN)
+    g = Game(gcfg, archive, repo)
+    sheets.register(g, sys.modules[__name__])
+    g.scan()
+    presets.pair(g)
+    sheets.add_sheets(g, sys.modules[__name__])
+    for extra in (models.add_models, cdb_images.add):  # modèles 3D, banques d'images CastleDB
+        extra(g, sys.modules[__name__])
+    swfs = wayback.swf_entries(gcfg)
+    for entry in swfs:
+        swf_items.add_swf(g, entry, sys.modules[__name__])
+    fla_items.add_fla(g, sys.modules[__name__])
+    sheets.finish(g)
+    for it in g.items:
+        it.setdefault('k', words(it['n']))
+        audio.measure(it, ROOT)  # durée des sons (`dur`, en secondes)
+    parts.assign(gcfg, g.items)
+    game = dict(id=gcfg['id'], name=gcfg['name'], year=gcfg['year'], folder=gcfg['folder'],
+                summary=gcfg['summary'], notes=gcfg.get('notes', []), count=len(g.items),
+                swf=[dict(file=e['file'], also=e.get('also', [])) for e in swfs],
+                **{k: gcfg[k] for k in ('license', 'section') if k in gcfg},  # hors archive
+                **parts.summary(gcfg, g.items))
+    print('== %s : %d ressources %s, %.0f s' % (gcfg['name'], len(g.items),
+                                               dict(collections.Counter(it['t'] for it in g.items)), time.time() - t0),
+          flush=True)
+    return game, g.items, {h: it for h, it in SEEN.items() if h not in known}
+
+
+def archive_key(first, commit):
+    """ce dont dépendent les fiches des jeux de l'archive : le commit de l'archive et leur entrée, textes à part"""
+    return commit, [{k: v for k, v in g.items() if k not in ('name', 'summary', 'notes')} for g in first]
+
+
+def build_archive(first, archive, repo):
+    """jeux de l'archive : indépendants, chacun dans son processus ; remplit SEEN dans l'ordre de games.json"""
+    games, items = [], []
+    jobs = int(os.environ.get('MT_JOBS', 0)) or max(1, min(4, (os.cpu_count() or 2) // 2))
+    with ProcessPoolExecutor(jobs) as pool:
+        for job in [pool.submit(build_game, g, archive, repo) for g in first]:
+            game, found, seen = job.result()
+            games.append(game)
+            items += found
+            for phash, item in seen.items():
+                SEEN.setdefault(phash, item)
+    return games, items
+
+
 def main():
+    """--hors-archive : ne refait que les jeux `local`, ceux de l'archive sont repris de la dernière construction
+    complète (à ne pas utiliser après un changement des outils ou des rendus de l'archive)"""
     t0 = time.time()
     cfg = json.load(open(os.path.join(ROOT, 'games.json'), encoding='utf-8'))
     archive = os.path.join(ROOT, cfg['archive'])
-    shutil.rmtree(GEN, ignore_errors=True)  # gen/ ne contient que ce que ce catalogue référence
-    games, items = [], []
-    for gcfg in cfg['games']:
-        g = Game(gcfg, archive, cfg['repo'])
-        print('==', gcfg['name'])
-        sheets.register(g, sys.modules[__name__])
-        g.scan()
-        presets.pair(g)
-        sheets.add_sheets(g, sys.modules[__name__])
-        for extra in (models.add_models, cdb_images.add):  # modèles 3D, banques d'images CastleDB
-            extra(g, sys.modules[__name__])
-        swfs = wayback.swf_entries(gcfg)
-        for entry in swfs:
-            swf_items.add_swf(g, entry, sys.modules[__name__])
-        fla_items.add_fla(g, sys.modules[__name__])
-        sheets.finish(g)
-        for it in g.items:
-            it.setdefault('k', words(it['n']))
-            audio.measure(it, ROOT)  # durée des sons (`dur`, en secondes)
-        parts.assign(gcfg, g.items)
-        games.append(dict(id=gcfg['id'], name=gcfg['name'], year=gcfg['year'], folder=gcfg['folder'],
-                          summary=gcfg['summary'], notes=gcfg.get('notes', []), count=len(g.items),
-                          swf=[dict(file=e['file'], also=e.get('also', [])) for e in swfs],
-                          **{k: gcfg[k] for k in ('license', 'section') if k in gcfg},  # hors archive
-                          **parts.summary(gcfg, g.items)))
-        items += g.items
-        print('  %d ressources %s' % (len(g.items), dict(collections.Counter(it['t'] for it in g.items))))
-    catalog = dict(generated=time.strftime('%Y-%m-%d'), repo=cfg['repo'], commit=git_commit(archive),
+    commit = git_commit(archive)
+    first = [g for g in cfg['games'] if not g.get('local')]
+    local = [g for g in cfg['games'] if g.get('local')]
+    assert cfg['games'] == first + local, "games.json : les jeux de l'archive d'abord, puis les jeux `local`"
+    key = archive_key(first, commit)
+    if '--hors-archive' in sys.argv[1:]:
+        with open(STATE, 'rb') as f:
+            state = pickle.load(f)
+        assert state['key'] == key, "les jeux de l'archive ont changé : relancer sans --hors-archive"
+        games, items = state['games'], state['items']
+        SEEN.update(state['seen'])
+        for game, gcfg in zip(games, first):
+            game.update(name=gcfg['name'], summary=gcfg['summary'], notes=gcfg.get('notes', []))
+        for name in set(os.listdir(GEN)) - {g['id'] for g in first}:
+            shutil.rmtree(os.path.join(GEN, name))
+    else:
+        shutil.rmtree(GEN, ignore_errors=True)  # gen/ ne contient que ce que ce catalogue référence
+        games, items = build_archive(first, archive, cfg['repo'])
+        os.makedirs(os.path.dirname(STATE), exist_ok=True)
+        with open(STATE, 'wb') as f:
+            pickle.dump(dict(key=key, games=games, items=items, seen=SEEN), f)
+    for gcfg in local:  # jeux hors archive : dans l'ordre, une image déjà vue se replie sur la fiche qui la porte
+        game, found, _ = build_game(gcfg, archive, cfg['repo'])
+        games.append(game)
+        items += found
+    catalog = dict(generated=time.strftime('%Y-%m-%d'), repo=cfg['repo'], commit=commit,
                    license=cfg['license'], games=games, items=items)
     with open(os.path.join(ROOT, 'catalog.js'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('window.MT_CATALOG = ')
