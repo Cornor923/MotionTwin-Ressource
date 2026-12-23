@@ -21,20 +21,40 @@
   }
   $('detail').addEventListener('close', () => MT.writeHash());
 
-  function row(label, count, pressed, onclick, cls) {
-    return el('button', { class: cls || null, 'aria-pressed': String(pressed), onclick },
+  // la colonne de gauche est reconstruite à chaque choix : le bouton cliqué reste à la même hauteur, même si la liste
+  // se replie au-dessus ou devient trop courte (cale en bas)
+  const sideBox = $('side'), sidePad = sideBox.appendChild(el('div', { class: 'pad' }));
+  let clicked = null;
+  sideBox.addEventListener('click', (e) => { clicked = e.target.closest('[data-key]'); }, true);
+
+  function keepPlace(render) {
+    const key = clicked && clicked.dataset.key, top = clicked && clicked.getBoundingClientRect().top;
+    const before = sideBox.scrollTop;
+    clicked = null;
+    sidePad.style.height = '0';
+    render();
+    const same = key && [...sideBox.querySelectorAll('[data-key]')].find((b) => b.dataset.key === key);
+    if (!same) { sideBox.scrollTop = before; return; }
+    const wanted = sideBox.scrollTop + same.getBoundingClientRect().top - top;
+    sidePad.style.height = `${Math.max(0, wanted + sideBox.clientHeight - sideBox.scrollHeight)}px`;
+    sideBox.scrollTop = wanted;
+    same.focus({ preventScroll: true });
+  }
+
+  function row(key, label, count, pressed, onclick, cls) {
+    return el('button', { class: cls || null, 'data-key': key, 'aria-pressed': String(pressed), onclick },
       label, el('span', { class: 'n', text: count }));
   }
 
   function gameRows(g, f) {  // une plateforme (CaféJeux…) déplie ses sous-jeux quand elle est choisie
     const open = s.game === g.id;
-    const rows = [row(g.name, f.games[g.id] || 0, open && !s.sub,
+    const rows = [row(`jeu ${g.id}`, g.name, f.games[g.id] || 0, open && !s.sub,
       () => update({ sec: '', game: open && !s.sub ? '' : g.id, sub: '', coll: '' }),
       g.parts ? `platform${open ? ' open' : ''}` : null)];
     if (!g.parts || !open) return rows;
     const subs = (g.root ? [{ id: '-', name: g.root.name }] : []).concat(g.parts);
     for (const p of subs) {
-      rows.push(row(p.name, f.subs[`${g.id}|${p.id}`] || 0, s.sub === p.id,
+      rows.push(row(`sous ${g.id}|${p.id}`, p.name, f.subs[`${g.id}|${p.id}`] || 0, s.sub === p.id,
         () => update({ sec: '', game: g.id, sub: s.sub === p.id ? '' : p.id, coll: '' }), 'sub'));
     }
     return rows;
@@ -45,12 +65,12 @@
   function renderSide(f) {
     const total = Object.values(f.games).reduce((a, b) => a + b, 0);
     $('f-games').replaceChildren(  // une section (archive, hors archive) : titre cliquable, puis ses jeux
-      row('Tous', total, !s.game && !s.sec, () => update({ sec: '', game: '', sub: '', coll: '' })),
+      row('tous', 'Tous', total, !s.game && !s.sec, () => update({ sec: '', game: '', sub: '', coll: '' })),
       ...Object.entries(MT.SECTIONS).flatMap(([key, label]) => {
         const games = MT.catalog.games.filter((g) => MT.sectionOf(g) === key);
         if (!games.length) return [];
         const n = games.reduce((a, g) => a + (f.games[g.id] || 0), 0);
-        return [row(label, n, s.sec === key && !s.game,
+        return [row(`section ${key}`, label, n, s.sec === key && !s.game,
           () => update({ sec: s.sec === key && !s.game ? '' : key, game: '', sub: '', coll: '' }), 'section'),
         ...games.flatMap((g) => gameRows(g, f))];
       }));
@@ -83,7 +103,7 @@
       if (!colls.length) continue;
       blocks.push(el('h3', { text: g.name }));
       for (const [key, n] of colls) {
-        blocks.push(el('button', { 'aria-pressed': String(s.coll === key), title: key.split('|')[1],
+        blocks.push(el('button', { 'data-key': `coll ${key}`, 'aria-pressed': String(s.coll === key), title: key.split('|')[1],
           onclick: () => update({ coll: s.coll === key ? '' : key }) },
           key.split('|')[1], el('span', { class: 'n', text: n })));
       }
@@ -94,7 +114,7 @@
   function update(changes) {
     Object.assign(s, changes || {});
     results = MT.results();
-    renderSide(MT.facets());
+    keepPlace(() => renderSide(MT.facets()));
     $('count').textContent = `${results.length.toLocaleString('fr-FR')} ressource${results.length > 1 ? 's' : ''}`;
     $('empty').hidden = results.length > 0;
     grid.show(results);

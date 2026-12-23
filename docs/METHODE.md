@@ -430,7 +430,8 @@ pied de page). Les fichiers sont versionnés dans le dépôt : ils ne sont dans 
 ils restent à part de l'archive : la liste des jeux a une section « Archive Motion Twin », puis quatre sections hors
 archive (`section` de `games.json`) : « Compléments de l'archive » (fichiers des sites de jeux dont l'archive a le
 dossier), « Twinoid » (icônes et pictos), « Jeux absents de l'archive » et « Motion Twin » (site, publicités) ; un
-titre de section filtre toute la section (`#section=…`). L'en-tête compte à part l'archive
+titre de section filtre toute la section (`#section=…`). Les jeux y sont par ordre alphabétique (`MT.sortGames`, sans
+toucher à l'ordre de `games.json`, qui décide quel jeu porte une image commune) ; la grille suit le même ordre. L'en-tête compte à part l'archive
 officielle et le hors archive, et le pied de page donne la licence de chaque ensemble.
 
 Téléchargement commun (`wayback.py`) : chaque fichier tel que servi (`web.archive.org/web/<date>id_/<adresse>`, sans
@@ -558,10 +559,12 @@ l'authentifie. Pour Naturalchimie (`naturalchimie3`, `naturalchimie3-extra`) :
   wiki d'Eternaltwin intervertit les titres de `gm2` / `gm3` et d'`ap2` / `ap3` : les étiquettes font foi. L'album
   de khinsider (13 pistes) a les mêmes titres, durées et tailles : rien de plus. La quatorzième, `cup.mp3` (Coupe des
   écoles), a un autre album et une version suivante de l'encodeur, et le code de l'archive ne la nomme pas ; reprise
-  parce que ses étiquettes (titre, album, Zotho Lhun, 2010) et sa durée sont celles que donne le wiki, sans adresse
-  d'origine attestée ;
+  parce que ses étiquettes (titre, album, Zotho Lhun, 2010) et sa durée sont celles que donne le wiki, et que Twinpedia
+  (`twin.tithom.fr/naturalchimie2/`) date la « 14ème et dernière musique du jeu » du 31 mai 2012, après les autres ; pas
+  d'adresse d'origine attestée ;
 - SWF : 9 des 17 du lot sont identiques à l'archive ou à archive.org ; les huit autres sont repris ;
-- écartés : les chiffres `score_*.gif`, `belt_slot.gif` et `bag.png` ajoutés plus tard sans source, les `.xcf`, `.svg`, logos modifiés et images recadrées du projet, les exports FFDec.
+- écartés : les chiffres `score_*.gif`, `belt_slot.gif` et `bag.png` ajoutés plus tard sans source, les `.xcf`, `.svg`,
+  logos modifiés et images recadrées du projet, les exports FFDec.
 
 Catalogue : collection = site et dossier d'origine ; la fiche donne la licence, l'adresse d'origine, la date de
 capture (et la description d'une récompense), avec un lien vers la copie d'archive.org ou de GitLab. Un fichier identique à une
@@ -703,8 +706,10 @@ d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` caden
 ## 10. Limites connues
 
 - Pas de son pour Mush et Alphabounce (absent de l'archive) ; Galaxy55 a ses 12 bruitages en WAV.
-- Naturalchimie 2 : 17 bruitages chargés depuis `data.naturalchimie.com/sfx/` manquent partout (archive, archive.org,
-  GitLab d'Eternaltwin et son historique, wiki, khinsider) : `interface_endgame`, `shake`, `interface_in`,
+- Naturalchimie 2 : 17 bruitages chargés depuis `data.naturalchimie.com/sfx/` manquent partout (archive et ses copies
+  GitHub, archive.org, Arquivo.pt, 118 index de Common Crawl de 2008 à 2025, Flashpoint, dont la copie du site prise
+  en 2022 s'arrête au choix de l'avatar, GitLab d'Eternaltwin et son historique, wikis Eternal Twinpedia et Twinpedia,
+  forum d'Eternaltwin, khinsider ; relevé du 23 décembre 2026) : `interface_endgame`, `shake`, `interface_in`,
   `interface_out`, `wombat_loop`, `wombat_dent1`, `wombat_dent2`, `special_start`, `special_loop`, `dynamite`,
   `protoplop`, `inversion`, `inversion_chorus`, `chute_accentue`, `arcelectrique`, `congelation`, `vent`.
 - Galaxy55 : paramètres LabChirp non décodés ; `.bae` sans couleurs de matériaux (gris) ; en `file://` le navigateur
@@ -975,3 +980,5 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
    nouveaux SWF (contenus comparés). `chouettex`, `enfa` et `guildian`, identiques à des images de Naturalchimie 2,
    sont notés sur leur fiche.
 4. 62 734 ressources dans l'archive, 14 998 hors archive, 77 732 en tout ; `catalog.js` 43 Mo.
+5. Page : jeux par ordre alphabétique dans chaque section ; la colonne de gauche ne bouge plus au clic (`keepPlace`,
+   `app.js` : le bouton cliqué reste à la même hauteur, position gardée aussi en fermant le volet sur mobile).

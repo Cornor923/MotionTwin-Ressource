@@ -7,7 +7,16 @@ MT.SECTIONS = { archive: 'Archive Motion Twin', complements: 'Hors archive · Co
   twinoid: 'Hors archive · Twinoid', jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin' };
 MT.sectionOf = (game) => game.section || 'archive';
 
+// liste des jeux : ordre des sections, puis alphabétique (jeux, et jeux d'une plateforme) ; la grille suit le même ordre
+MT.sortGames = (games) => {
+  const rank = Object.keys(MT.SECTIONS);
+  const byLabel = (a, b) => a.name.localeCompare(b.name, 'fr', { numeric: true, sensitivity: 'base' });
+  games.sort((a, b) => rank.indexOf(MT.sectionOf(a)) - rank.indexOf(MT.sectionOf(b)) || byLabel(a, b));
+  games.forEach((g) => g.parts && g.parts.sort(byLabel));
+};
+
 MT.prepare = () => {
+  MT.sortGames(MT.catalog.games);
   const order = Object.fromEntries(MT.catalog.games.map((g, i) => [g.id, i]));
   const sections = Object.fromEntries(MT.catalog.games.map((g) => [g.id, MT.sectionOf(g)]));
   const partOrder = Object.fromEntries(MT.catalog.games.flatMap((g) => (g.parts || []).map((p, i) => [`${g.id}|${p.id}`, i])));

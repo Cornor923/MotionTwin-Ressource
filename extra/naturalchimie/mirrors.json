@@ -11,7 +11,7 @@
  },
  "preuves": {
   "musique": "Adresse donnée par le code du jeu (SoundManager.hx : /sfx/music/<nom>.mp3, noms de data/map.xml ; gu1 par défaut dans Map.hx) ; étiquettes ID3 « Zotho LHUN », album « Naturalchimie », pistes 01 à 13 ; sk1.mp3, du même lot, est identique à la copie d'archive.org du serveur du jeu.",
-  "coupe": "Musique de la Coupe des écoles d'après le wiki d'Eternaltwin (même titre, même album, même durée). Étiquettes ID3 « Zotho LHUN », 2010, comme les treize autres musiques du lot, mais album « The Sorceress The Lover and The Barricade » et version suivante de l'encodeur ; adresse probable /sfx/music/cup.mp3, le code de l'archive ne nomme pas ce morceau.",
+  "coupe": "Musique de la Coupe des écoles d'après le wiki d'Eternaltwin (même titre, même album, même durée). Étiquettes ID3 « Zotho LHUN », 2010, comme les treize autres musiques du lot, mais album « The Sorceress The Lover and The Barricade » et version suivante de l'encodeur : Twinpedia date la « 14ème et dernière musique du jeu » du 31 mai 2012, après les autres. Adresse probable /sfx/music/cup.mp3, le code de l'archive ne nomme pas ce morceau.",
   "decor": "Adresse donnée par le code du jeu (Stage.hx : /img/bg/<nom>.jpg, noms de data/map.xml). Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org.",
   "swf": "Neuf des 17 SWF du même lot sont identiques à l'archive de Motion Twin ou aux copies d'archive.org du serveur du jeu ; noms donnés par les fichiers de compilation et le code du jeu.",
   "icone": "Empreinte identique à celle qu'archive.org a relevée en 2014 à cette adresse (le fichier n'y est plus lisible).",

@@ -123,7 +123,8 @@ La page permet de :
 - chercher par nom, chemin dans l'archive, nom de symbole Flash ou étiquette d'animation (sans tenir compte des accents) ;
 - filtrer par jeu (et par jeu d'une plateforme : CaféJeux, KadoKado), type et collection (compteurs à jour selon les autres filtres) et trier (collection, nom, taille,
   nombre d'images, poids) ; la liste des jeux sépare l'archive du hors archive (sections compléments de l'archive,
-  Twinoid, jeux absents de l'archive, site de Motion Twin), chaque titre de section filtrant toute la section ;
+  Twinoid, jeux absents de l'archive, site de Motion Twin), par ordre alphabétique dans chaque section, chaque titre de
+  section filtrant toute la section ;
 - régler la taille des miniatures et le fond (damier, sombre, clair) ; les animations se jouent au survol ;
 - tourner autour des modèles 3D (glisser, molette, double-clic) et écouter le son associé à un réglage LabChirp ;
 - ouvrir une fiche : zoom (ajusté, 1× à 8×, Ctrl + molette), lecture image par image, vitesse, métadonnées (dimensions,

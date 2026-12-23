@@ -53,7 +53,7 @@ a { color: var(--accent); }
 
 .layout { display: grid; grid-template-columns: 270px 1fr; min-height: calc(100vh - var(--top-h)); }
 .side { border-right: 1px solid var(--line); padding: 16px; position: sticky; top: var(--top-h);
-  height: calc(100vh - var(--top-h)); overflow: auto; background: var(--panel); }
+  height: calc(100vh - var(--top-h)); overflow: auto; overflow-anchor: none; background: var(--panel); }
 .side h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 18px 0 8px; }
 .side section:first-child h2 { margin-top: 0; }
 .games { display: grid; gap: 2px; }
@@ -172,8 +172,8 @@ dd { margin: 0; word-break: break-word; }
   .brand p { display: none; }
   .search { order: 3; flex-basis: 100%; max-width: none; }
   .layout { grid-template-columns: 1fr; }
-  .side { display: none; position: fixed; inset: 0 auto 0 0; height: 100%; z-index: 20; width: min(320px, 86vw); }
-  .side-open .side { display: block; }
+  .side { visibility: hidden; position: fixed; inset: 0 auto 0 0; height: 100%; z-index: 20; width: min(320px, 86vw); }  /* pas display: none, qui oublie le défilement */
+  .side-open .side { visibility: visible; }
   .side-open .scrim { display: block; position: fixed; inset: 0; z-index: 19; background: rgb(0 0 0 / .5); }
   .side-close { display: block; margin: 0 0 12px auto; }
   main { padding: 0 16px 40px; }
