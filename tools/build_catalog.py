@@ -1,4 +1,4 @@
-"""Construit catalog.js : toutes les ressources graphiques et sonores officielles des jeux listés dans games.json.
+"""Construit catalog.js et catalog/ : toutes les ressources graphiques et sonores officielles des jeux listés dans games.json.
 
 usage : python build_catalog.py [--hors-archive]  (depuis n'importe où ; MT_WORK = dossier des exports FFDec et rendus,
                                             MT_JOBS = jeux de l'archive traités en même temps, 4 au plus par défaut ;
@@ -17,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'flash'))
-import audio, cdb_images, fla_items, gal, gitlab_mirror, models, parts, presets, sheets, swf_items, wayback, xcf
+import audio, catalog_files, cdb_images, fla_items, gal, gitlab_mirror, models, parts, presets, sheets, swf_items, wayback, xcf
 
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 GEN = os.path.join(ROOT, 'gen')
@@ -274,10 +274,7 @@ def main():
         items += found
     catalog = dict(generated=time.strftime('%Y-%m-%d'), repo=cfg['repo'], commit=commit,
                    license=cfg['license'], games=games, items=items)
-    with open(os.path.join(ROOT, 'catalog.js'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write('window.MT_CATALOG = ')
-        json.dump(catalog, f, ensure_ascii=False, separators=(',', ':'))
-        f.write(';\n')
+    catalog_files.write(ROOT, catalog)
     print('%d ressources, %.1fs' % (len(items), time.time() - t0))
 
 

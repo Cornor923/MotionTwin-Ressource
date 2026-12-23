@@ -65,9 +65,9 @@ games.json ──► rebuild.py
                  2. pour chaque SWF listé : FFDec → MT_WORK/<work>/ {shp4/ svg/ img/ snd/ src.swf}
                  3. render_symbols.py (swfrender) → MT_WORK/render/<work>/ {<id>.png, <id>_sheet.png, symbols.json}
                     (version de travail d'un SWF : swf_diff.py, seuls les clips différents sont rendus)
-                 4. build_catalog.py → gen/ (fichiers dérivés) + catalog.js
+                 4. build_catalog.py → gen/ (fichiers dérivés) + catalog.js + catalog/<jeu>.js
                     (avec sheets.py : planches découpées ; models.py + render3d.py : modèles 3D)
-index.html + viewer/*.js ◄── catalog.js, gen/, sources/ (images de l'archive référencées sur place)
+index.html + viewer/*.js ◄── catalog.js, catalog/, gen/, sources/ (images de l'archive référencées sur place)
 ```
 
 ## 5. Étape par étape
@@ -624,7 +624,8 @@ des sons absents de l'archive (pixels des formes et des bitmaps comparés) :
   versions capturées ou ne sont pas attestés : non repris ;
 - Miniville : 26 images de l'interface, `name.swf` et `rank.swf` ; `silo.swf` et `name_anti.swf` ne sont pas attestés ;
 - Mush : `trailer.swf` (moins ses boutons Twitter, Google+ et Facebook) et `iso.swf` (planche des personnages) ; Socrate : le SWF de l'oracle (capture de 2005) ;
-- Teacher Story : `TeaserEN.swf`, officiel, contient trois dessins de joueurs : non repris ;
+- Teacher Story : `TeaserEN.swf`, la bande-annonce anglaise ; trois dessins de joueurs signés et une vignette d'auteur
+  inconnu n'ont pas de fiche (`exclude`) ;
 - Snake, Kingdom, Kube, SkyWar et CroqueMotel : rien que l'archive n'ait déjà.
 
 Rien à prendre pour MotionBall 2 (`mb2`) ni Studio Quiz : leurs MP3 sont des réencodages de sons de l'archive ou déjà
@@ -657,6 +658,7 @@ de celle-ci (« Aussi dans l'archive : <jeu> : <copie> »).
 | Fichier | Rôle |
 |---|---|
 | `util.js` | types, création d'éléments, formats, attribution |
+| `load.js` | charge les fiches de chaque jeu (`catalog/<jeu>.js`), puis démarre la page |
 | `filters.js` | état des filtres, facettes avec compteurs, tris, adresse (`#…`) |
 | `grid.js` | grille par paquets de 160 au défilement, en-têtes de collection, miniatures, animation au survol |
 | `player.js` | lecture d'une planche dans un canvas (cadence du SWF ou délais du `.gal`) |
@@ -685,7 +687,7 @@ clair et sombre selon le système ; mise en page mobile avec volet de filtres.
    de travail).
 6. Nommer les collections (`collections`) et écrire les `notes` (ce qui manque, ce qui est exclu).
 7. `python tools/rebuild.py`, relire les erreurs « clip non rendu », vérifier la page, puis versionner `games.json`,
-   `catalog.js` et `gen/`.
+   `catalog.js`, `catalog/` et `gen/`.
 
 Les SWF AS3 (Flash 9+) exposent leurs symboles par `SymbolClass` (balise 76), que `swfrender` ne lit pas :
 `tools/swf_symbols.py` la lit et ajoute ces symboles aux exports, pour le rendu comme pour le catalogue. Leurs clips
@@ -712,9 +714,13 @@ rendu » ; la solution de kadokadeo est de faire rendre ce clip image par image 
 | `games[].fetch` | sous-dossiers à récupérer au lieu de tout `folder` (KadoKado : `KadoKado/Games/Alphabounce`) |
 | `games[].local`, `license`, `section` | hors archive (§5.10) : dossier `extra/<id>`, licence propre, section de la liste des jeux (`complements`, `twinoid`, `jeux`, `site`) |
 
-## 8. `catalog.js`
+## 8. `catalog.js` et `catalog/`
 
-`window.MT_CATALOG = { generated, repo, commit, license, games[], items[] }`. Champs d'une ressource : `i` identifiant
+`catalog.js` : `window.MT_CATALOG = { generated, repo, commit, license, games[] }`. Les fiches (`items`) sont à part, un
+fichier par jeu et une fiche par ligne : `catalog/<jeu>.js`, `window.MT_ITEMS["<jeu>"] = [ … ]`. GitHub avertit au-delà
+de 50 Mo par fichier et refuse au-delà de 100 ; une mise à jour ne change ainsi que les fichiers des jeux touchés.
+`tools/catalog_files.py` écrit (`write`) et relit (`read`, catalogue entier avec `items`) cet ensemble ; la page le charge
+par des balises `<script>` (`viewer/load.js`), qui marchent aussi en `file://`, et signale un fichier manquant. Champs d'une ressource : `i` identifiant
 (`<jeu>:<chemin>[#…]`), `g` jeu, `c` collection, `t` type, `n` nom, `s` image affichée, `p` chemin dans l'archive (`#id`,
 `#shapeN`, `#bitmapN`, `#soundN` dans un SWF), `u` lien GitHub, `w` `h` taille (clips : pixels du rendu ×2), `f` nombre
 d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` cadence, `d` délais en ms (`.gal`), `fmt` format,
@@ -834,9 +840,9 @@ encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de mi
 le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
 (planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz). Avec
 Pioupiouz et Naturalchimie 2 (71 471 ressources) : `gen/` 1 527 Mo, `catalog.js` 39 Mo ; le premier passage de
-`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (90 234 ressources) : environ une heure pour
+`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (90 510 ressources) : environ une heure pour
 les jeux de l'archive, quatre à la fois, puis une dizaine de minutes pour le hors archive, seule partie refaite par
-`--hors-archive` ; `catalog.js` 51 Mo.
+`--hors-archive` ; `catalog/` 53 Mo en tout, 4,5 Mo pour le plus gros fichier (Odyssey).
 
 ## 13. Historique
 
@@ -1078,5 +1084,6 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
    fiches des jeux de l'archive).
 5. Twinoid : fiches des jeux (264 fiches) et fichiers de travail de Frutiparc (1 372 fiches au lieu de 1 334), PSD compris.
 6. SWF et images des sites de Hammerfest (86 fiches), CaféJeux (537), La Brute (501), Dinoparc (333),
-   Miniville (71), Mush (472) et Socrate (88) ; 148 images de Hordes retrouvées sur archive.org.
-7. 62 734 ressources dans l'archive, 27 500 hors archive, 90 234 en tout ; `catalog.js` 53 Mo.
+   Miniville (71), Mush (472), Socrate (88) et Teacher Story (276) ; 148 images de Hordes retrouvées sur archive.org.
+7. 62 734 ressources dans l'archive, 27 776 hors archive, 90 510 en tout ; catalogue 53 Mo.
+8. Catalogue découpé : `catalog.js` ne garde que les jeux, les fiches passent dans `catalog/<jeu>.js` (§8).

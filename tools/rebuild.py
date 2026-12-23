@@ -2,14 +2,14 @@
 
 usage : python tools/rebuild.py [--fetch] [--force]
   --fetch  récupère seulement l'archive Motion Twin (sparse checkout au commit épinglé) : suffit pour afficher la page,
-           catalog.js et gen/ étant versionnés dans le dépôt ;
+           catalog.js, catalog/ et gen/ étant versionnés dans le dépôt ;
   --force  refait les exports FFDec et les rendus déjà présents dans MT_WORK.
 Sans option :
 - ajoute les dossiers des jeux au sparse checkout de l'archive (sources/WebGamesArchives, commit `archive_commit`) ;
 - exporte chaque SWF avec FFDec (formes PNG zoom 4 et SVG, bitmaps, sons), comme prepare_game.sh de kadokadeo ;
   jeux `local` hors archive : tous les SWF de leur dossier extra/ ;
 - rend les clips exportés (render_symbols.py) ; une entrée `variant_of` ne rend que ses clips différents ;
-- écrit catalog.js et gen/ (build_catalog.py).
+- écrit catalog.js, catalog/ et gen/ (build_catalog.py).
 env : MT_WORK (exports et rendus, défaut ~/motiontwin-assets-work),
       FFDEC_TOOLS (dossier avec ffdec/ffdec.jar et jre/*/bin/java, défaut .tools/ à la racine du dépôt, ignoré par git ;
       sans jre/, `java` du PATH), FFDEC_JAR (chemin direct de ffdec.jar)

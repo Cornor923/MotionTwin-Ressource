@@ -18,7 +18,7 @@ aux pages archivées de Pictoid ; les récompenses portent leur nom et leur desc
 l'archive. S'y ajoutent les boîtes des jeux de la liste de l'accueil de Twinoid, relevées sur ses pages archivées
 dans les quatre langues, de 2011 à 2023, puis les bannières de cet accueil et les captures d'écran des fiches
 officielles des jeux. La catégorie **Compléments de l'archive** garde les fichiers des sites de Pioupiouz, DinoRPG,
-Hordes, Fever, KadoKado, Hammerfest, CaféJeux, La Brute, Dinoparc, Miniville, Mush et Socrate qui manquent aux dossiers
+Hordes, Fever, KadoKado, Hammerfest, CaféJeux, La Brute, Dinoparc, Miniville, Mush, Socrate et Teacher Story qui manquent aux dossiers
 des jeux dans l'archive. S'y ajoutent les images, SWF et sons des sites des jeux absents de l'archive : Frutiparc (2002),
 Mon Lapin (2004), Naturalchimie (2005 ; de sa seconde version, l'archive n'a que le client Flash), Popotamo (2006),
 CroqueMonster, Studio Quiz, Hyperliner, Antiville (2007),
@@ -69,7 +69,7 @@ Flashpoint et Arquivo.pt.
 
 Parmi les formes vectorielles, 5 905 symboles de `.fla` ont plusieurs images et sont animés (planche SVG).
 
-Hors archive, 27 500 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
+Hors archive, 27 776 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
 licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 
 | Section · jeu | Images | GIF animés | Clips Flash rendus | Formes vectorielles (SVG) | Sons |
@@ -87,6 +87,7 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | Miniville (site) | 26 | 0 | 3 | 42 | 0 |
 | Mush (site) | 147 | 0 | 30 | 292 | 3 |
 | Socrate (site) | 1 | 0 | 4 | 83 | 0 |
+| Teacher Story (site) | 62 | 0 | 0 | 197 | 17 |
 | **Twinoid** | | | | | |
 | Twinoid | 1 570 | 23 | 0 | 0 | 0 |
 | Twinoid : fiches des jeux | 264 | 0 | 0 | 0 | 0 |
@@ -152,7 +153,7 @@ La page permet de :
 
 ## Afficher la page
 
-Il faut seulement Git et Python 3.11 ou plus. Le catalogue (`catalog.js`) et les fichiers dérivés (`gen/`) sont versionnés ;
+Il faut seulement Git et Python 3.11 ou plus. Le catalogue (`catalog.js`, `catalog/`) et les fichiers dérivés (`gen/`) sont versionnés ;
 seules les images de l'archive Motion Twin sont à récupérer (sparse checkout des dossiers des jeux, environ 300 Mo) :
 
 ```bash
@@ -183,7 +184,7 @@ seuls les SWF nouveaux sont exportés et rendus. Pour ajouter un jeu : une entr�
 
 ```
 index.html, viewer/        page (HTML/CSS/JS sans dépendance ni compilation)
-catalog.js                 catalogue généré (window.MT_CATALOG)
+catalog.js, catalog/       catalogue généré : les jeux, puis un fichier de fiches par jeu (tools/catalog_files.py)
 gen/                       fichiers dérivés générés : clips rendus, SVG, bitmaps de SWF, animations .gal décodées
 games.json                 configuration des jeux : dossiers, exclusions, SWF, collections, notes
 tools/rebuild.py           chaîne complète (archive, FFDec, rendus, catalogue)

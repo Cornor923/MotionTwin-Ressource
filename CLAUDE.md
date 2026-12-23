@@ -33,7 +33,7 @@ python tools/swf_inventory.py <f.swf>   # que contient un SWF (sons, bitmaps, sy
 python tools/swf_diff.py <principal.swf> <autre.swf>   # clips différents entre deux versions
 ```
 
-Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (la page doit marcher après
+Après une reconstruction, versionner `catalog.js`, `catalog/` et `gen/` avec `games.json` (la page doit marcher après
 `--fetch` seul).
 
 ## Pièges connus
@@ -44,7 +44,9 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
 - SWF AS3 : symboles dans `SymbolClass`, non lus par `swfrender` : `tools/swf_symbols.py` les ajoute aux exports
   (rendu et catalogue). Les scripts lancés avec `-P` doivent ajouter `tools/` à `sys.path` eux-mêmes.
 - Bitmaps Flash = alpha prémultiplié : comparer avec une tolérance de 1 (fait par `build_catalog.py`).
-- Le navigateur garde `catalog.js` en cache : tester avec `tools/serve.py`.
+- Le navigateur garde `catalog.js` et `catalog/` en cache : tester avec `tools/serve.py`.
+- Catalogue découpé (`tools/catalog_files.py`) : `catalog.js` (jeux) et `catalog/<jeu>.js` (fiches) ; le lire en entier avec
+  `catalog_files.read(racine)`, jamais le remettre en un seul fichier (limite de taille de GitHub).
 - Lancer Python sans `-I` quand Pillow est dans les paquets utilisateur : `rebuild.py` utilise `-E -P`.
 - Ne jamais rien ajouter ni modifier dans une ressource : une planche se découpe (`sheets` de games.json, pixels
   d'origine seulement), on ne retouche pas ses pixels. Les repères de travail de Motion Twin seuls sur du transparent

@@ -1,9 +1,8 @@
 // Assemblage : barre latérale (jeux, types, collections), barre d'outils, grille et détail.
-(() => {
+MT.load(() => {
   const $ = (id) => document.getElementById(id);
   const el = MT.el;
   const s = MT.state;
-  MT.catalog = window.MT_CATALOG;
   MT.prepare();
   let results = [];
   let current = -1;
@@ -196,4 +195,4 @@
   }
   window.addEventListener('hashchange', fromHash);
   fromHash();
-})();
+});

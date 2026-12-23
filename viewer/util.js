@@ -75,12 +75,12 @@ MT.copy = async (text, message) => {
   }
 };
 
-MT.toast = (message) => {
+MT.toast = (message, delay = 1600) => {
   const node = document.getElementById('toast');
   node.textContent = message;
   node.hidden = false;
   clearTimeout(MT.toast.timer);
-  MT.toast.timer = setTimeout(() => { node.hidden = true; }, 1600);
+  MT.toast.timer = setTimeout(() => { node.hidden = true; }, delay);
 };
 
 MT.loadImage = (src) => new Promise((resolve, reject) => {
