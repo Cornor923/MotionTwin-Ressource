@@ -2252,6 +2252,40 @@
       "collections": {}
     },
     {
+      "id": "teacherstory_site",
+      "name": "Teacher Story (site)",
+      "year": 2013,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/teacherstory",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Teacher Story : bande-annonce anglaise du jeu, absente de l'archive.",
+      "notes": [
+        "Complète le dossier Teacher Story de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Trois dessins de joueurs signés et une vignette d'auteur inconnu montrés dans la bande-annonce n'ont pas de fiche."
+      ],
+      "exclude": [
+        "data.teacher-story.com/swf/TeaserEN.swf#bitmap569",
+        "data.teacher-story.com/swf/TeaserEN.swf#shape570",
+        "data.teacher-story.com/swf/TeaserEN.swf#bitmap571",
+        "data.teacher-story.com/swf/TeaserEN.swf#bitmap572",
+        "data.teacher-story.com/swf/TeaserEN.swf#shape573",
+        "data.teacher-story.com/swf/TeaserEN.swf#574",
+        "data.teacher-story.com/swf/TeaserEN.swf#591",
+        "data.teacher-story.com/swf/TeaserEN.swf#703",
+        "data.teacher-story.com/swf/TeaserEN.swf#bitmap33",
+        "data.teacher-story.com/swf/TeaserEN.swf#shape34",
+        "data.teacher-story.com/swf/TeaserEN.swf#35",
+        "data.teacher-story.com/swf/TeaserEN.swf#36",
+        "data.teacher-story.com/swf/TeaserEN.swf#52"
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
       "id": "majority",
       "name": "Majority",
       "year": 2010,

@@ -1,0 +1,20 @@
+{
+ "depots": {
+  "extra": {
+   "projet": "eternaltwin/teacher-story/teacher-story-extra",
+   "commit": "9c35034a5bf4c6ac5cd26ed0ce1bfd29b1938944"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du serveur de Teacher Story."
+ },
+ "fichiers": {
+  "data.teacher-story.com/swf/TeaserEN.swf": {
+   "depot": "extra",
+   "source": "swf-original/TeaserEN.swf",
+   "blob": "619be91a8ae10204ff0eddd1c27c952363f1b99f",
+   "preuve": "capture",
+   "url": "http://data.teacher-story.com/swf/TeaserEN.swf?v="
+  }
+ }
+}
