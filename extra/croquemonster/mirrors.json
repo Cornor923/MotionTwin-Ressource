@@ -1,0 +1,56 @@
+{
+ "depots": {
+  "jeu": {
+   "projet": "eternaltwin/croquemonster",
+   "commit": "5608c047baf3cb162b38e246df7303ef1ca6d3ab"
+  }
+ },
+ "preuves": {
+  "empreinte": "Empreinte identique à celle qu'archive.org a relevée à cette adresse (capture de décembre 2010), alors qu'archive.org n'a pas de copie à servir (HTTP 404).",
+  "swf": "Empreinte identique à celle qu'archive.org a relevée en mars 2021 à cette adresse."
+ },
+ "fichiers": {
+  "croquemonster.com/gfx/news/monkey.jpg": {
+   "depot": "jeu",
+   "source": "mobile/assets/dailymonster/monkey.jpg",
+   "blob": "588350c34d689abab60d4d609478504084e601ab",
+   "preuve": "empreinte",
+   "url": "http://www.croquemonster.com/gfx/news/monkey.jpg"
+  },
+  "croquemonster.com/gfx/news/toutouyoutou.jpg": {
+   "depot": "jeu",
+   "source": "mobile/assets/dailymonster/toutouyoutou.jpg",
+   "blob": "9b08dccdc14b68e1ffc3cc263da7a1c922992c58",
+   "preuve": "empreinte",
+   "url": "http://www.croquemonster.com/gfx/news/toutouyoutou.jpg"
+  },
+  "croquemonster.com/gfx/forum/bgmodez.png": {
+   "depot": "jeu",
+   "source": "mobile/assets/forum/bgmodez.png",
+   "blob": "1a1a84f118017e18af3cfc760401f48538164006",
+   "preuve": "empreinte",
+   "url": "http://www.croquemonster.com/gfx/forum/bgmodez.png"
+  },
+  "croquemonster.com/gfx/rewards/reward_mbl.gif": {
+   "depot": "jeu",
+   "source": "mobile/assets/mbl/reward_mbl.gif",
+   "blob": "dae8ff557e9520f7506b5305710e52ba013f1c22",
+   "preuve": "empreinte",
+   "url": "http://www.croquemonster.com/gfx/rewards/reward_mbl.gif"
+  },
+  "croquemonster.com/gfx/tech/icone_mbl.gif": {
+   "depot": "jeu",
+   "source": "mobile/assets/mcl/cartes/tech/icone_mbl.gif",
+   "blob": "dd74d1ba92f72d91af99a515bfc4e99ebfe55342",
+   "preuve": "empreinte",
+   "url": "http://www.croquemonster.com/gfx/tech/icone_mbl.gif"
+  },
+  "data.croquemonster.com/swf/generator@20210322.swf": {
+   "depot": "jeu",
+   "source": "mobile/assets/monster/generateur/generator.swf",
+   "blob": "7729c48c418a5ab9a842c435c11a0a8192db34b9",
+   "preuve": "swf",
+   "url": "http://data.croquemonster.com/swf/generator.swf"
+  }
+ }
+}

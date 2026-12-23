@@ -15,11 +15,6 @@
 "raison": "refus d'archive.org (IncompleteRead(130747 bytes read, 276044 more expected)), à relancer"
 },
 {
-"url": "http://www.croquemonster.com/gfx/forum/bgmodez.png",
-"capture": "20101223224903",
-"raison": "pas de copie sur archive.org (HTTP 404)"
-},
-{
 "url": "http://www.croquemonster.com/gfx/forum/icon_huh.gif",
 "capture": "20101223201020",
 "raison": "pas de copie sur archive.org (HTTP 404)"
@@ -27,26 +22,6 @@
 {
 "url": "http://www.croquemonster.com/gfx/forum/icon_surprised.gif",
 "capture": "20101223201813",
-"raison": "pas de copie sur archive.org (HTTP 404)"
-},
-{
-"url": "http://www.croquemonster.com/gfx/news/monkey.jpg",
-"capture": "20101223203120",
-"raison": "pas de copie sur archive.org (HTTP 404)"
-},
-{
-"url": "http://www.croquemonster.com/gfx/news/toutouyoutou.jpg",
-"capture": "20101223203814",
-"raison": "pas de copie sur archive.org (HTTP 404)"
-},
-{
-"url": "http://www.croquemonster.com/gfx/rewards/reward_mbl.gif",
-"capture": "20101223215549",
-"raison": "pas de copie sur archive.org (HTTP 404)"
-},
-{
-"url": "http://www.croquemonster.com/gfx/tech/icone_mbl.gif",
-"capture": "20101223231819",
 "raison": "pas de copie sur archive.org (HTTP 404)"
 }
 ]

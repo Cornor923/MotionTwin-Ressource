@@ -7,6 +7,15 @@
   "extra": {
    "projet": "eternaltwin/naturalchimie/naturalchimie3-extra",
    "commit": "d38d7f1b8c9976fe3c80c5742c3f0dba094801a1"
+  },
+  "flashpoint": {
+   "nom": "Flashpoint Archive",
+   "page": "https://flashpointarchive.org/view?id=8eff1702-ee2e-49a1-93a6-b85533e1620c",
+   "zip": "https://download.unstable.life/gib-roms/Games/8eff1702-ee2e-49a1-93a6-b85533e1620c-1645426796513.zip"
+  },
+  "arquivo": {
+   "nom": "Arquivo.pt",
+   "captures": "https://arquivo.pt/noFrame/replay/"
   }
  },
  "preuves": {
@@ -15,7 +24,9 @@
   "decor": "Adresse donnée par le code du jeu (Stage.hx : /img/bg/<nom>.jpg, noms de data/map.xml). Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org.",
   "swf": "Neuf des 17 SWF du même lot sont identiques à l'archive de Motion Twin ou aux copies d'archive.org du serveur du jeu ; noms donnés par les fichiers de compilation et le code du jeu.",
   "icone": "Empreinte identique à celle qu'archive.org a relevée en 2014 à cette adresse (le fichier n'y est plus lisible).",
-  "site": "Adresse d'origine inconnue. Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org, aucune ne les contredit."
+  "site": "Adresse d'origine inconnue. Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org, aucune ne les contredit.",
+  "flashpoint": "Copie du site du jeu prise par Flashpoint en février 2022, à cette adresse ; huit autres fichiers de la même copie sont identiques, octet pour octet, à ceux de l'archive Motion Twin, d'archive.org ou du GitLab.",
+  "arquivo": "Capture du site du jeu par Arquivo.pt, l'archive du web portugaise, à cette adresse ; empreinte SHA-1 conforme à son index. Les 333 autres images et SWF du site gardés par Arquivo.pt sont identiques aux nôtres."
  },
  "fichiers": {
   "data.naturalchimie.com/sfx/music/ap1.mp3": {
@@ -710,6 +721,55 @@
    "blob": "6f556d5e9986ff6249f643aa68fd86c12eef9ae9",
    "preuve": "swf",
    "url": "http://data.naturalchimie.com/swf/wheel.swf"
+  },
+  "data.naturalchimie.com/swf/selector.swf": {
+   "depot": "flashpoint",
+   "source": "content/data.naturalchimie.com/swf/selector.swf",
+   "blob": "382a2ccdeb40ecd2637f6c481edd4e29b90ac9ce",
+   "preuve": "flashpoint",
+   "url": "http://data.naturalchimie.com/swf/selector.swf"
+  },
+  "data.naturalchimie.com/swf/welMc.swf": {
+   "depot": "flashpoint",
+   "source": "content/data.naturalchimie.com/swf/welMc.swf",
+   "blob": "1ce65c04aa84f7c048df57d1c217316d03fd2ee1",
+   "preuve": "flashpoint",
+   "url": "http://data.naturalchimie.com/swf/welMc.swf"
+  },
+  "data.naturalchimie.com/img/bg/intro/guildian2.jpg": {
+   "depot": "flashpoint",
+   "source": "content/data.naturalchimie.com/img/bg/intro/guildian2.jpg",
+   "blob": "979e1f349f58292066b9052cc1a086863c33160f",
+   "preuve": "flashpoint",
+   "url": "http://data.naturalchimie.com/img/bg/intro/guildian2.jpg"
+  },
+  "naturalchimie.com/favicon@20240128.ico": {
+   "depot": "arquivo",
+   "source": "20240128160403/http://www.naturalchimie.com/favicon.ico",
+   "blob": "82bbf9c104bfc34ecca12ed6ae851d01e4a96279",
+   "preuve": "arquivo",
+   "url": "http://www.naturalchimie.com/favicon.ico"
+  },
+  "naturalchimie.com/logo.png": {
+   "depot": "arquivo",
+   "source": "20240128160413/http://www.naturalchimie.com/logo.png",
+   "blob": "65849de4df0f1d3861f6fbe6df91759c3141ffe4",
+   "preuve": "arquivo",
+   "url": "http://www.naturalchimie.com/logo.png"
+  },
+  "data.naturalchimie.com/img/icons/4reput.gif": {
+   "depot": "arquivo",
+   "source": "20191003021936/http://data.naturalchimie.com/img/icons/4reput.gif",
+   "blob": "71a57876fa2ed27fc2cdaf1903d28ae27e1e1631",
+   "preuve": "arquivo",
+   "url": "http://data.naturalchimie.com/img/icons/4reput.gif"
+  },
+  "data.naturalchimie.com/img/icons/icon_jz_small.gif": {
+   "depot": "arquivo",
+   "source": "20191003020423/http://data.naturalchimie.com/img/icons/icon_jz_small.gif",
+   "blob": "d8393ae03683b40aa0ef49ee55827fcb490c44c4",
+   "preuve": "arquivo",
+   "url": "http://data.naturalchimie.com/img/icons/icon_jz_small.gif"
   }
  }
 }

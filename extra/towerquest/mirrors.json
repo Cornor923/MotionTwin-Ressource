@@ -1,0 +1,579 @@
+{
+ "depots": {
+  "mirror": {
+   "projet": "eternaltwin/towerquest/mirror",
+   "commit": "f32a0a50d20ace195596b8e9aa98071063bdb437"
+  }
+ },
+ "preuves": {
+  "musique": "Étiquettes ID3 identiques sur les neuf fichiers (album « TowerQuest », artiste « Shakkam »), même encodage (LAME 3.98r, 128 kbit/s, 44,1 kHz) ; les noms sont les thèmes de la carte et des niveaux que portent les deux SWF du jeu (archipel, forest, plain, swamp, jungle, boss). Adresse d'origine inconnue.",
+  "swf": "Code compilé les 17 juin et 1er août 2011, avant l'ouverture du jeu : crédit « CARPE LUDEM » affiché au chargement, sources nommées comme les fichiers (worldMap, tdMap), appels au serveur du jeu (flashCom.php, jeu.php). Même lot que l'icône du site, identique à la copie d'archive.org. Aucune trace de modification. Adresse d'origine inconnue.",
+  "images": "Origine probable, pas prouvée image par image : le dépôt les donne « telles que téléchargées du site original » ; plus de la moitié portent la signature Adobe ImageReady d'un export de graphiste, les personnages sont ceux dessinés dans worldMap.swf, et l'icône du site rangée avec elles est identique à celle d'archive.org."
+ },
+ "fichiers": {
+  "copie-du-site/mp3/archipel.mp3": {
+   "depot": "mirror",
+   "source": "mp3/archipel.mp3",
+   "blob": "b9ade2ac59a9687356f5117715e5563c889a90b0",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/boss.mp3": {
+   "depot": "mirror",
+   "source": "mp3/boss.mp3",
+   "blob": "bb1a6a26d4949fc505cdc384a69a5e78d21db20b",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/forest.mp3": {
+   "depot": "mirror",
+   "source": "mp3/forest.mp3",
+   "blob": "43d73421e6b7918b76c98cd77d8dea7d71c89fa4",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/island.mp3": {
+   "depot": "mirror",
+   "source": "mp3/island.mp3",
+   "blob": "7e4a25086c65492af5f462bddca9cd152b136cd1",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/jungle.mp3": {
+   "depot": "mirror",
+   "source": "mp3/jungle.mp3",
+   "blob": "7556765dac436a53e0f9c574f682f7785ca31768",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/main.mp3": {
+   "depot": "mirror",
+   "source": "mp3/main.mp3",
+   "blob": "f0809489407d658b1141688b57009e3fedbef76f",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/moutain.mp3": {
+   "depot": "mirror",
+   "source": "mp3/moutain.mp3",
+   "blob": "575c0ee17e4f2ffbcf114b6300afd25d8eea500e",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/plain.mp3": {
+   "depot": "mirror",
+   "source": "mp3/plain.mp3",
+   "blob": "dbe4a7abb08b4ece7853e7521837bbc793cd2806",
+   "preuve": "musique"
+  },
+  "copie-du-site/mp3/swamp.mp3": {
+   "depot": "mirror",
+   "source": "mp3/swamp.mp3",
+   "blob": "1149d54da66b8c1720f98bb147bdab0350506ada",
+   "preuve": "musique"
+  },
+  "copie-du-site/swf/tdMap.version94.swf": {
+   "depot": "mirror",
+   "source": "swf/tdMap.version94.swf",
+   "blob": "012409a9a8caeabe98ce47092cdff13f4844a4fb",
+   "preuve": "swf"
+  },
+  "copie-du-site/swf/worldMap.v45.swf": {
+   "depot": "mirror",
+   "source": "swf/worldMap.v45.swf",
+   "blob": "d85acdacd010c4407181d9beb2f94e311641200f",
+   "preuve": "swf"
+  },
+  "copie-du-site/img/Blobs/bleu.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Blobs/bleu.png",
+   "blob": "1a2625717f8ef617138ebbe667f9ad2043a7bd17",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Blobs/rouge.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Blobs/rouge.png",
+   "blob": "e54a5f0f242aca6b79f53415a81dc45561751936",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Blobs/violet.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Blobs/violet.png",
+   "blob": "218593eade0bb877d17bc7743d0c29cf06771745",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Agval.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Agval.png",
+   "blob": "acb1dba04da9bee10d1e1031b0397a1aef3c60bf",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Dumbledargent.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Dumbledargent.png",
+   "blob": "353d3ebeabfafccae3ec1b38f638f5b0d618777e",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Felicia.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Felicia.png",
+   "blob": "8bbb0aa2f1dbf070a1fc9420020c1666c285bc87",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Lethale.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Lethale.png",
+   "blob": "a5493e50ef2b07f57e7918208f7a430698f000d2",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Mage Isthral .png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Mage Isthral .png",
+   "blob": "f22fafadd04314958ed573ec5b7720ccf5210949",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Norbre.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Norbre.png",
+   "blob": "2337b191354a6a5b01497b7ede772aa31fbe5a12",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Oux.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Oux.png",
+   "blob": "3387ad3bcf62af9d8eb13210c681cfeea50854d1",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Pairle.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Pairle.png",
+   "blob": "c7421e8d3251d3b5d2759bf7e8635bab2dfeb486",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Chars/Toualite.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Chars/Toualite.png",
+   "blob": "2a2a7a0408bb4e4e4942d3f61495901d4a084e39",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonDown.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonDown.png",
+   "blob": "58cbd22498b659243f2df56f17845f1a80f6451c",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonNext.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonNext.png",
+   "blob": "4846ffc5a9a633a7140ad9abf111319757801ec9",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonPage.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonPage.png",
+   "blob": "9d341dec7297f2860dcebd1facc819747d47265f",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonPageOn.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonPageOn.png",
+   "blob": "ca1087533ff48aba3e470fb56ce4ade9c4088b7f",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonPreview.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonPreview.png",
+   "blob": "3cc5f9082a0147f232c033446cd9145941b5afef",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/bgBoutonUp.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/bgBoutonUp.png",
+   "blob": "74414e7be57b22836ff6d526d14a29b33351970a",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/flecheRetour.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/flecheRetour.png",
+   "blob": "9bf4a3071f07297adba9a3188df0e36e5e0abfb8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/soundOff.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/soundOff.png",
+   "blob": "2dabf872374577dfbc738c6ac1f7aecd25e49c52",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Interface/soundOn.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Interface/soundOn.png",
+   "blob": "0775490c2c6b4f338adb4a178c9de7729fbd3c33",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Boutique.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Boutique.png",
+   "blob": "5ff64d283b8ce9a835cd04a878d115643ac56c2b",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Challenge.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Challenge.png",
+   "blob": "76c7612a169e277330e0a3be37c41450a8213eb8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Clan.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Clan.png",
+   "blob": "963446383d24f4f664028c04233dc50e31bf53cb",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Forum.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Forum.png",
+   "blob": "4b9a1ff048bf1bb51289284f01b7b939df9d6aed",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Grimoire.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Grimoire.png",
+   "blob": "ee1a655027e035d2d0823306da90518bf5f61ab8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/Jouer.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/Jouer.png",
+   "blob": "80585042d912a3a9a0d6a765fb8d35f440ccba84",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Menu/News.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Menu/News.png",
+   "blob": "449679925dea633d74418a8a7bac5211f42a3883",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/ilePerfect1.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/ilePerfect1.png",
+   "blob": "74d7d27c36041a2596c5d17ce866c353fa7fc39b",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/ilePerfect2.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/ilePerfect2.png",
+   "blob": "f2257fadf538aa57aba870205fa1b1251ecb21b5",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/ilePerfect3.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/ilePerfect3.png",
+   "blob": "ffe6092698a40d45bd2c3652cf2c44d23d1a1c4d",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/ilePerfect4.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/ilePerfect4.png",
+   "blob": "e366eb62eb0439b58621b3a64b4bcac98c669b57",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/potionMana.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/potionMana.png",
+   "blob": "29ae5a8b2a97e48796ba74a9f8a1ab60e3a343e7",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/potionManaBig.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/potionManaBig.png",
+   "blob": "a917f0c016b8107812bfdd593a88b023a7e6f91a",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/potionVie.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/potionVie.png",
+   "blob": "c29addfd0c87924ec6438695f2d669df84b82b3a",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/potionVieBig.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/potionVieBig.png",
+   "blob": "72d81fb6d2544deb43acaa44dd67eb845d5f94c7",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/statue1.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/statue1.png",
+   "blob": "f4dc2c2f4ad8a999c9767a57e445a999c3e60a4d",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/statue2.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/statue2.png",
+   "blob": "a7429bfdf800c6110365d2b58e9094f5b9715009",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/statue3.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/statue3.png",
+   "blob": "59ce4ece6a125b043fa36369db70497a25b81162",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/survival1.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/survival1.png",
+   "blob": "de2857da4c5d9038ab4b48ef91f942e14f33b40a",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/survival2.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/survival2.png",
+   "blob": "e93710f76695e3d91e8d0bcbab5198b54bddf1aa",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/survival3.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/survival3.png",
+   "blob": "9bbf745e59c4004245828cf0db106fde63a8d560",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/tilePerfect1.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/tilePerfect1.png",
+   "blob": "dfd3d8227628a2d21c2bcca0977cc3b88957fa30",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/tilePerfect2.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/tilePerfect2.png",
+   "blob": "df923a644f43ad79aaba6859dffa23924b858295",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/tilePerfect3.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/tilePerfect3.png",
+   "blob": "30c93548401c0088658a5174f9cb24169a4856f4",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Rewards/tower1.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Rewards/tower1.png",
+   "blob": "fe35e1ba631af5940eea71eb10a9a98c82c4c269",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/coeur.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/coeur.png",
+   "blob": "4e33b68e8e94157ec47c772d94c9626951e00da3",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/degats.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/degats.png",
+   "blob": "5eca051c05936d6cb4d51f49b70c074a7065ed9f",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/degatsMagiques.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/degatsMagiques.png",
+   "blob": "a2257ee4f61f3003032bf97b5bd557de83282698",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/gainMana.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/gainMana.png",
+   "blob": "27b82ecf5c4e4c73e636deebe7cfbc72c7ae9abe",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/manaCost.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/manaCost.png",
+   "blob": "2a4e59df6629c72bec4a95177c07e4d5b320696d",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/niveauMonstre.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/niveauMonstre.png",
+   "blob": "338c6d2502321ab2856bee204470653b4c8065d9",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/portee.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/portee.png",
+   "blob": "4a29c2411b10f3226eeb0ac66eadd7e58dc74d32",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/resMagique.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/resMagique.png",
+   "blob": "f2c6291dc4be2cb158dc1a1a4c4ed7596def47a0",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/resPhysique.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/resPhysique.png",
+   "blob": "4baa86f033d6e5b0a245bc7ec79dcc5ebfc4dcc3",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/vitesse.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/vitesse.png",
+   "blob": "80a85a71b74d468fdc72b928452c8788ec183ff3",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Stats/vitesseDegats.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Stats/vitesseDegats.png",
+   "blob": "e359b8fadcc02db9a92fef306871ee62be5b38e8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/balisto.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/balisto.png",
+   "blob": "4767321b47c826763af1e9767005a7d27c9199b0",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/bertha.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/bertha.png",
+   "blob": "ab4442d82cb727f1a4d3c84c7a2c12b436ade3eb",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/frisketh.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/frisketh.png",
+   "blob": "6363938e366ddb22e86ac806c48a70ca000bee49",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/gonzhales.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/gonzhales.png",
+   "blob": "da59d3b17250a84f16a33815a81023aeec01d797",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/hadoken.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/hadoken.png",
+   "blob": "b762bc0b950838681eb23bee0e9208d88973f710",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/occulus.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/occulus.png",
+   "blob": "ba92a60ea82a1fb843e7f6df47c47d4cbb669a0e",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/onzherock.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/onzherock.png",
+   "blob": "2356d6c617b5c584c36ecd4804b90bc64290f791",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/raidboule.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/raidboule.png",
+   "blob": "2bdd141a5d0495e9a93e729a31beba34778d087d",
+   "preuve": "images"
+  },
+  "copie-du-site/img/Towers/mini/sulfath.png": {
+   "depot": "mirror",
+   "source": "twinpedia/Towers/mini/sulfath.png",
+   "blob": "990376ae246a4e856bf747a3fcf189ebb56f2b7b",
+   "preuve": "images"
+  },
+  "copie-du-site/img/bateau.png": {
+   "depot": "mirror",
+   "source": "twinpedia/bateau.png",
+   "blob": "3a1be3c8c583aabd91c5fdc7360c1be6b0ee25b8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/cadenasSlot.png": {
+   "depot": "mirror",
+   "source": "twinpedia/cadenasSlot.png",
+   "blob": "8a838c832e6468c8ce46a8053d694b843c913e01",
+   "preuve": "images"
+  },
+  "copie-du-site/img/etape.png": {
+   "depot": "mirror",
+   "source": "twinpedia/etape.png",
+   "blob": "47e6680a11ad89ce7323d12c434ac5d87f96847e",
+   "preuve": "images"
+  },
+  "copie-du-site/img/felicia.png": {
+   "depot": "mirror",
+   "source": "twinpedia/felicia.png",
+   "blob": "d5cdb08b3328486742c0ac4a9e6bd85ea087a331",
+   "preuve": "images"
+  },
+  "copie-du-site/img/feliciaMini.png": {
+   "depot": "mirror",
+   "source": "twinpedia/feliciaMini.png",
+   "blob": "2017ca3ba161fac4d899f001c4408cc42dee1d01",
+   "preuve": "images"
+  },
+  "copie-du-site/img/iconGold.png": {
+   "depot": "mirror",
+   "source": "twinpedia/iconGold.png",
+   "blob": "e9053faa2e2261663e294cb1352cb2c745f1eefc",
+   "preuve": "images"
+  },
+  "copie-du-site/img/iconGoldMini.png": {
+   "depot": "mirror",
+   "source": "twinpedia/iconGoldMini.png",
+   "blob": "e9053faa2e2261663e294cb1352cb2c745f1eefc",
+   "preuve": "images"
+  },
+  "copie-du-site/img/iconSouk.png": {
+   "depot": "mirror",
+   "source": "twinpedia/iconSouk.png",
+   "blob": "8195b472cb3376a9bb659137d74b9c350895f2f6",
+   "preuve": "images"
+  },
+  "copie-du-site/img/iconTiles.png": {
+   "depot": "mirror",
+   "source": "twinpedia/iconTiles.png",
+   "blob": "d6641f401b63d4ebfb91a261a6f51fb1d19c10c8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/iconTours.png": {
+   "depot": "mirror",
+   "source": "twinpedia/iconTours.png",
+   "blob": "da82dc92522d985c05ed61b647ee4dd0232e2a7f",
+   "preuve": "images"
+  },
+  "copie-du-site/img/port.png": {
+   "depot": "mirror",
+   "source": "twinpedia/port.png",
+   "blob": "fbdd1c9ce0b7758e1b6582dea5d55ba7e623e5b8",
+   "preuve": "images"
+  },
+  "copie-du-site/img/quest.png": {
+   "depot": "mirror",
+   "source": "twinpedia/quest.png",
+   "blob": "0c75881aef2e464a34a4629ea801f826a9f74e7c",
+   "preuve": "images"
+  },
+  "copie-du-site/img/rank.png": {
+   "depot": "mirror",
+   "source": "twinpedia/rank.png",
+   "blob": "47e4bdeb4e67256e111dd7951fe08533f610a3c1",
+   "preuve": "images"
+  },
+  "copie-du-site/img/sacADos.png": {
+   "depot": "mirror",
+   "source": "twinpedia/sacADos.png",
+   "blob": "b27c56ed2e2550d2a7217b1087adb12f9b532c16",
+   "preuve": "images"
+  },
+  "copie-du-site/img/socle.png": {
+   "depot": "mirror",
+   "source": "twinpedia/socle.png",
+   "blob": "90d7b93c6658d7b679142d87197d0188cef8cfc1",
+   "preuve": "images"
+  },
+  "copie-du-site/img/videSlot.png": {
+   "depot": "mirror",
+   "source": "twinpedia/videSlot.png",
+   "blob": "0346e4c476e1acd7f061eed7c833b5ab67943ed4",
+   "preuve": "images"
+  },
+  "copie-du-site/img/vieOff.png": {
+   "depot": "mirror",
+   "source": "twinpedia/vieOff.png",
+   "blob": "f215b403a0bb2e83f7faf15b2d2b36fa7aa8022a",
+   "preuve": "images"
+  }
+ }
+}

@@ -1,0 +1,666 @@
+{
+ "depots": {
+  "extra": {
+   "projet": "eternaltwin/popotamo/popotamo-extra",
+   "commit": "6687f5596fcfaccc888015d76675e4e0cd21e60c"
+  }
+ },
+ "preuves": {
+  "lettres": "Adresse chargée par le script officiel du jeu (/js/popotamo.js, capture archive.org du 8 février 2011 : « /gfx/game/letters/<lettre>.gif », « -fix.gif » et « -active.gif », de a à z). Cinq lettres de la série (g-active, l, r, s-active, t) sont identiques aux captures d'archive.org à ces adresses, aucune capture ne contredit les autres.",
+  "empreinte": "Empreinte identique à celle qu'archive.org a relevée pour cette image à cette adresse, sur le site du jeu.",
+  "site": "Adresse d'origine inconnue : aucune capture de ce nom sur archive.org. 224 des 242 images du même dossier du dépôt (lettres mises à part) sont identiques à nos copies d'archive.org.",
+  "page": "Adresse d'origine inconnue : aucune capture de ce nom sur archive.org. Image gardée avec des pages enregistrées depuis le site du jeu, qui l'affichent ; les autres images de ces pages se retrouvent dans nos copies d'archive.org ou dans les relevés d'archive.org."
+ },
+ "fichiers": {
+  "popotamo.com/gfx/game/letters/a.gif": {
+   "depot": "extra",
+   "source": "images/letters/a.gif",
+   "blob": "0f2107880c3564a4d73560e588b3dbe029e27b76",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/a.gif"
+  },
+  "popotamo.com/gfx/game/letters/a-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/a-fix.gif",
+   "blob": "bea0774a51e097db80fb3035af0fc3402d6ddb5a",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/a-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/a-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/a-active.gif",
+   "blob": "97b3da166a4b0e60c72551fb472826734713dcff",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/a-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/b.gif": {
+   "depot": "extra",
+   "source": "images/letters/b.gif",
+   "blob": "d34c61267b3933f43f8e73c916a348099cc1a4d8",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/b.gif"
+  },
+  "popotamo.com/gfx/game/letters/b-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/b-fix.gif",
+   "blob": "581627339d46a5662ff222d6c7fe7df9cca87b51",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/b-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/b-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/b-active.gif",
+   "blob": "5c951b4404203afc3c5ab7066a39d5d02716bb18",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/b-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/c.gif": {
+   "depot": "extra",
+   "source": "images/letters/c.gif",
+   "blob": "0a75b958529f37b9ce09a7c4f88a65e480989c40",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/c.gif"
+  },
+  "popotamo.com/gfx/game/letters/c-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/c-fix.gif",
+   "blob": "4476c17851bb8824f72be117ab1fec60012709a1",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/c-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/c-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/c-active.gif",
+   "blob": "9ed4d7721c4d07ed1b3277d956ad8a6df978f0b9",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/c-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/d.gif": {
+   "depot": "extra",
+   "source": "images/letters/d.gif",
+   "blob": "0df9fb9580ec1f8ffe47dca9ba153998c4a12358",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/d.gif"
+  },
+  "popotamo.com/gfx/game/letters/d-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/d-fix.gif",
+   "blob": "73e30772f0f74a714df1bb16222586760f8fe521",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/d-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/d-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/d-active.gif",
+   "blob": "9d94feddaa9f0527f2fed1162a0dd97a056ff7b8",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/d-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/e.gif": {
+   "depot": "extra",
+   "source": "images/letters/e.gif",
+   "blob": "cab45f28902ff2ac01e7eddcccf751edbbef2671",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/e.gif"
+  },
+  "popotamo.com/gfx/game/letters/e-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/e-fix.gif",
+   "blob": "d936ac0d75f8d8c76e4d9ac22a642dc4ca187326",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/e-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/e-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/e-active.gif",
+   "blob": "6f66ba143b5068c2b8b5712e382e00d0a1027e61",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/e-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/f.gif": {
+   "depot": "extra",
+   "source": "images/letters/f.gif",
+   "blob": "51a5af832d4deb20b3f4dc40a5e7ea531caf6db2",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/f.gif"
+  },
+  "popotamo.com/gfx/game/letters/f-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/f-fix.gif",
+   "blob": "b9763617978b72d7f1992310cf646139e80767b1",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/f-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/f-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/f-active.gif",
+   "blob": "54de652979822fd58221f82e03b8f727511a483e",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/f-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/g.gif": {
+   "depot": "extra",
+   "source": "images/letters/g.gif",
+   "blob": "20ef3e686f646adc0bef6193a62568ed5bbf0be6",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/g.gif"
+  },
+  "popotamo.com/gfx/game/letters/g-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/g-fix.gif",
+   "blob": "5781b6ca30c967aef81a517862131973c0efb47d",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/g-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/g-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/g-active.gif",
+   "blob": "26916ea4678b3518092915d9919f3e8b19e07221",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/g-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/h.gif": {
+   "depot": "extra",
+   "source": "images/letters/h.gif",
+   "blob": "5a5997b1c9f77240583e45a847675007a626cb40",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/h.gif"
+  },
+  "popotamo.com/gfx/game/letters/h-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/h-fix.gif",
+   "blob": "60390e775a946c9fa16eb0dbf27b9782631227ee",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/h-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/h-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/h-active.gif",
+   "blob": "15f2bb6c602640c5bf269ca7663618c6457d8f2b",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/h-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/i.gif": {
+   "depot": "extra",
+   "source": "images/letters/i.gif",
+   "blob": "57bed856e8032469adb14e826cea6d564210a931",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/i.gif"
+  },
+  "popotamo.com/gfx/game/letters/i-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/i-fix.gif",
+   "blob": "2c5fbb9acfa225dd2f65587152de130c8866770d",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/i-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/i-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/i-active.gif",
+   "blob": "1520cd66da86d4ceb2b63a101fd958af36e48ba0",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/i-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/j.gif": {
+   "depot": "extra",
+   "source": "images/letters/j.gif",
+   "blob": "f2e29b592869a96cf860a2f47e72bd0a9215d0c0",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/j.gif"
+  },
+  "popotamo.com/gfx/game/letters/j-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/j-fix.gif",
+   "blob": "cec564c02e5c537389093f83352a839f2c7ca17e",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/j-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/j-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/j-active.gif",
+   "blob": "a94379f1a7cdf7b75646d78970ae5491e651e291",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/j-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/k.gif": {
+   "depot": "extra",
+   "source": "images/letters/k.gif",
+   "blob": "3d14e754ef49d5e081ea5fba0e02cd379f0e68f6",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/k.gif"
+  },
+  "popotamo.com/gfx/game/letters/k-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/k-fix.gif",
+   "blob": "6030d645625e92b5e0f2cc7f13313d3d09874d97",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/k-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/k-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/k-active.gif",
+   "blob": "e37263525f6bf3955807047fba8d4fd0e1b5d0ea",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/k-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/l.gif": {
+   "depot": "extra",
+   "source": "images/letters/l.gif",
+   "blob": "7b6faaeecb148de7512fc33f545cad08fb82d9a0",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/l.gif"
+  },
+  "popotamo.com/gfx/game/letters/l-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/l-fix.gif",
+   "blob": "8f896cd33bc476423e2ab25aa8830f7a8537f7b7",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/l-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/l-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/l-active.gif",
+   "blob": "fa2af04c5fa21df105b9ae59d290ab7c697c9c0d",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/l-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/m.gif": {
+   "depot": "extra",
+   "source": "images/letters/m.gif",
+   "blob": "87bce1a249438f00fdd3104a4689359b23dd990f",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/m.gif"
+  },
+  "popotamo.com/gfx/game/letters/m-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/m-fix.gif",
+   "blob": "b5b4e8d6ab133c968488365eaf57117726021f6d",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/m-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/m-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/m-active.gif",
+   "blob": "b60afd9fa7703bd89dd5d10fba51a225924035ec",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/m-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/n.gif": {
+   "depot": "extra",
+   "source": "images/letters/n.gif",
+   "blob": "12880c2df40a5ec51a531dd111100d3c31b175b3",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/n.gif"
+  },
+  "popotamo.com/gfx/game/letters/n-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/n-fix.gif",
+   "blob": "43214b95498a6db25005854604c25abfabad72b3",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/n-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/n-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/n-active.gif",
+   "blob": "e87785742fd5c87b04938b1ff8d6a1509dfbaa75",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/n-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/o.gif": {
+   "depot": "extra",
+   "source": "images/letters/o.gif",
+   "blob": "b76eba6ae1c6e77cab161228df3a2816ba36117d",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/o.gif"
+  },
+  "popotamo.com/gfx/game/letters/o-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/o-fix.gif",
+   "blob": "172ced97644f295eafbd9791c7001eaaf3954052",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/o-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/o-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/o-active.gif",
+   "blob": "ada52005959363832c0dfdab7c8aa80938a4c82a",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/o-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/p.gif": {
+   "depot": "extra",
+   "source": "images/letters/p.gif",
+   "blob": "dfd2aa39abc87daf4b26ddc960bdf1d429a2e66b",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/p.gif"
+  },
+  "popotamo.com/gfx/game/letters/p-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/p-fix.gif",
+   "blob": "cb403892e80521dfe295a4d2c6f66446a36908c7",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/p-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/p-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/p-active.gif",
+   "blob": "d679b474a86cd5525091576e271148b44105be0b",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/p-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/q.gif": {
+   "depot": "extra",
+   "source": "images/letters/q.gif",
+   "blob": "0b35f0e498725cbfa6a1cbd77330f6a2564f5764",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/q.gif"
+  },
+  "popotamo.com/gfx/game/letters/q-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/q-fix.gif",
+   "blob": "8f658488fa4875866f89cfde2a60a0516b8cb1c8",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/q-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/q-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/q-active.gif",
+   "blob": "98b94ae687c034be51e906c37f42d92e07b135af",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/q-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/r-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/r-fix.gif",
+   "blob": "e35f94b3eaac11fa29822b7f422ec5ada6e79703",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/r-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/r-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/r-active.gif",
+   "blob": "6ee42896b2c0bb24c525c8e64ab97efd07e7733f",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/r-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/s.gif": {
+   "depot": "extra",
+   "source": "images/letters/s.gif",
+   "blob": "d1535803c08a7fbe3fd111265e0f50031d8676a4",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/s.gif"
+  },
+  "popotamo.com/gfx/game/letters/s-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/s-fix.gif",
+   "blob": "055a401394600a436aef6b5bc6f98b12903f7d1a",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/s-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/s-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/s-active.gif",
+   "blob": "77732d1a89d0768bbf578fd6f703d4dc683cb8d3",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/s-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/t.gif": {
+   "depot": "extra",
+   "source": "images/letters/t.gif",
+   "blob": "e9f8201ba3dc7c104a986ba0e05117c252eae0c2",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/t.gif"
+  },
+  "popotamo.com/gfx/game/letters/t-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/t-fix.gif",
+   "blob": "db1fd1eca8ab519e2cb128d8d591f2284dcda5af",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/t-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/t-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/t-active.gif",
+   "blob": "d3e7c7d753de3200c2fb31bed0accf84563ff39a",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/t-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/u.gif": {
+   "depot": "extra",
+   "source": "images/letters/u.gif",
+   "blob": "05a57ab938b6eda2e7f537a490baafece0d91516",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/u.gif"
+  },
+  "popotamo.com/gfx/game/letters/u-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/u-fix.gif",
+   "blob": "1a8ffc769991f5470f51a435c289f92333713981",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/u-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/u-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/u-active.gif",
+   "blob": "263706b9a9c496a5e4c05a71025c74bbde068c9e",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/u-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/v.gif": {
+   "depot": "extra",
+   "source": "images/letters/v.gif",
+   "blob": "f60a6df2bdc096817ae00a08b7ad147435a35110",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/v.gif"
+  },
+  "popotamo.com/gfx/game/letters/v-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/v-fix.gif",
+   "blob": "6bbe2afd4e57b3630fc774cbfa8807b34fd8bda3",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/v-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/v-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/v-active.gif",
+   "blob": "f0e7503d20c282dab949dc5a5514e88836b81538",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/v-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/w.gif": {
+   "depot": "extra",
+   "source": "images/letters/w.gif",
+   "blob": "e480b32cffbc6e923481cfd93a8945c846a7b8e4",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/w.gif"
+  },
+  "popotamo.com/gfx/game/letters/w-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/w-fix.gif",
+   "blob": "4ce8247d606576f1ece562cacca62296d8addca1",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/w-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/w-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/w-active.gif",
+   "blob": "c3693f37743d7f493f8ed11846a9f7aa069b5fa2",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/w-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/x.gif": {
+   "depot": "extra",
+   "source": "images/letters/x.gif",
+   "blob": "b1c369d0bd5e17195ec3628e77e621c10eb6ca31",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/x.gif"
+  },
+  "popotamo.com/gfx/game/letters/x-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/x-fix.gif",
+   "blob": "213904de3db482d2117d8603b415f13ba01fbcb4",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/x-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/x-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/x-active.gif",
+   "blob": "653c4576a4096fb30e7fd4d1ab1721b37e74cd33",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/x-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/y.gif": {
+   "depot": "extra",
+   "source": "images/letters/y.gif",
+   "blob": "dfc85d6848533cf69af98c7e6cb8e3b70b604d75",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/y.gif"
+  },
+  "popotamo.com/gfx/game/letters/y-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/y-fix.gif",
+   "blob": "47f22099f4e12150c93a0532c20b50a189c3f1cc",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/y-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/y-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/y-active.gif",
+   "blob": "ed82fa9d7cf64d7c53535bca8b17e17634719aa4",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/y-active.gif"
+  },
+  "popotamo.com/gfx/game/letters/z.gif": {
+   "depot": "extra",
+   "source": "images/letters/z.gif",
+   "blob": "f15bd2d2c7c9ecca0229b8ba09691d05446263b0",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/z.gif"
+  },
+  "popotamo.com/gfx/game/letters/z-fix.gif": {
+   "depot": "extra",
+   "source": "images/letters/z-fix.gif",
+   "blob": "be17d1446c4dfcf89e568aba2a1763821c9c7647",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/z-fix.gif"
+  },
+  "popotamo.com/gfx/game/letters/z-active.gif": {
+   "depot": "extra",
+   "source": "images/letters/z-active.gif",
+   "blob": "809236a535437ad0bc02e822deb065320da412c9",
+   "preuve": "lettres",
+   "url": "http://www.popotamo.com/gfx/game/letters/z-active.gif"
+  },
+  "popotamo.com/gfx/forum/thememodestar.gif": {
+   "depot": "extra",
+   "source": "images/forum/thememodestar.gif",
+   "blob": "9f8338bc4b4bd5604d9b92f8efbad7c5ff688635",
+   "preuve": "empreinte",
+   "url": "http://www.popotamo.com/gfx/forum/thememodestar.gif"
+  },
+  "popotamo.com/gfx/rewards/heartwin.png": {
+   "depot": "extra",
+   "source": "pages/forum/forum_thread_fichiers/heartwin.png",
+   "blob": "18933a92647d61c5c0662345487358e12036a6cc",
+   "preuve": "empreinte",
+   "url": "http://www.popotamo.com/gfx/rewards/heartwin.png"
+  },
+  "popotamo.com/gfx/rewards/popochante.png": {
+   "depot": "extra",
+   "source": "pages/forum/forum_thread_fichiers/popochante.png",
+   "blob": "71b795aff0b9f2d89a2438cbc612a46a81a381bb",
+   "preuve": "empreinte",
+   "url": "http://www.popotamo.com/gfx/rewards/popochante.png"
+  },
+  "copie-du-site/images/bg_elements/grass.gif": {
+   "depot": "extra",
+   "source": "images/bg_elements/grass.gif",
+   "blob": "888781d2a18bd29a69bdac40f4383a2a8ad736f8",
+   "preuve": "site"
+  },
+  "copie-du-site/images/bg_elements/user_sheet/mailoff.gif": {
+   "depot": "extra",
+   "source": "images/bg_elements/user_sheet/mailoff.gif",
+   "blob": "96caec64f4a489982c512d509e52f55a772bd8e9",
+   "preuve": "site"
+  },
+  "copie-du-site/images/bg_elements/user_sheet/mailon.gif": {
+   "depot": "extra",
+   "source": "images/bg_elements/user_sheet/mailon.gif",
+   "blob": "e0aff0dd430494db8ed108922d74782cce8d918b",
+   "preuve": "site"
+  },
+  "copie-du-site/images/forum/new.gif": {
+   "depot": "extra",
+   "source": "images/forum/new.gif",
+   "blob": "0d2baf1f9d10c1937e7abdb70b76d501789a84f1",
+   "preuve": "site"
+  },
+  "copie-du-site/images/game/alertoff2.gif": {
+   "depot": "extra",
+   "source": "images/game/alertoff2.gif",
+   "blob": "fe0783b9009a9cd651a1adde873cdbd667ed5add",
+   "preuve": "site"
+  },
+  "copie-du-site/images/game/alerton.gif": {
+   "depot": "extra",
+   "source": "images/game/alerton.gif",
+   "blob": "6dd68cd6e405e60a0c2e62693a0acd5a50ed7885",
+   "preuve": "site"
+  },
+  "copie-du-site/images/game/posit.gif": {
+   "depot": "extra",
+   "source": "images/game/posit.gif",
+   "blob": "89581901e408615abbbfbba8f5a0f05cf53c6b75",
+   "preuve": "site"
+  },
+  "copie-du-site/images/game/time.gif": {
+   "depot": "extra",
+   "source": "images/game/time.gif",
+   "blob": "375ca2537bfe5572e5d60f8087e38d75ce290ea7",
+   "preuve": "site"
+  },
+  "copie-du-site/images/game/uactions.gif": {
+   "depot": "extra",
+   "source": "images/game/uactions.gif",
+   "blob": "766c2e4a17bf2ddfbbc895a772ec00eb8cc39012",
+   "preuve": "site"
+  },
+  "copie-du-site/images/mail/archive.gif": {
+   "depot": "extra",
+   "source": "images/mail/archive.gif",
+   "blob": "045319caf690e7a5a1bf9876cf50182492b80358",
+   "preuve": "site"
+  },
+  "copie-du-site/images/mail/contacts.gif": {
+   "depot": "extra",
+   "source": "images/mail/contacts.gif",
+   "blob": "7d51b17d76f989d85ef6c862266ae02c6bd5fcac",
+   "preuve": "site"
+  },
+  "copie-du-site/images/mail/deletemail.gif": {
+   "depot": "extra",
+   "source": "images/mail/deletemail.gif",
+   "blob": "6b7d41136caaff415373af665dcc90d7b38cb82b",
+   "preuve": "site"
+  },
+  "copie-du-site/pages/friendlynormalhelp.gif": {
+   "depot": "extra",
+   "source": "game-rules/Popotamo - Aide_fichiers/friendlynormalhelp.gif",
+   "blob": "38e74be852d993a476fc3c579ac3754db321bbe2",
+   "preuve": "page"
+  },
+  "copie-du-site/pages/invite.gif": {
+   "depot": "extra",
+   "source": "pages/account/avatar_fichiers/invite.gif",
+   "blob": "979293d82767130df069eafd9d73d6d05ac91e67",
+   "preuve": "page"
+  },
+  "copie-du-site/pages/alertoff.gif": {
+   "depot": "extra",
+   "source": "pages/game/launch_fichiers/alertoff.gif",
+   "blob": "7f1f7c05a96fa3f6c476dfc3b1926530521c3334",
+   "preuve": "page"
+  }
+ }
+}

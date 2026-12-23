@@ -1,0 +1,20 @@
+{
+ "depots": {
+  "kadokadeo": {
+   "projet": "eternaltwin/kadokadeo/mirror",
+   "commit": "50cb0746bf09b9d2506362b0b7f1a77c22794c3e"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte SHA-1 identique à la capture d'archive.org du chargeur à cette adresse (10 juillet 2021)."
+ },
+ "fichiers": {
+  "arkadeo.com/swf/loader@20210710.swf": {
+   "depot": "kadokadeo",
+   "source": "arkadeo/swf/loader (version 165).swf",
+   "blob": "b3bd0166fe83b9e4520d30badda63c0fd9665dca",
+   "preuve": "capture",
+   "url": "http://data.arkadeo.com/swf/loader.swf?v=156"
+  }
+ }
+}

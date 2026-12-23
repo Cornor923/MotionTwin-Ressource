@@ -1,0 +1,3425 @@
+{
+ "depots": {
+  "extra": {
+   "projet": "eternaltwin/dinorpg/dinorpg-extra",
+   "commit": "afba753a3c29c746a852fb9c6c68e08333fa7cc5"
+  }
+ },
+ "preuves": {
+  "capture": "Contenu identique (empreinte SHA-1) à une capture d'archive.org du serveur du jeu à cette adresse.",
+  "icone": "Icône nommée par les données officielles du jeu (objects.xml, collection.xml, ingredients.xml ou effects.xml du dossier DinoRPG de l'archive) ; adresse /img/icons/ du jeu, sur le modèle des icônes voisines. Même lot que les icônes identiques aux copies d'archive.org.",
+  "icone_lot": "Nom absent des données du jeu ; même dossier et même gabarit que les icônes identiques aux copies d'archive.org.",
+  "fond": "Fond de combat nommé par les données du jeu (background.xml) et chargé par le code (img/fight/<nom>.jpg) ; même lot que les fonds identiques aux copies d'archive.org.",
+  "carte": "Fond de carte du même lot que les huit cartes identiques aux copies d'archive.org, exporté de Photoshop de la même façon ; aucun code de l'archive ne donne son nom.",
+  "infiltration": "Planche de tuiles nommée par les niveaux d'infiltration du même lot (level1.xml à level11.xml), au format SneakData.hx du jeu.",
+  "pnj": "Personnage nommé par les dialogues du jeu (gfx=\"<nom>\") et publié dans img/pnj/ (build.xml) ; ses images embarquées sont celles des .fla officiels ; 25 personnages du même lot sont identiques aux copies d'archive.org.",
+  "pnj_symboles": "Personnage nommé par les dialogues du jeu ; les noms des symboles du SWF (fautes de frappe comprises) sont ceux de la bibliothèque des combats dark_hippoclamp.fla, dark_pteroz.fla et dark_rokky.fla de l'archive.",
+  "pnj_grand": "Même document Flash que gfx/pnj/grand.swf de l'archive (métadonnées : créé le 27/07/2015), publié à nouveau deux heures après.",
+  "swf_code": "Code brouillé avec les mêmes identifiants que fight.swf, lui-même identique à la copie d'archive.org : compilation de Motion Twin.",
+  "swf_map": "Chargé par le code du jeu (swf/map.swf) ; ses huit symboles exportés sont ceux de gfx/map/fla/gfx.fla de l'archive ; code brouillé comme fight.swf, identique à la copie d'archive.org.",
+  "swf_monstres": "Chargé par le code du jeu (smonster.swf) ; ses symboles exportés sont ceux de gfx/fight/fla/miniMonstres.fla de l'archive.",
+  "swf_marchand": "Porte le nom de l'action « merchant » (Marchand Ambulant) du jeu ; même dossier que six SWF identiques à l'archive ou aux copies d'archive.org."
+ },
+ "fichiers": {
+  "copie-du-site/img/icons/collec_ch1x3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue starter/collec_ch1x3a.gif",
+   "blob": "371cbf949b501637e8e1841ef969a7019f6b002a",
+   "preuve": "icone_lot"
+  },
+  "copie-du-site/img/icons/obj_wanwa2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_wanwa2.gif",
+   "blob": "3951be3cd81bf9c7cfd3b4d633f8f976e0eabf88",
+   "preuve": "icone_lot"
+  },
+  "copie-du-site/img/map/zone_atdark2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_atdark2.jpg",
+   "blob": "d2f846b788e0204141a4f55a833c9f98e68097e2",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_caush.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_caush.jpg",
+   "blob": "db82487f229837fde9a0563307615fa0f330e47a",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_dnwest2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_dnwest2.jpg",
+   "blob": "2916f15c754bfcd4d87baeb9efb1ff2357a185de",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_ileatl2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_ileatl2.jpg",
+   "blob": "5b3024326ceee6f7fb441fbdeed8ff47cf32dc08",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_magnet2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_magnet2.jpg",
+   "blob": "a57d1faa81d4b734c88713fc8ff5363e389db660",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_nimbao.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_nimbao.jpg",
+   "blob": "9b9903818a73020b28bd92483f897b4ef93332f5",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_nimbao2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_nimbao2.jpg",
+   "blob": "7feb2076d3b17880ce8e8a5832ae1f108f45c474",
+   "preuve": "carte"
+  },
+  "copie-du-site/img/map/zone_tchaud2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_tchaud2.jpg",
+   "blob": "ce637ec423d394a95a8ecaef09b947f8ae76c600",
+   "preuve": "carte"
+  },
+  "copie-du-site/sneak/tiles_sneak.png": {
+   "depot": "extra",
+   "source": "Infiltrations/tiles_sneak.png",
+   "blob": "a0c2972ef0e3668eae89c04b6e478a99c3f339cd",
+   "preuve": "infiltration"
+  },
+  "copie-du-site/sneak/tiles_sneak_2.png": {
+   "depot": "extra",
+   "source": "Infiltrations/tiles_sneak_2.png",
+   "blob": "b792fb62bb58307831935b8d0e59b81de496840c",
+   "preuve": "infiltration"
+  },
+  "copie-du-site/sneak/tiles_sneak_3.png": {
+   "depot": "extra",
+   "source": "Infiltrations/tiles_sneak_3.png",
+   "blob": "5b1759cfbba9c62ac2fe046f6487a21fbba7b961",
+   "preuve": "infiltration"
+  },
+  "copie-du-site/swf/gather.swf": {
+   "depot": "extra",
+   "source": "SWF/gather.swf",
+   "blob": "418e2980a38aa0d728d9f922afd5ed4edc526168",
+   "preuve": "swf_code"
+  },
+  "copie-du-site/swf/levelup.swf": {
+   "depot": "extra",
+   "source": "SWF/levelup.swf",
+   "blob": "7277bdce023bc821d204f6e18901a88275647f67",
+   "preuve": "swf_code"
+  },
+  "copie-du-site/swf/merchant.swf": {
+   "depot": "extra",
+   "source": "SWF/merchant.swf",
+   "blob": "ce7a8d5459ce099d7c086d268306c857d4a20abd",
+   "preuve": "swf_marchand"
+  },
+  "data.dinorpg.com/img/design/fond_champion.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/fond_champion.jpg",
+   "blob": "9b423bbafba4bbc5ea1d4848cba992ba3f216435",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/design/fond_champion.jpg"
+  },
+  "data.dinorpg.com/img/fight/broc.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/broc.jpg",
+   "blob": "7afda8b82023badbb3d7a8f93ccb0cf9f90512a1",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/broc.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_labo.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_labo.jpg",
+   "blob": "5d1fda2a22806136b1364021dd8f03a7aba780e0",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/c_labo.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_palais.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_palais.jpg",
+   "blob": "f4c3fd088288e4bdc85694f790001e9209e1625e",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/c_palais.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_porte.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_porte.jpg",
+   "blob": "9486a083fb4cbdec76a2880202fe28073c8b03dd",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/c_porte.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_reacteur.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_reacteur.jpg",
+   "blob": "97d6d024ebcbb0345e9997a0b0a30690254e8dd1",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/c_reacteur.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_rocher.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_rocher.jpg",
+   "blob": "6c5b88c81b90a65b25193ca2e23c3d02877dade1",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/c_rocher.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_skull.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_skull.jpg",
+   "blob": "593cbcf70972a8d3a23d328063e995cd8bb7d69a",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/c_skull.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_trone.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_trone.jpg",
+   "blob": "376ad732059b847e6f516c97dca6bbaed4879005",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/c_trone.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_usine.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_usine.jpg",
+   "blob": "47526b9622d0cf123d6b98453b69e92db2ac319a",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/c_usine.jpg"
+  },
+  "data.dinorpg.com/img/fight/c_ville.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Caushemesh/c_ville.jpg",
+   "blob": "8378b93ac5bed78c5748391ed92ed4c51fc905f5",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/c_ville.jpg"
+  },
+  "data.dinorpg.com/img/fight/cave1.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/cave1.jpg",
+   "blob": "79b47678b498cce63a39e8c46f993ed5bc8275ea",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/cave1.jpg"
+  },
+  "data.dinorpg.com/img/fight/cave2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/cave2.jpg",
+   "blob": "c1d59a9117b0740cbb6761dfdb31624462b0544e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/cave2.jpg"
+  },
+  "data.dinorpg.com/img/fight/cave3.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/cave3.jpg",
+   "blob": "5e168413b25695df1a74cf345ee3818812ab3094",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/cave3.jpg"
+  },
+  "data.dinorpg.com/img/fight/cave4.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/cave4.jpg",
+   "blob": "cdbcaafd23dabf4ce3d6d4a396373c606aef1165",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/cave4.jpg"
+  },
+  "data.dinorpg.com/img/fight/cavern2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/cavern2.jpg",
+   "blob": "ecf363fc51075efcc3ee7963cdd0365be05c7945",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/cavern2.jpg"
+  },
+  "data.dinorpg.com/img/fight/city2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/city2.jpg",
+   "blob": "753ac19d1f5d0fcff0b62b6b12a3ecdd443c2080",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/city2.jpg"
+  },
+  "data.dinorpg.com/img/fight/clinique1.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/clinique1.jpg",
+   "blob": "ef550b711a60a5cc92a3997bec1b475ae0853eff",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/clinique1.jpg"
+  },
+  "data.dinorpg.com/img/fight/clinique2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/clinique2.jpg",
+   "blob": "0bdf72f892a7f74c2c53d9353aa1df85e5e93616",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/clinique2.jpg"
+  },
+  "data.dinorpg.com/img/fight/desert0.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/desert0.jpg",
+   "blob": "c867dd71cc210a95fea00fce209157e686c0f786",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/desert0.jpg"
+  },
+  "data.dinorpg.com/img/fight/desert1.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/desert1.jpg",
+   "blob": "22d6cfc9eb61452d83be843e8666ff4b334b4d9c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/desert1.jpg"
+  },
+  "data.dinorpg.com/img/fight/desert5.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/desert5.jpg",
+   "blob": "0f10eef0a9eb9bfeb783fd1302a3571e4045cd8e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/desert5.jpg"
+  },
+  "data.dinorpg.com/img/fight/dnv_chateau.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/dnv_chateau.jpg",
+   "blob": "7e51acd3227ada3ecbdc5949083ead86f1c054a6",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/dnv_chateau.jpg"
+  },
+  "data.dinorpg.com/img/fight/dnv_portal.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/dnv_portal.jpg",
+   "blob": "53fef91ccd9aefc284da5c6c352ec4f41ea89599",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/dnv_portal.jpg"
+  },
+  "data.dinorpg.com/img/fight/dnv_trone.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/dnv_trone.jpg",
+   "blob": "10a27e74fb1a4f53a75615d9e1c733c528cccd72",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/dnv_trone.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_cite.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_cite.jpg",
+   "blob": "f82e46ec13004a020cf9095af2d1bddd81fd594f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_cite.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_egout.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_egout.jpg",
+   "blob": "6f3c74994dc0e5bc3cb97efa899490187c91c97a",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_egout.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_lac.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_lac.jpg",
+   "blob": "5381cafc7f0e76fd4c508b455d612dce27279267",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_lac.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_lac2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_lac2.jpg",
+   "blob": "e172215f93db99877a103f35546c03ee6b383ebe",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_lac2.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_lacroc.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_lacroc.jpg",
+   "blob": "eb3e238f46df4a7982fa77a8612e965667e698fa",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_lacroc.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_mont.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_mont.jpg",
+   "blob": "ed568d715878764f7f8d9a169292aa37939fd01d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_mont.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_observ.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_observ.jpg",
+   "blob": "50542c4b8fba6475b6cfd10a0f7c10a8d6101ba8",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_observ.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_palais.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_palais.jpg",
+   "blob": "011f059045e3aa1a1557edb95b03e5bdc6af42e7",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_palais.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_plaine.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_plaine.jpg",
+   "blob": "4b85330f95ea15cbc4508b12fa90d73074658a46",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_plaine.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_pont.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_pont.jpg",
+   "blob": "32456c9feb28b2828682f542d6b352d532f56249",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_pont.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_porte.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_porte.jpg",
+   "blob": "9222a1adc9a73d99f1f6a83bad6ca683357aeda2",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_porte.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_prison.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_prison.jpg",
+   "blob": "35fa1239e2edc4478b6fb60ec7ea76903604aca0",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/i_prison.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_rocher.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_rocher.jpg",
+   "blob": "46853ef7d6db9a9e506d74bac6662a7c2944631f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/i_rocher.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_sommet.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_sommet.jpg",
+   "blob": "c37866e746c36faef78305bae35e35e980dae7e6",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_sommet.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_ville1.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_ville1.jpg",
+   "blob": "ef240871ed7f4b0b38ccf5b53f65cc0b07992eb1",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/i_ville1.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_ville2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_ville2.jpg",
+   "blob": "56b0c1205510efd8a08ee1db7aca313e6d25f9c5",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/i_ville2.jpg"
+  },
+  "data.dinorpg.com/img/fight/i_voie.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/i_voie.jpg",
+   "blob": "148453ab7e04244ae4bcfb966850174515f4217b",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/i_voie.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_antraxov.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_antraxov.jpg",
+   "blob": "a8b22af3476ee312d5c5d0a6721aef3ab43184b0",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_antraxov.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_campdelite.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_campdelite.jpg",
+   "blob": "727274b0ae1f1a47386504267535081316491688",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_campdelite.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_cuzcous.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_cuzcous.jpg",
+   "blob": "03be4eebc955de96299093053202d83a1c325001",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_cuzcous.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_grotox.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_grotox.jpg",
+   "blob": "10c4cc01e7190e97f8a51b99a0a2cdad45b80a18",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_grotox.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_kazekami.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_kazekami.jpg",
+   "blob": "221a40b2b481120d8763ab2f7ee6809a86b29bc3",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_kazekami.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_outpost_frutox.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_outpost_frutox.jpg",
+   "blob": "88c8878ee86d9ed636a97005eb0ec279b35a2e3f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_outpost_frutox.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_outpost_vegetox.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_outpost_vegetox.jpg",
+   "blob": "7776908f08a7454b6f32bf25931273f75fb36631",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_outpost_vegetox.jpg"
+  },
+  "data.dinorpg.com/img/fight/m_port.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile des Monstres/m_port.jpg",
+   "blob": "1bf0fb5747f6bb9e117c9d194203fdba41a4455b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/m_port.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_auree.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_auree.jpg",
+   "blob": "d99bab5a67704ff7b40d06d2dacad426336d7e27",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_auree.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_baobob.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_baobob.jpg",
+   "blob": "2cac1dbb8411e2cbd0e47a6ffc628042bb8390cf",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_baobob.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_camp.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_camp.jpg",
+   "blob": "58c80002b4f591274991d075d0a4317fa412f826",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_camp.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_campRogues.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_campRogues.jpg",
+   "blob": "4379230d921144d99130194d97945f0745b03fc1",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_campRogues.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_campWanwans.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_campWanwans.jpg",
+   "blob": "baeb35ab18a8d186f5a6201c9aef437a40b151d7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_campWanwans.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_caushDoor.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_caushDoor.jpg",
+   "blob": "8f5172d2d82ba70ac348626ccf7c1cb3e3bc992b",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/fight/s_caushDoor.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_caushEnt.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_caushEnt.jpg",
+   "blob": "23fd582b58e49d6bdd987356c68c01e56a43619e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_caushEnt.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_cef.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_cef.jpg",
+   "blob": "a2b60deaa615afce942da40793ba069d533cf95d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_cef.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_chemin.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_chemin.jpg",
+   "blob": "500df5e342e4284ed3a451ea61ac257c8d592731",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_chemin.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_chutes.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_chutes.jpg",
+   "blob": "d847850213c44f3821141b599fe882d6f79c31cd",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_chutes.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_cinema.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_cinema.jpg",
+   "blob": "dbf0e3be14ff00c7fc8e52172caa037844faf18f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_cinema.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_colesc.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_colesc.jpg",
+   "blob": "969661c0b379a428994c09b5c25164ab86d0c28a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_colesc.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_collin.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_collin.jpg",
+   "blob": "7e11158162c7b2835c40cac3d860ce9e5f8b1ba1",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_collin.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_corail.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_corail.jpg",
+   "blob": "bb81306a27d98432ca3dcd4e7e4e88a93cbe5185",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_corail.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_desertEnt.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_desertEnt.jpg",
+   "blob": "56236a6c3cfe748ff521f18f44c0b723295df8e5",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_desertEnt.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_devor.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_devor.jpg",
+   "blob": "25a84856a81ec21099f1b0916aea37a98ecb5054",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_devor.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_dkBaobob.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_dkBaobob.jpg",
+   "blob": "918c6c3e2b3b4259070ef8535c6dfaa21c8c8adc",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_dkBaobob.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_dkChutes.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_dkChutes.jpg",
+   "blob": "38404102d1885812d8e2fc720f0fbecf2784583c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_dkChutes.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_dkSwamp.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_dkSwamp.jpg",
+   "blob": "d740a0a3298e53b8079d167d6b12725ee981c760",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_dkSwamp.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_dnv.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_dnv.jpg",
+   "blob": "dc34ea427ff94f2cbe5ad64860a96d7d4bb72ed7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_dnv.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_fleuve.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_fleuve.jpg",
+   "blob": "141ccdb60d9087b3e297ecd96d80de745cafa1fb",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_fleuve.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_forges.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_forges.jpg",
+   "blob": "1303521d8eba58f944aea4c55f4f0f09c74db5bc",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_forges.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_fosslv.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_fosslv.jpg",
+   "blob": "40998ba5a81147efe254303a73ac18fb02c65ea4",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_fosslv.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_fountj.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_fountj.jpg",
+   "blob": "6dad1c6086c238bd7020cb0cb7d6a68f60f6580a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_fountj.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_frcbrt.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_frcbrt.jpg",
+   "blob": "d3d78f36f04217742c431d2a22dd9c22e9adee09",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_frcbrt.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_garde.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_garde.jpg",
+   "blob": "8c8ce6dc4269512c96c3160cf686b439e26717da",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_garde.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_graveyard.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_graveyard.jpg",
+   "blob": "b04a3068ee3cbce62f295f4bc1f62a07b9aa6049",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/s_graveyard.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_iceberg2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_iceberg2.jpg",
+   "blob": "3588be30010569a0904cbab1a7372efe41997696",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/s_iceberg2.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_ilewkk.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_ilewkk.jpg",
+   "blob": "f3341773a5e9bf90ab3112d99f1fcc428166a720",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_ilewkk.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_jungle.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Forêt de Grumhel/s_jungle.jpg",
+   "blob": "73c599bbaa9d6b5cb193e2627b6bd13806c1119b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_jungle.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_king.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_king.jpg",
+   "blob": "3153a1ca92568e6270d2b7c093a22e0f19077c85",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_king.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_labo2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_labo2.jpg",
+   "blob": "58b509d4107afbe807939ba74abf431a3aca57fb",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/s_labo2.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_papy.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_papy.jpg",
+   "blob": "cf52c452d9cf341d81ea14940be38ae0ddd41965",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_papy.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_pentes.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_pentes.jpg",
+   "blob": "04f21ae234aad5c42898884100ab945d46316b0b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_pentes.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_plaza.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/s_plaza.jpg",
+   "blob": "84cb9c6da85f239f2cea83732b9a3e257f50a30c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_plaza.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_port.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_port.jpg",
+   "blob": "0e218a9345b1cee37cb5829b428f54577b2e3adb",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_port.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_pylon.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_pylon.jpg",
+   "blob": "355af71086c3d17bb0974c22a2a3b1178050f132",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_pylon.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_rashpk.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_rashpk.jpg",
+   "blob": "24e180e73ba61d4156a175d0229125f63a2d3d38",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_rashpk.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_syphon.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Steppes Magnétiques/s_syphon.jpg",
+   "blob": "940a19f663b58a448d4cb055c0a5f15ba6145a61",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_syphon.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_totem.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/s_totem.jpg",
+   "blob": "6e17cc294d408ccb63eabac59afead68c35ce272",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_totem.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_tunel.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_tunel.jpg",
+   "blob": "ccc06ac0f1ee4a083c8d648cbde7354685cd1a98",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_tunel.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_univ.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Royaume de Dinoville/s_univ.jpg",
+   "blob": "1fa29a22d95d17cc2672e3d6c95d2b61f654d32b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_univ.jpg"
+  },
+  "data.dinorpg.com/img/fight/s_vener.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/s_vener.jpg",
+   "blob": "cf375eb17ed449bcb01d52b6356d9cfe4d201aa0",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/s_vener.jpg"
+  },
+  "data.dinorpg.com/img/fight/snow2.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/snow2.jpg",
+   "blob": "c6703c7613ccf2e0bbdd1f4fac286e7ae18e9db2",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/snow2.jpg"
+  },
+  "data.dinorpg.com/img/fight/snow4.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ile Céleste/snow4.jpg",
+   "blob": "e14d59ec65b7c8d11a1d80080d84f20b931f359a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/snow4.jpg"
+  },
+  "data.dinorpg.com/img/fight/swp_clear.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/swp_clear.jpg",
+   "blob": "5a5ae812872141ae1ffde92f79206cfb118b46e8",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/swp_clear.jpg"
+  },
+  "data.dinorpg.com/img/fight/swp_fog.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Iles Atlantéinées/swp_fog.jpg",
+   "blob": "ecf4e9d995ad3ab3c427130039b445c3ae8b543d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/swp_fog.jpg"
+  },
+  "data.dinorpg.com/img/fight/temple3.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Grand Tout Chaud/temple3.jpg",
+   "blob": "fc0ece3eb988b1555880de53a04fddf51e261622",
+   "preuve": "fond",
+   "url": "http://data.dinorpg.com/img/fight/temple3.jpg"
+  },
+  "data.dinorpg.com/img/fight/villa.jpg": {
+   "depot": "extra",
+   "source": "Lieux/battles_bg/Ouest de Dinoville/villa.jpg",
+   "blob": "37495cd17de11a1e28ee2aacc2c3df996a70b17c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/fight/villa.jpg"
+  },
+  "data.dinorpg.com/img/icons/collec_ch1x1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue pro/collec_ch1x1a.gif",
+   "blob": "e2b212c1955c54e363225030eecf2d235725244c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch1x1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch1x1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue pro/collec_ch1x1b.gif",
+   "blob": "f9fac3c0d751c2e7b1568b0ce7220dfe30a45bc1",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch1x1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch1x2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue médium/collec_ch1x2a.gif",
+   "blob": "88f30d15337bff0fd5daf1972d04f9a63a30c4a9",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch1x2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch1x2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue médium/collec_ch1x2b.gif",
+   "blob": "bf71b337497fa9d892b58cb7f74ea3fdc5380734",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch1x2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch1x3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/1er CDC/Ligue starter/collec_ch1x3b.gif",
+   "blob": "a50cd0072cc247cd1df5cd5f7e1981cc2a737de9",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_ch1x3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch2x1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/2ème CDC/Ligue pro/collec_ch2x1a.gif",
+   "blob": "f6bb11bfafc2546367405713465318b85b3f7850",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch2x1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch2x2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/2ème CDC/Ligue médium/collec_ch2x2a.gif",
+   "blob": "f78b1c07a5f5ed39dfd2f2f38b51e49ee6f81b93",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch2x2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch2x2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/2ème CDC/Ligue médium/collec_ch2x2b.gif",
+   "blob": "df9489b5db0bfcd9934616870e2ab2e9e80bfb3e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch2x2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch2x3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/2ème CDC/Ligue starter/collec_ch2x3a.gif",
+   "blob": "7d7d4bd48e95c3277d93d5ef4c03726b926de087",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch2x3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch2x3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/2ème CDC/Ligue starter/collec_ch2x3b.gif",
+   "blob": "4b2e95391c5fc3311b033f64cc5eba4b10d4faec",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch2x3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue élite/collec_ch3x1a.gif",
+   "blob": "5212455f7b77354a1519aa3eb4fd505ae4b389b7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue élite/collec_ch3x1b.gif",
+   "blob": "0ea1e42c071b05c5ac7e637ca464f0188c25cdd9",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue pro/collec_ch3x2a.gif",
+   "blob": "807ef427a5d73a513b43fe3d9c8c899beaff12eb",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue pro/collec_ch3x2b.gif",
+   "blob": "5dc7cdb8491f121e9e3d8369011ace2910ba2223",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue médium/collec_ch3x3a.gif",
+   "blob": "883b81ccf1947414b97944336ce23e52a985abf3",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_ch3x3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue médium/collec_ch3x3b.gif",
+   "blob": "e3f6c5d5b3f9d640c4051f91eb10ba42966a4ebc",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue starter/collec_ch3x4a.gif",
+   "blob": "0277618cc39b4022a8c842af80903310491fb33a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch3x4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/3ème CDC/Ligue starter/collec_ch3x4b.gif",
+   "blob": "814b013bdad75b1cd3971615afb96e065f4ace4c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch3x4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue élite/collec_ch4x1a.gif",
+   "blob": "ea5cf76521741d34012f31b156ef0504bb7c8280",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue élite/collec_ch4x1b.gif",
+   "blob": "6ab68c6356e1d6dc098c4e6dbbffc28aa5bee714",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue pro/collec_ch4x2a.gif",
+   "blob": "3fee346289e3af5d92b25ae0b813abc960c245f7",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue pro/collec_ch4x2b.gif",
+   "blob": "9cf952025379817e80b589d8480438dbc881a311",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue médium/collec_ch4x3a.gif",
+   "blob": "044c1d03a7eefecaa728c53ef17717a35a95cd68",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue médium/collec_ch4x3b.gif",
+   "blob": "a036f2a60de4a02c68a7a32761e7f887bc74ddd9",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue starter/collec_ch4x4a.gif",
+   "blob": "34f90ed2b2064193d3856581b03befba3470c5bb",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch4x4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/4ème CDC/Ligue starter/collec_ch4x4b.gif",
+   "blob": "c255af112cd67c09172b8a5e0ed124097d89f71c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_ch4x4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch5x1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/5ème CDC - Puissance/collec_ch5x1.gif",
+   "blob": "f00ae452b0c14956bbfb66fe586570eb9f9ff1dd",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_ch5x1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch5x2.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/5ème CDC - Puissance/collec_ch5x2.gif",
+   "blob": "d0ebf6b52b402a702bce08104423b2ca8cd4a4bc",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_ch5x2.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch5x3.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/5ème CDC - Puissance/collec_ch5x3.gif",
+   "blob": "382bd9079da324f1d92a23ca81cb003330b41255",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_ch5x3.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_ch5x4.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/5ème CDC - Puissance/collec_ch5x4.gif",
+   "blob": "c668389c90413cae9465249627c46e9e0d08f7c3",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_ch5x4.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chfx1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/6ème CDC - puissance/collec_chfx1.gif",
+   "blob": "2e6330514e4982dccf9d498ccf6eaf3462e48224",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chfx1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chfx2.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/6ème CDC - puissance/collec_chfx2.gif",
+   "blob": "83e42134676138ee2ad37aaf730653201c295439",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chfx2.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chfx3.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/6ème CDC - puissance/collec_chfx3.gif",
+   "blob": "24f85a60612f9f3ee10fdccd7a668c99ad8f8750",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chfx3.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chfx4.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/6ème CDC - puissance/collec_chfx4.gif",
+   "blob": "4abf3249f44a40b292b0d6d54e60726efc2829ba",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chfx4.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligué élite/collec_chgx1a.gif",
+   "blob": "58790230bca842cfd8b92c2fe8c3a5d9c9e0ac26",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chgx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligué élite/collec_chgx1b.gif",
+   "blob": "2a7da6cd093b6e4408b02f528d326e2e8672205c",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chgx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue pro/collec_chgx2a.gif",
+   "blob": "9ec05aff1ed03604b3170856671e33629cd597d5",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chgx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue pro/collec_chgx2b.gif",
+   "blob": "0a732e337f1239dca68647d586c16ab5a2df3dd7",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chgx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue médium/collec_chgx3a.gif",
+   "blob": "4aa4a3cc7714049a5dc38ca47c4f3626f595f48e",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chgx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue médium/collec_chgx3b.gif",
+   "blob": "3ee7c3188be9c84aa7abcce165da3cd8910c5365",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chgx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue starter/collec_chgx4a.gif",
+   "blob": "9df896397a8e9aac76965265d3cdc6b50781d2fe",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chgx4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chgx4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/7ème CDC/Ligue starter/collec_chgx4b.gif",
+   "blob": "8524518a10e1012390998deaf098eb071cacb799",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chgx4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue élite/collec_chhx1a.gif",
+   "blob": "399420c3a95d4100669433924b5adc836022443f",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chhx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue élite/collec_chhx1b.gif",
+   "blob": "132111949b8f098f957d0146f460e2379b94a80f",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chhx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue pro/collec_chhx2a.gif",
+   "blob": "330fafd4fd1fe6eff92cc640f8104e67ad85f4ce",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chhx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue pro/collec_chhx2b.gif",
+   "blob": "bdbf357b8ba5d12983201ae2cbf1c53df98465e6",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chhx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue médium/collec_chhx3a.gif",
+   "blob": "48ecc2623a9cac3aef330c7a592f14eb247582ad",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chhx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue médium/collec_chhx3b.gif",
+   "blob": "f059958a4543586f0214f680d4b61610adb817e3",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chhx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue starter/collec_chhx4a.gif",
+   "blob": "57c50cbac6fe6eb2dc4be2ff003a3d26dbacd051",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chhx4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chhx4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/8ème CDC/Ligue starter/collec_chhx4b.gif",
+   "blob": "c909d73132134353e2fee6f50776baef3a66f6dd",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chhx4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue élite/collec_chix1a.gif",
+   "blob": "5b28dc58ec904ad5f9aacaf7edf713c772273f10",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chix1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue élite/collec_chix1b.gif",
+   "blob": "25a7170fbbac916f8f360d144b27a27bef99630d",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue pro/collec_chix2a.gif",
+   "blob": "27196f9f3d88b52149e122ccff361d5e41c6f2f1",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_chix2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue pro/collec_chix2b.gif",
+   "blob": "ebc2da8b6a8a768905b98a1ddd0c70719934d6b7",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue médium/collec_chix3a.gif",
+   "blob": "7a046ae3fc798607c8de083b44f2fd686db83c99",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue médium/collec_chix3b.gif",
+   "blob": "4bbc3d9b6f1ab9cbeba3989446493d9e86335940",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue starter/collec_chix4a.gif",
+   "blob": "82e004fcc39c66fb84e5b0a2a0aba4b2c391448f",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chix4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/9ème CDC/Ligue starter/collec_chix4b.gif",
+   "blob": "e673139db9557006667aa175a9b5af8d0514ab3e",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chix4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue pro/collec_chjx1a.gif",
+   "blob": "d78f40f491b5866e924584eb54bd05c3c2279fde",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chjx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue pro/collec_chjx1b.gif",
+   "blob": "a6a2daa7e8780a73f139b8e6f2ffa44a28a3fbb9",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chjx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue médium/collec_chjx2a.gif",
+   "blob": "91b4f78c4e7ba1cc20ae4ef9610b184e3c91b073",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_chjx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue médium/collec_chjx2b.gif",
+   "blob": "70daa047e80e9c8e69347ab7619e903bf90b6afe",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chjx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue starter/collec_chjx3a.gif",
+   "blob": "0206b933bcc07cdf6b3bda624cd33620708036bc",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chjx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chjx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/10ème CDC/Ligue starter/collec_chjx3b.gif",
+   "blob": "5906f70af80a198870c02b61f508f95e48250ccb",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chjx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue élite/collec_chkx1a.gif",
+   "blob": "1fec325db2b90cb397965321ffc42dd76471ddce",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue élite/collec_chkx1b.gif",
+   "blob": "292529ebf237366ba3d3ddf3daa4c8f5983eb093",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue médium/collec_chkx2a.gif",
+   "blob": "6648332d0b253758bde1eacb1d50ed128a58295f",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue médium/collec_chkx2b.gif",
+   "blob": "9e2f4cf06ea9b9f1c6ffb1f688ed8f18e067be43",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue Starter/collec_chkx3a.gif",
+   "blob": "754a6573a3cf80c04d2bdc682a3cace93c5d3c78",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chkx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/11ème CDC/Ligue Starter/collec_chkx3b.gif",
+   "blob": "d480bceb5aed6b68055869b8d2d62ea4ac986749",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chkx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue pro/collec_chlx1a.gif",
+   "blob": "d5249497dc94aaed9596f03581acfe8bab54ce6c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue pro/collec_chlx1b.gif",
+   "blob": "7a888dfe40a002e5923a965f39d9a8e4c0501ccf",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue médium/collec_chlx2a.gif",
+   "blob": "af687b3f324e03965e963a86d9506dd54914cc03",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue médium/collec_chlx2b.gif",
+   "blob": "ac362c8dafa21e5b0a6b89c3bf8541bc9b5d931e",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue Starter/collec_chlx3a.gif",
+   "blob": "35860cf487c30e2cdef95a5790737ce8cfc7e320",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chlx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/12ème CDC/Ligue Starter/collec_chlx3b.gif",
+   "blob": "8d5007271a6735b9f798909bca0032e6bc4bbc5f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chlx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue élite/collec_chmx1a.gif",
+   "blob": "15f948a91c27820a835e27bcaaddd5effcc364ae",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue élite/collec_chmx1b.gif",
+   "blob": "6fc6bed934416d882e3a9048e8646aed3f56eacc",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue pro/collec_chmx2a.gif",
+   "blob": "16940fce292c6179a290255fe1d4e1de11c9f6e1",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue pro/collec_chmx2b.gif",
+   "blob": "1e57eecb665413084796163dec3172d25c817cde",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue médium/collec_chmx3a.gif",
+   "blob": "b6c7c926886f130bd401be231d98ac11a326b203",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chmx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/13ème CDC/Ligue médium/collec_chmx3b.gif",
+   "blob": "952922024e74b90d28aaee03351397f745c5f095",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chmx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chnx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/14ème CDC/Ligue élite/collec_chnx1b.gif",
+   "blob": "fb5e168740275302f8f3445849bc5c552804741d",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chnx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chnx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/14ème CDC/Ligue pro/collec_chnx2a.gif",
+   "blob": "f10cd74b41b4b06fb9a38d2f494bfe42c06dbe75",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chnx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chnx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/14ème CDC/Ligue pro/collec_chnx2b.gif",
+   "blob": "2d65990055e0425b816dc0206798a7d36cdab7fa",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chnx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chnx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/14ème CDC/Ligue médium/collec_chnx3a.gif",
+   "blob": "fc45e4a6b5427b9fb818518a63a75603c75cfe10",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chnx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue élite/collec_chox1a.gif",
+   "blob": "854410339d98a44e76c67e8ecdeec1d4ab2dcfa4",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue élite/collec_chox1b.gif",
+   "blob": "21f205f588116f391ff20a741be377f65a0b5dcb",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue pro/collec_chox2a.gif",
+   "blob": "6fb443a55db0abbacd6971acaec4466badfda377",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue pro/collec_chox2b.gif",
+   "blob": "f4e52c73dbcbe84be7f273d1fdb0b8cbd1b1ded7",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue médium/collec_chox3a.gif",
+   "blob": "1dad05d54254b071e7a6a003dd7291c38f2daf2b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chox3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/15ème CDC/Ligue médium/collec_chox3b.gif",
+   "blob": "1c4237eb881c7be7535f2d87ddd398cc45632daf",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_chox3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue élite/collec_chpx1a.gif",
+   "blob": "5870dae2d751b991f8a0b17832c61d72a4a05c35",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue élite/collec_chpx1b.gif",
+   "blob": "5dbdd2c6d1170724cd28596fd92dc2514c54984c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue pro/collec_chpx2a.gif",
+   "blob": "a14d98f675a67ba3e05eb28370501c83270afb8d",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue pro/collec_chpx2b.gif",
+   "blob": "bc3296aa34dd137b6cbb004e9e6fb79ac9569ac9",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue médium/collec_chpx3a.gif",
+   "blob": "cf17f94b9a62c9673c8bf6f0ac30b823948ac339",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_chpx3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/CDC/16ème CDC/Ligue médium/collec_chpx3b.gif",
+   "blob": "ce78c8897729be358c42e651fb7d59af12762999",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_chpx3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinec1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinec1.gif",
+   "blob": "377d93a10df9facae37448b850696f82d90a3060",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_cinec1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinec2.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinec2.gif",
+   "blob": "cf34d5a0e783504d48a20569e8147277262d977b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_cinec2.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinec3.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinec3.gif",
+   "blob": "520aa6d05a91821ec137cd3b6175cf15a2afc3ab",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_cinec3.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinec4.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinec4.gif",
+   "blob": "bd3af12dd2a91ae3a81da7d7eb80fceeddd53641",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_cinec4.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinem2.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinem2.gif",
+   "blob": "fc913a72d174b48e9b6a95ac3368b6e4a5f43851",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_cinem2.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_cinema.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_cinema.gif",
+   "blob": "38a0b49b5834eaaf3b4fbe74e9a24752ee74e54b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_cinema.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_dico1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_dico1.gif",
+   "blob": "90cb8d0e817a52c52bad19713ffdccc99922e92d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_dico1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_fdjv1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_fdjv1.gif",
+   "blob": "01a542d1dfbfb0c424d7ea9771d66f4de5821cc9",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_fdjv1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_gazeli.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_gazeli.gif",
+   "blob": "7e831228b27523c5f77b00c1fffe8c66770cc2b4",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_gazeli.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_hallow.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_hallow.gif",
+   "blob": "760fb5e5532973d7383b0209d82fa4def7036f4b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_hallow.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_hunt1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_hunt1.gif",
+   "blob": "6c1eaaf813d2b860fc9670ac2fdb2b529dd76ac3",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_hunt1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_scorp.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_scorp.gif",
+   "blob": "a9c20a82473af732e59e1efcfaf98119bbb0fb3b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_scorp.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war1a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/1ère GDC/collec_war1a.gif",
+   "blob": "596a773d990b9f2513ed419c739c818e086dd389",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war1a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war1b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/1ère GDC/collec_war1b.gif",
+   "blob": "c45a0af358cffba075b566a173603c9cc4ddff50",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war1b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war2a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/2ème GDC/collec_war2a.gif",
+   "blob": "77f3f60b6688cf170384104e54563106cdc8a3a7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war2a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war2b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/2ème GDC/collec_war2b.gif",
+   "blob": "1c22ec04f86d966ff4848aeffbb0c1d60cf161aa",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war2b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war3a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/3ème GDC/collec_war3a.gif",
+   "blob": "86cc2b0157482f14148e134f41b879a61d578baf",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war3a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war3b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/3ème GDC/collec_war3b.gif",
+   "blob": "405d43845c392335b4c986f0f9e35287256af232",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war3b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war4a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/4ème GDC/collec_war4a.gif",
+   "blob": "5c39348793d2a033b1a80af2a0d13f2e6e3d1fb2",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war4a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war4b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/4ème GDC/collec_war4b.gif",
+   "blob": "9b9071016d4f1e59b1adc453df69a50669016571",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war4b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war5a.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/5ème GDC/collec_war5a.gif",
+   "blob": "d809db87554c7bdc9cd2c171ff6edd5d36f9ea5f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war5a.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_war5b.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/5ème GDC/collec_war5b.gif",
+   "blob": "a4cd87301ab0acd80ca01dff203da2dda14cf95a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_war5b.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warfa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/6ème GDC/collec_warfa.gif",
+   "blob": "c962599a3c88a96cb36322e2eae1f8be4cbe5070",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warfa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warfb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/6ème GDC/collec_warfb.gif",
+   "blob": "a658d208470759a6131353e4c8ed2b9ca526629f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warfb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warfc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/6ème GDC/collec_warfc.gif",
+   "blob": "22ea7f903f0d2a92b9bec379f9160f9cdbac95ae",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warfc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warga.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/7ème GDC/collec_warga.gif",
+   "blob": "4084664967aed1b0b16b545c2ab37c7510baf4cc",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warga.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_wargb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/7ème GDC/collec_wargb.gif",
+   "blob": "713cce1d63fc126dd73cf970f1f3aa8127b9dafb",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_wargb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_wargc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/7ème GDC/collec_wargc.gif",
+   "blob": "3981acf1fb01ca87ceb6270a63b4c34c0a7fd5fb",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_wargc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warha.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/8ème GDC/collec_warha.gif",
+   "blob": "44334287d7f93cccbe7083cf21f2e27f0064f719",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warha.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warhb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/8ème GDC/collec_warhb.gif",
+   "blob": "1ea8173049ecfbd27b0a30097a557cb6bef938c3",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warhb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waria.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/9ème GDC/collec_waria.gif",
+   "blob": "07bc6083d162a1836f33d746b18ae3e8fad3b756",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_waria.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warib.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/9ème GDC/collec_warib.gif",
+   "blob": "c80ac5a627e733636e93c80a96bf6fc263328105",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warib.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waric.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDC/9ème GDC/collec_waric.gif",
+   "blob": "efb76660be588767af8ae10be0736af546bae4b6",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_waric.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warja.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/1ère GDM/collec_warja.gif",
+   "blob": "14e6df2107bdb52c57cd8bd0dcc3a70676331afe",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warja.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warjb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/1ère GDM/collec_warjb.gif",
+   "blob": "19382c3f924a84d2c0abd98f5cc3bed94c274823",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warjb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warjc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/1ère GDM/collec_warjc.gif",
+   "blob": "c440680d681afb9ba2e68475781758cc6fd886cd",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warjc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warka.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/2ème GDM/collec_warka.gif",
+   "blob": "bddfa857f215948c22ff85530f8647cca8ecc36f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warka.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warkb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/2ème GDM/collec_warkb.gif",
+   "blob": "4ad6804d1f2029ef58af1ac664123ff459368fdb",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warkb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warkc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/2ème GDM/collec_warkc.gif",
+   "blob": "1104a8f418ed5780d7da3c59f86733735e06d73f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warkc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warla.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/3ème GDM/collec_warla.gif",
+   "blob": "5ddd1387633fc47b95ab20bde6871687da0461ce",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warla.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warlb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/3ème GDM/collec_warlb.gif",
+   "blob": "a8ddf36e7cb62dbe6160dfab7d8b6d198e1bbbce",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warlb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warlc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/3ème GDM/collec_warlc.gif",
+   "blob": "1fcc323207d7bcec3e1bc2cb00ff08bb4727dd53",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warlc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warma.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/4ème GDM/collec_warma.gif",
+   "blob": "d6581d808fb2d3beb1ff0262715f5fc66be0b41e",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warma.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warmb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/4ème GDM/collec_warmb.gif",
+   "blob": "9e66663d1e17e3abdee2df2ad866ec4f905c7d27",
+   "preuve": "capture",
+   "url": "http://data.es.dinorpg.com/img/icons/collec_warmb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warmc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/4ème GDM/collec_warmc.gif",
+   "blob": "1734fa55f8fbcc905eaf27cfd1b856dd9b39af4a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warmc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warna.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/5ème GDM/collec_warna.gif",
+   "blob": "f2693d6afd0deeb3e571baf6a514d07543ad684c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warna.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warnb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/5ème GDM/collec_warnb.gif",
+   "blob": "3f784191e221c8fe6ff247b7774e16f786704c27",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warnb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warnc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/5ème GDM/collec_warnc.gif",
+   "blob": "d6d3e84ae3cddbb90220f20a42fad059b1c79961",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warnc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waroa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/6ème GDM/collec_waroa.gif",
+   "blob": "3676465596e393d5e64a6729f0d92b83a0771eae",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_waroa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warob.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/6ème GDM/collec_warob.gif",
+   "blob": "bdd56936dfd3516f18942af0bb653983ad1b8227",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warob.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waroc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/6ème GDM/collec_waroc.gif",
+   "blob": "58d856c1b6255b2844b6c5a55333add8cf821887",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_waroc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warpa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/7ème GDM/collec_warpa.gif",
+   "blob": "bea3abae16f00223390cd7b2a0c5db197c863d94",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warpa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warpb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/7ème GDM/collec_warpb.gif",
+   "blob": "fab7d7c2d5838c0327ab3a6c1004ef4bd4bc7667",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warpb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warpc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/7ème GDM/collec_warpc.gif",
+   "blob": "763064312b46bedc1230bb060eba2d4a50907fd7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warpc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warqa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/8ème GDM/collec_warqa.gif",
+   "blob": "f62c65df0e32c0d760d7b649b91a1fec3afbc9a6",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warqa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warqb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/8ème GDM/collec_warqb.gif",
+   "blob": "f7293c665ed93fa833e10e7dd7bf7d5010bef3b2",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/collec_warqb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warqc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/8ème GDM/collec_warqc.gif",
+   "blob": "a4e2ddde24965ee7ed7d6bad238409b19af72e4b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warqc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warra.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/9ème GDM/collec_warra.gif",
+   "blob": "bb58b94212666dad89dcfcdd23db68a15a2cc3d9",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warra.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warrb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/9ème GDM/collec_warrb.gif",
+   "blob": "01e454aa59e2f04978689c5e64331ca00c0341e7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warrb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warrc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/9ème GDM/collec_warrc.gif",
+   "blob": "d528a301974534497a76f38afd9d58aedce89d1e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warrc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warsa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/10ème GDM/collec_warsa.gif",
+   "blob": "6b94996f1d67f2766a32cc86efa8aef3f851376c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warsa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warsb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/10ème GDM/collec_warsb.gif",
+   "blob": "9a22cfbb09c9e1e62a273e5abcf6411a12dc1ebe",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warsb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warsc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/10ème GDM/collec_warsc.gif",
+   "blob": "459edacf8c9e6c9d5179ccf6556d2a0e61ab5109",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warsc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warta.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/11ème GDM/collec_warta.gif",
+   "blob": "98cc29d3b54b6e3abe263387f6fac197812c3158",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warta.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_wartb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/11ème GDM/collec_wartb.gif",
+   "blob": "816b4b7f45e75ff8b8014bf15b161549b2537881",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_wartb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_wartc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/11ème GDM/collec_wartc.gif",
+   "blob": "f6cf01751b61a6b08b4e2de89b8ceaef003e124b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_wartc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warua.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/12ème GDM/collec_warua.gif",
+   "blob": "c8dd64096a6120e76048695320d8be753c8a6db3",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warua.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warub.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/12ème GDM/collec_warub.gif",
+   "blob": "5a185d7041914b498302663b5717761e58ad35c4",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warub.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waruc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/12ème GDM/collec_waruc.gif",
+   "blob": "82ccf23f78613cefcea014a2ea66d7b18d23e419",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_waruc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warva.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/13ème GDM/collec_warva.gif",
+   "blob": "4c6ea690c533c18445bcf281bd1322467d9ee171",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warva.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warvb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/13ème GDM/collec_warvb.gif",
+   "blob": "3f5941c6ad24132e9cb8c57d57702de17e17c029",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warvb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warvc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/13ème GDM/collec_warvc.gif",
+   "blob": "c9d77336eb9bc0821141485d3b659f78a4051518",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/collec_warvc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warwa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/14ème GDM/collec_warwa.gif",
+   "blob": "31f9065daac92363bd0895bdc54000b26db02157",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warwa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warwb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/14ème GDM/collec_warwb.gif",
+   "blob": "83dc5e9d86b77a5a5d73c8cb93421df770c9db1f",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warwb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warwc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/14ème GDM/collec_warwc.gif",
+   "blob": "bf768e0c73e1c8c18c01cf5d9a799b7bcc0e2a55",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warwc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warxa.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/15ème GDM/collec_warxa.gif",
+   "blob": "7f9aa0188dc401a3669682bdc246a1455c38e7f8",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warxa.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warxb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/15ème GDM/collec_warxb.gif",
+   "blob": "219f2cf25ebc9cf2e6464a96db4b2ca33f81055d",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warxb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warxc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/15ème GDM/collec_warxc.gif",
+   "blob": "0436b5311cb5a4833dd449c42f188f2519dd9da3",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warxc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warya.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/16ème GDM/collec_warya.gif",
+   "blob": "a6b0a8fb7164236c0bd3aa76ce4a80bb9abaca47",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warya.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waryb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/16ème GDM/collec_waryb.gif",
+   "blob": "9f873d3196447144da3bb2ef32f8c7a7ba7ef710",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_waryb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_waryc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/16ème GDM/collec_waryc.gif",
+   "blob": "8bc3b81f9c368743fbb6e5de40a398ce93c1d432",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_waryc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warza.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/17ème GDM/collec_warza.gif",
+   "blob": "0b87e138455593c64db3520d004f47bf4a232d8d",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warza.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warzb.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/17ème GDM/collec_warzb.gif",
+   "blob": "0cd2ddaa353e3fc5cdf8eec7f80f6d151dd8e74b",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warzb.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_warzc.gif": {
+   "depot": "extra",
+   "source": "Récompenses/GDM/17ème GDM/collec_warzc.gif",
+   "blob": "2954eaebf6fd9d9bed50b50936ae3cc05d94e89a",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_warzc.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_xhunt1.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_xhunt1.gif",
+   "blob": "977fd8ad8095bdef7b51d751e15b2a6f12b571cc",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_xhunt1.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_xhunt2.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_xhunt2.gif",
+   "blob": "249b5a9ac305d4994bc3fc1ea648d198b01e64b7",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_xhunt2.gif"
+  },
+  "data.dinorpg.com/img/icons/collec_xhunt3.gif": {
+   "depot": "extra",
+   "source": "Récompenses/Divers/collec_xhunt3.gif",
+   "blob": "ad56d5876f54285287a4b98ade32547a14b5bf67",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/collec_xhunt3.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_admin.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_admin.gif",
+   "blob": "b230d05fbb37f59fe76da5eb3414c72b0f0fa5d2",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/fx_admin.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_corail.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_corail.gif",
+   "blob": "bb5ed3299a405d15601b304ef138016efbbc1b11",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_corail.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_cup1.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_cup1.gif",
+   "blob": "91409e05e6c575513537f978e3cd985de764d7e0",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_cup1.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_cup2.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_cup2.gif",
+   "blob": "881040b0d74acf0c804876e9009070f51b620913",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_cup2.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_cup3.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_cup3.gif",
+   "blob": "71c3ba1f0095b58a997cde034469a4246bf16103",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_cup3.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_cup4.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_cup4.gif",
+   "blob": "8da764dd86a076cfcb033adbf95b94286e618544",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/fx_cup4.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_cuzmal.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_cuzmal.gif",
+   "blob": "77775eb981134ef836192e72124b147f8eab890f",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/fx_cuzmal.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_demon.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_demon.gif",
+   "blob": "5a956495a59ee8acc7af9bc118b34f661a5ae089",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_demon.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_ice.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_ice.gif",
+   "blob": "c0aaf1be3633f4416354cdcb91d0a10601b6f704",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_ice.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_lvlup1.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_lvlup1.gif",
+   "blob": "26f618aacea4c32a4e0a2695db946148760667e9",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/fx_lvlup1.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_lvlup2.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_lvlup2.gif",
+   "blob": "ab18318c58fe22a62bf449bddd76c8fa3b5bfc6c",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/fx_lvlup2.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_lvlup3.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_lvlup3.gif",
+   "blob": "473f778de629d6da2fc51c0781d2eee84e582369",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/fx_lvlup3.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_maudit.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_maudit.gif",
+   "blob": "549a9b81c0d19a9ff1a7b9b53ea9e7d18c7726ff",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_maudit.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_morsso.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_morsso.gif",
+   "blob": "e6743c1467462136c49df49acf478d3ee66cc79b",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/fx_morsso.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_newski.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_newski.gif",
+   "blob": "d9b02f08d8df22051d5b18c71279f5bb7bf45f83",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_newski.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_pelle2.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_pelle2.gif",
+   "blob": "4aa0640fcc6d1c52358c69ffb2095e98bcaec972",
+   "preuve": "capture",
+   "url": "http://es.dinorpg.com/img/icons/fx_pelle2.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_potion.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_potion.gif",
+   "blob": "6f4741d7aee7ae3118188bd3b61333f456fca273",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_potion.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_reinca.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_reinca.gif",
+   "blob": "dddd9ffe4cf81aed88b6ad6711acd50cc771dff3",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_reinca.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_renais.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_renais.gif",
+   "blob": "27be892c223bc000718412b0ef1d8e8ae33b6d07",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/fx_renais.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_skull.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_skull.gif",
+   "blob": "a3a464a50bee397ebfef87e3039552932166c9cf",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_skull.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_sylkey.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_sylkey.gif",
+   "blob": "afc9c3a6962d5c747ce4afce45f0bc0283035c70",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/fx_sylkey.gif"
+  },
+  "data.dinorpg.com/img/icons/fx_vkill.gif": {
+   "depot": "extra",
+   "source": "Statuts/icons (gif)/fx_vkill.gif",
+   "blob": "03c294158162a1730bbd86c472cb54935c11b3eb",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/fx_vkill.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_art1.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Fouille/ingr_art1.gif",
+   "blob": "e1de8288b38d52f18478613cc60548f03b82f354",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/ingr_art1.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_art2.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Fouille/ingr_art2.gif",
+   "blob": "5acd0e054340d6af628a659e49b819c122df56a7",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/ingr_art2.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_art3.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Fouille/ingr_art3.gif",
+   "blob": "6216999963c5e12597f36fadc5e6eaed3a933d52",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/ingr_art3.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_artr3.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Fouille/ingr_artr3.gif",
+   "blob": "a063425a6b60cd76d1601cce0ab0410c31be2ac8",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/ingr_artr3.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_artu.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Fouille/ingr_artu.gif",
+   "blob": "6212999c75c819b49ca48439b6e1f610f7f43a4c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/ingr_artu.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_chas5.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Chasse/ingr_chas5.gif",
+   "blob": "c668e3089076e9a84d2e060880b4d5ea05784b2f",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/ingr_chas5.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_fruit4.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Récolte/ingr_fruit4.gif",
+   "blob": "1743d6ccc206d1d2748f978c12feb2328e4608f4",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/ingr_fruit4.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_fruit5.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Récolte/ingr_fruit5.gif",
+   "blob": "756b38d582e27595726d894ab4d8238cad77215a",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/ingr_fruit5.gif"
+  },
+  "data.dinorpg.com/img/icons/ingr_fruita.gif": {
+   "depot": "extra",
+   "source": "Ingrédients/Récolte/ingr_fruita.gif",
+   "blob": "3f39dc271e6954025a787a5469236c0c5f992ae1",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/ingr_fruita.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_abysse.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_abysse.gif",
+   "blob": "d99b9fa4dd284bab1549aca6c85cbcac8c5cef2c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_abysse.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_agrav.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_agrav.gif",
+   "blob": "f78ec8a52e9e96d0c04fe5ec1bd006ca963b67dc",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_agrav.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_amazon.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_amazon.gif",
+   "blob": "c36a2c9fe9213c667a0dd4942c1d1d936c6e9846",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_amazon.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_amour.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique(s) des steppes/obj_amour.gif",
+   "blob": "96d4241b1b8f58900aa28a3ecad15a971bd86ac5",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_amour.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_angel.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique volante/obj_angel.gif",
+   "blob": "87d5ebf28b85a803f3f1f9eb4a2e2261bb57d3e0",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_angel.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_antip.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique(s) des steppes/obj_antip.gif",
+   "blob": "afa5061253ebd2c26b57ea5bfc55249ba672649c",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_antip.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_bamboo.gif": {
+   "depot": "extra",
+   "source": "Objets/obj_bamboo.gif",
+   "blob": "bf79ce085f2702cd4da8a82c18f07759f096ca2c",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_bamboo.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_burger.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique volante/obj_burger.gif",
+   "blob": "e9ec950003e519e8ead8013825c57330ef392379",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_burger.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_casti2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_casti2.gif",
+   "blob": "bbb4bc03cc5dd537ef18025f4347e92f438175ce",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_casti2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_cendre.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_cendre.gif",
+   "blob": "cd16b573c418f13b19da93a915afdb94329c6bb0",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_cendre.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_cofee.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_cofee.gif",
+   "blob": "12e093458c025b1300734d9e3bb57f36afc9d850",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_cofee.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_combi.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique des forges/obj_combi.gif",
+   "blob": "36793d3257028aa17e0f6c8cb19197b2f3800d74",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_combi.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_confus.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique(s) des steppes/obj_confus.gif",
+   "blob": "bc7f2651fd47b127fbd9f0167848f9e7ec6b6068",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_confus.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_costgb.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Elite/obj_costgb.gif",
+   "blob": "251034f557e720f3c0e97b3b5900d1603dce1961",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_costgb.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_costve.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Elite/obj_costve.gif",
+   "blob": "3f98d5afc80e61a3ef357b96f99b20adbab36c0a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_costve.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_danger.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Elite/obj_danger.gif",
+   "blob": "e1c840392cfc0b53f116068e8c728bce161d2c50",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_danger.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_demtix.gif": {
+   "depot": "extra",
+   "source": "Objets/Monnaies/obj_demtix.gif",
+   "blob": "e6ca3776e11b0fdbb0a1b5bbc055615e01af6bd6",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_demtix.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_fereg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_fereg2.gif",
+   "blob": "2735ac8371e6fe48da8a3f638cfd026bc0569eb5",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_fereg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_fereg3.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_fereg3.gif",
+   "blob": "b40b6d817bfcf340538114f32b143a91f7993027",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_fereg3.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_flamch.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique des forges/obj_flamch.gif",
+   "blob": "8c29c2dc717d5575c07ad5515d1ede46447fd5ec",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_flamch.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_fuca.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique(s) des steppes/obj_fuca.gif",
+   "blob": "361011273836098e5931c55ba5cb75d66b7730de",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_fuca.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_goegg1.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_goegg1.gif",
+   "blob": "198018ced00eeabd9d29e1ea7017846646d03a05",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_goegg1.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_hlmsos.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique des forges/obj_hlmsos.gif",
+   "blob": "116a793835754ccb099810e3e62fa5a8e6638534",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_hlmsos.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_hotpan.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique volante/obj_hotpan.gif",
+   "blob": "0c6a37c00dd3bc3daa46b9182b91ae741b8a7c29",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_hotpan.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_icedoc.gif": {
+   "depot": "extra",
+   "source": "Objets/obj_icedoc.gif",
+   "blob": "3e7355a4dfda548439d4a5723c99bc790443d2ff",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_icedoc.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_irma2.gif": {
+   "depot": "extra",
+   "source": "Objets/obj_irma2.gif",
+   "blob": "061a03bc23571b4662f66c7eb4559d3a56c39da7",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_irma2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_kabeg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_kabeg2.gif",
+   "blob": "c32fde1b033e91558cfdf47143ea0816b02de8e0",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_kabeg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_loking.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_loking.gif",
+   "blob": "daa36020e43cc5d07c04fdecab104826c701aafb",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_loking.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mameg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_mameg2.gif",
+   "blob": "6961151d79c44bcc60a802f330c82982d581d654",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_mameg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mantic.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mantic.gif",
+   "blob": "a6cdef3a79a6f6fb93d486e69d3ce445caec1479",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mantic.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mantip.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mantip.gif",
+   "blob": "2de6af19447a48b50e3767091cca74ad00104cf4",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mantip.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbaget.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbaget.gif",
+   "blob": "b21d6f40fd49510a4db284f6e60ecce825131013",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbaget.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbalan.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbalan.gif",
+   "blob": "4b3a40e28c43b08529dbd8ac81d53fc1be3fc763",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbalan.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbann.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbann.gif",
+   "blob": "d95c8a653c6e002eaf7836d91ebac4019d7c01a6",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbann.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbeer.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbeer.gif",
+   "blob": "bcdf1a05e988163bf70d33caba196567c53250ea",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbeer.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbeli.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbeli.gif",
+   "blob": "2d7eae692c84e0dc3096ebd6f2c1ae7ca43c9be9",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbeli.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mbrais.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mbrais.gif",
+   "blob": "d859a1fe92c54eb1dfcc4ce36a0122b0ace43e6b",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mbrais.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mencly.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mencly.gif",
+   "blob": "0fc2aeef938d5a6f308b48d0ec9ac0224adab672",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mencly.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mhelp.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mhelp.gif",
+   "blob": "aab2f247e32c1050fe26bccb64d3c80b5168abc8",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mhelp.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_monoch.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique(s) des steppes/obj_monoch.gif",
+   "blob": "2b5a5239a69f3778d7c0f675871dbd6822fe6799",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_monoch.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mouef2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_mouef2.gif",
+   "blob": "094b8373e29d583a00920e13f4132f5501a78a69",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_mouef2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mpdim.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mpdim.gif",
+   "blob": "7c316735b5c3d7e85018ff1939c31c0b36e5f1cd",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mpdim.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_mtime.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_mtime.gif",
+   "blob": "8c9c5d7c58e6dee8c2d1a7efb7b5664f99c96519",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_mtime.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_nuago2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_nuago2.gif",
+   "blob": "e6349f8e86fc8572bcb21f0456211fa19eb3a4b1",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_nuago2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_ourano.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_ourano.gif",
+   "blob": "2ba5efddc8e024e9fbd4a76aa68fc41192c989a5",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_ourano.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_paques.gif": {
+   "depot": "extra",
+   "source": "Objets/obj_paques.gif",
+   "blob": "37acf6b7ba07df19b4cdc07f6172fcbd48aae350",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_paques.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_pigm.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_pigm.gif",
+   "blob": "212da0d1b16e2e6c2093756e0abad506afe37b2a",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_pigm.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_piran.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Maudite/obj_piran.gif",
+   "blob": "04158209adc346ccf0968919d2de088c7f18a51a",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_piran.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_ppoiv.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique des forges/obj_ppoiv.gif",
+   "blob": "06d921b4bb8922cdcba792e6cd09e294cfbf798d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_ppoiv.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_ptime.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_ptime.gif",
+   "blob": "62c780bafdc9f2051e01621e8c99594bc466b80b",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_ptime.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_ptsage.gif": {
+   "depot": "extra",
+   "source": "Objets/obj_ptsage.gif",
+   "blob": "3acdcdd358e53d39436a330a7046bf4a02e32319",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_ptsage.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_quetzu.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_quetzu.gif",
+   "blob": "8adeefe03360b0e8623f33ff5635846d36677759",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_quetzu.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_ration.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique volante/obj_ration.gif",
+   "blob": "962a794273b32ee67512070047b7530916a9eead",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_ration.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_remed2.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_remed2.gif",
+   "blob": "7abc9363f0ed3d055e062316036d507dd235b0f9",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_remed2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_rocky2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_rocky2.gif",
+   "blob": "d3a9811eb44b473c8f7b7cdfbc0cc967dce95664",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_rocky2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_sirain.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_sirain.gif",
+   "blob": "d7e8e39b689e3bf7820cf805a88c7c2e9acbc185",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_sirain.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_smegg.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_smegg.gif",
+   "blob": "81e13f6ac8d2d180a990697652d5ab69cd50765e",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_smegg.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_smegg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_smegg2.gif",
+   "blob": "1bdae8d6bb0d00f51b03f6c90ba2fae78e7085de",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_smegg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_smegg3.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_smegg3.gif",
+   "blob": "00aa74d61159c1ee5098c934aa46163c72836903",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_smegg3.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_smegg4.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_smegg4.gif",
+   "blob": "54e0eb0b260b6d17d3f4938ad3d08a228c602753",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_smegg4.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_stelme.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique de Chen/obj_stelme.gif",
+   "blob": "97931a80241370ef36c62eddbae1b925862638d6",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_stelme.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_stero.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_stero.gif",
+   "blob": "c65b98e169e0e3219533eb281068b5c85a702368",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_stero.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_stzeg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_stzeg2.gif",
+   "blob": "3a484e7525f023f6cd1580b9ba9a6acee64c9c2a",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_stzeg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_tictac.gif": {
+   "depot": "extra",
+   "source": "Objets/Tickets/obj_tictac.gif",
+   "blob": "d97a873e4097d23c5a85131a18df21f5aacab662",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_tictac.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_tix.gif": {
+   "depot": "extra",
+   "source": "Objets/Monnaies/obj_tix.gif",
+   "blob": "46656d66d7e171b42118c6214203cf8a66de0d67",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/icons/obj_tix.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_triceg.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_triceg.gif",
+   "blob": "98dae39d8ba65c6ac5fa5d15424ac8bae2c3d2d2",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_triceg.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_tufeg2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_tufeg2.gif",
+   "blob": "ba9d4a80ad373f799aacebcbba4e7b131d7df863",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_tufeg2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_tufufu.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_tufufu.gif",
+   "blob": "5f31616bb267b0de55b3732210f79079294b8240",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_tufufu.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_vlife.gif": {
+   "depot": "extra",
+   "source": "Objets/Boutique Magique/obj_vlife.gif",
+   "blob": "08d590a07814d133c20d6faa0f2b6b219f907e8a",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_vlife.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_wan2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_wan2.gif",
+   "blob": "594437cd0a44aefce42acb6a500cde1fac597766",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_wan2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_winks2.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_winks2.gif",
+   "blob": "1b1d61d6c3fde297bc6014aa3cdc56b057958786",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/icons/obj_winks2.gif"
+  },
+  "data.dinorpg.com/img/icons/obj_xmase1.gif": {
+   "depot": "extra",
+   "source": "Objets/Oeufs/obj_xmase1.gif",
+   "blob": "a32e0bc29501db367f325b4056e5df737c802a9a",
+   "preuve": "icone",
+   "url": "http://data.dinorpg.com/img/icons/obj_xmase1.gif"
+  },
+  "data.dinorpg.com/img/map/zone_atdark.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_atdark.jpg",
+   "blob": "0664674dccbabe1e613767719c5b4ef25c3cc91d",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_atdark.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_dnwest.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_dnwest.jpg",
+   "blob": "141ea6e005018a66e4e63736a331bb050f1739aa",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_dnwest.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_ileatl.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_ileatl.jpg",
+   "blob": "b83cc681958c94247c493bd04e619422252a1ef6",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_ileatl.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_jungle.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_jungle.jpg",
+   "blob": "23dfb2b63467947a07207fe6b9c3140eb4c0b4e4",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_jungle.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_magnet.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_magnet.jpg",
+   "blob": "4f83dc307c3f9045fbd28f20421f3837a78fb96a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_magnet.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_monisl.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_monisl.jpg",
+   "blob": "3a0d6b491204d42f0ca94464a70e185510c60c66",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_monisl.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_roydin.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_roydin.jpg",
+   "blob": "ed993bef2a579450f9b7557535501aca54c78c62",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_roydin.jpg"
+  },
+  "data.dinorpg.com/img/map/zone_tchaud.jpg": {
+   "depot": "extra",
+   "source": "Lieux/maps_bg/zone_tchaud.jpg",
+   "blob": "07d6b8311d05c7ed259642a0b0372ef216268c02",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/img/map/zone_tchaud.jpg"
+  },
+  "data.dinorpg.com/img/pnj/agathe.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/agathe.swf",
+   "blob": "9383c88d82de37fcdab68291815202603eafbd7e",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/agathe.swf"
+  },
+  "data.dinorpg.com/img/pnj/al_zaimeur.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/al_zaimeur.swf",
+   "blob": "b720cbcfe89282b0af96d3cb70c5c2c2d473d93f",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/al_zaimeur.swf"
+  },
+  "data.dinorpg.com/img/pnj/alien.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/alien.swf",
+   "blob": "d4d0f63f8d1cbae005aa40202cf573a8aaba698a",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/alien.swf"
+  },
+  "data.dinorpg.com/img/pnj/apostoph.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/apostoph.swf",
+   "blob": "3f70a7d07ae3c19f21bc05fd193b595e2d0c2ca7",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/apostoph.swf"
+  },
+  "data.dinorpg.com/img/pnj/arbre.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/arbre.swf",
+   "blob": "a6470907c29bd392139c9e3267d8681885bfa9de",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/arbre.swf"
+  },
+  "data.dinorpg.com/img/pnj/archis.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/archis.swf",
+   "blob": "3327fcad0bea45a95da3bd933f1bfb3f2378e844",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/archis.swf"
+  },
+  "data.dinorpg.com/img/pnj/baobob.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/baobob.swf",
+   "blob": "6cfd9c05ff431bed293f6c6b5e2a6bcd0cde11c9",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/baobob.swf"
+  },
+  "data.dinorpg.com/img/pnj/baofan.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/baofan.swf",
+   "blob": "47162496e7c06718505f5edd7325dc5c5585d1c1",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/baofan.swf"
+  },
+  "data.dinorpg.com/img/pnj/bemol.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/bemol.swf",
+   "blob": "2fd953e69bd8dcb9428074e0bed81d4883c8352a",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/bemol.swf"
+  },
+  "data.dinorpg.com/img/pnj/boulo.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/boulo.swf",
+   "blob": "1410010c47bd2adf6ac59595febe4a6de0b7e5d8",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/boulo.swf"
+  },
+  "data.dinorpg.com/img/pnj/broc.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/broc.swf",
+   "blob": "68a5f7371d48d5e6a83ebef6055f73ed4427a568",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/broc.swf"
+  },
+  "data.dinorpg.com/img/pnj/chen.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/chen.swf",
+   "blob": "67bb5d3e7ba0bcb6dc3d7d0ae7d0685fcf096d9f",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/chen.swf"
+  },
+  "data.dinorpg.com/img/pnj/damas.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/damas.swf",
+   "blob": "d469d60b6aab70fa9c6914a8d0fe4ca03aaa8d81",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/damas.swf"
+  },
+  "data.dinorpg.com/img/pnj/dian.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/dian.swf",
+   "blob": "7e34402a164cad82ba143afa8c54591315b42434",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/dian.swf"
+  },
+  "data.dinorpg.com/img/pnj/dorogon.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/dorogon.swf",
+   "blob": "c1426b64da61a9c3fbb2ca6194b9de1b6c2196de",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/dorogon.swf"
+  },
+  "data.dinorpg.com/img/pnj/elmaster.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/elmaster.swf",
+   "blob": "33b18370662d392283b8a3ef61a9f391b6ed5ec8",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/elmaster.swf"
+  },
+  "data.dinorpg.com/img/pnj/etre.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/etre.swf",
+   "blob": "bfc16d9b6dd35c5652b823547b3948715b1f0996",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/etre.swf"
+  },
+  "data.dinorpg.com/img/pnj/eugene.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/eugene.swf",
+   "blob": "812fd7c86590cb50c49a8316b35cfe9a7fc1de75",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/eugene.swf"
+  },
+  "data.dinorpg.com/img/pnj/filou.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/filou.swf",
+   "blob": "f34a35c89c38a39d99830172368fa7db3a027574",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/filou.swf"
+  },
+  "data.dinorpg.com/img/pnj/fou.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/fou.swf",
+   "blob": "570f6b73de76622552c43d1c8bcd1832c455653f",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/fou.swf"
+  },
+  "data.dinorpg.com/img/pnj/freze.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/freze.swf",
+   "blob": "cef24b8113810eb2994c2d3434d5b4b20c1bc573",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/freze.swf"
+  },
+  "data.dinorpg.com/img/pnj/garde_dnv.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/garde_dnv.swf",
+   "blob": "aec9a9103478c91ab95e6e6808a6310c50c55cb2",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/garde_dnv.swf"
+  },
+  "data.dinorpg.com/img/pnj/gardien.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/gardien.swf",
+   "blob": "9bbdded5f23752b74be1dd28eab6d6ff3e7c9571",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/gardien.swf"
+  },
+  "data.dinorpg.com/img/pnj/grand.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/grand.swf",
+   "blob": "b80677be06c8d5fe71c4e45fa99ab722f816fa06",
+   "preuve": "pnj_grand",
+   "url": "http://data.dinorpg.com/img/pnj/grand.swf"
+  },
+  "data.dinorpg.com/img/pnj/hippo.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/hippo.swf",
+   "blob": "2cdc68360ccd487b576b22f2e9e9edc2cddf0943",
+   "preuve": "pnj_symboles",
+   "url": "http://data.dinorpg.com/img/pnj/hippo.swf"
+  },
+  "data.dinorpg.com/img/pnj/hogan.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/hogan.swf",
+   "blob": "e17532cf04f4d5db3c7c4b018bd88e128b257660",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/hogan.swf"
+  },
+  "data.dinorpg.com/img/pnj/hulot.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/hulot.swf",
+   "blob": "ff185a6adb7a930c4b8086266bd0dd4d15068242",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/hulot.swf"
+  },
+  "data.dinorpg.com/img/pnj/hydargol.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/hydargol.swf",
+   "blob": "ef261b1aa9e8742c0d1eb6acfcb3dcf59ecf16f6",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/hydargol.swf"
+  },
+  "data.dinorpg.com/img/pnj/infirmiere.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/infirmiere.swf",
+   "blob": "a623e29f985eb09924655b6c6ff0d5ed5341777b",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/infirmiere.swf"
+  },
+  "data.dinorpg.com/img/pnj/isabella.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/isabella.swf",
+   "blob": "8a13e8d67db8aaef3a259d70938d4ce040c64905",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/isabella.swf"
+  },
+  "data.dinorpg.com/img/pnj/joveboze.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/joveboze.swf",
+   "blob": "7f2a022bd0764adda19dcff3ec054389d052af53",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/joveboze.swf"
+  },
+  "data.dinorpg.com/img/pnj/lechton.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/lechton.swf",
+   "blob": "cd469b74b5a22bfcee14858f55c64ce3acecb944",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/lechton.swf"
+  },
+  "data.dinorpg.com/img/pnj/mandragore.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/mandragore.swf",
+   "blob": "b02bcaff240ad8451cdaba87d952441b4675e4d7",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/mandragore.swf"
+  },
+  "data.dinorpg.com/img/pnj/merguez.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/merguez.swf",
+   "blob": "021eadd848fecd7e8d1c4dcb5b67a1626adcc0ee",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/merguez.swf"
+  },
+  "data.dinorpg.com/img/pnj/michel.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/michel.swf",
+   "blob": "a07fc47ad16e0e2856e1e2edf52b7f86036e3fe5",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/michel.swf"
+  },
+  "data.dinorpg.com/img/pnj/mineur.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/mineur.swf",
+   "blob": "380793051ac7cb8c984b326118d7a1e6c7a469ee",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/mineur.swf"
+  },
+  "data.dinorpg.com/img/pnj/mmex.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/mmex.swf",
+   "blob": "b5889f6203c21d6389d7b8e3a1fa31f4b26632b8",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/mmex.swf"
+  },
+  "data.dinorpg.com/img/pnj/nox.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/nox.swf",
+   "blob": "bc46bcd6effe600f614faa5b049d878daf2bac02",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/nox.swf"
+  },
+  "data.dinorpg.com/img/pnj/oldbot.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/oldbot.swf",
+   "blob": "44bf5c458cc10ce6678a33a5686bdd83541bf1e1",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/oldbot.swf"
+  },
+  "data.dinorpg.com/img/pnj/omar.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/omar.swf",
+   "blob": "41c0069b943ee84761f0603f0d70e7b9df4a54a7",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/omar.swf"
+  },
+  "data.dinorpg.com/img/pnj/palmier.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/palmier.swf",
+   "blob": "089f6269d72fe9b042a8000456be15095401f5c9",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/palmier.swf"
+  },
+  "data.dinorpg.com/img/pnj/paperboy.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/paperboy.swf",
+   "blob": "4a2d1ed71b27829ba3517e550813c822dc6f7393",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/paperboy.swf"
+  },
+  "data.dinorpg.com/img/pnj/papy.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/papy.swf",
+   "blob": "eded3bd43d6c478a06e94b4d633900756c31bac8",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/papy.swf"
+  },
+  "data.dinorpg.com/img/pnj/paum.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/paum.swf",
+   "blob": "f33cfb843f5d332e88079ff4dcdb9b2ced814b11",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/paum.swf"
+  },
+  "data.dinorpg.com/img/pnj/pilier.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/pilier.swf",
+   "blob": "296487d59342a1abf1aef494591e2c234c760e99",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/pilier.swf"
+  },
+  "data.dinorpg.com/img/pnj/pistache.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/pistache.swf",
+   "blob": "684555a499feaccabaa2676ed97602eeee3ca491",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/pistache.swf"
+  },
+  "data.dinorpg.com/img/pnj/pteroz.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/pteroz.swf",
+   "blob": "ca4311eec523e42cc91ab33d7fa3c89fd5d60e50",
+   "preuve": "pnj_symboles",
+   "url": "http://data.dinorpg.com/img/pnj/pteroz.swf"
+  },
+  "data.dinorpg.com/img/pnj/rhubarbe.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rhubarbe.swf",
+   "blob": "5d1272741dce9d0feed56f8bc174ca403a3ed6dc",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/rhubarbe.swf"
+  },
+  "data.dinorpg.com/img/pnj/rocking.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rocking.swf",
+   "blob": "98241a872bc669adab550aa00dfdffb45b8e99a6",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/rocking.swf"
+  },
+  "data.dinorpg.com/img/pnj/rocky.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rocky.swf",
+   "blob": "5d4c03488e4d8a62691037cbb78c08acaa5236ea",
+   "preuve": "pnj_symboles",
+   "url": "http://data.dinorpg.com/img/pnj/rocky.swf"
+  },
+  "data.dinorpg.com/img/pnj/rodeur.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rodeur.swf",
+   "blob": "91107af84b75f449b4d9affe0ba8b37b22bdb749",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/rodeur.swf"
+  },
+  "data.dinorpg.com/img/pnj/rodeur2.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rodeur2.swf",
+   "blob": "3091b6074e692b002cf03bb676f134086ea82da1",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/rodeur2.swf"
+  },
+  "data.dinorpg.com/img/pnj/rodeur3.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/rodeur3.swf",
+   "blob": "f07c2c5c3b7cfa7c664d009de016010157b45997",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/rodeur3.swf"
+  },
+  "data.dinorpg.com/img/pnj/roi.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/roi.swf",
+   "blob": "c40cdf4aedcf36665f1fe4a23336f09d771dc30e",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/roi.swf"
+  },
+  "data.dinorpg.com/img/pnj/sage_mentos.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/sage_mentos.swf",
+   "blob": "2e2fd437ce7630960b17856f5372c324d78e739b",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/sage_mentos.swf"
+  },
+  "data.dinorpg.com/img/pnj/saul.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/saul.swf",
+   "blob": "5e3d93f062f443c045c61013cee2967a6e2b81f5",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/saul.swf"
+  },
+  "data.dinorpg.com/img/pnj/sgarde.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/sgarde.swf",
+   "blob": "9bd27b051a0597a5ab91dc1a7f843aed1f9dab27",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/sgarde.swf"
+  },
+  "data.dinorpg.com/img/pnj/shaman.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/shaman.swf",
+   "blob": "882366360d305774e79e7212102e5c2fcedec7df",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/shaman.swf"
+  },
+  "data.dinorpg.com/img/pnj/skully.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/skully.swf",
+   "blob": "75b2d25efcf287ac17369a62fe5695b9b8cb277f",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/skully.swf"
+  },
+  "data.dinorpg.com/img/pnj/sofia.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/sofia.swf",
+   "blob": "2b0b223d7e0a80d4f84d1cc5bf01bfbf84f180bc",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/sofia.swf"
+  },
+  "data.dinorpg.com/img/pnj/spelele.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/spelele.swf",
+   "blob": "5ebb0a56a747e2ef948ccdbb0a5519868d1baf74",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/spelele.swf"
+  },
+  "data.dinorpg.com/img/pnj/survivor.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/survivor.swf",
+   "blob": "609de824c62f5126a718c49914873b432d330bed",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/survivor.swf"
+  },
+  "data.dinorpg.com/img/pnj/taurus.swf": {
+   "depot": "extra",
+   "source": "SWF/taurus.swf",
+   "blob": "4dfa6910b34b73c8363870ad8cba28abe826604c",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/img/pnj/taurus.swf"
+  },
+  "data.dinorpg.com/img/pnj/torga.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/torga.swf",
+   "blob": "007611d5ed9365a2dff83e8ce2ba74ed1bc9b36f",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/torga.swf"
+  },
+  "data.dinorpg.com/img/pnj/tourist_grill.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/tourist_grill.swf",
+   "blob": "d585fc153e7108e98de059df200d9484cd3d0a65",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/tourist_grill.swf"
+  },
+  "data.dinorpg.com/img/pnj/trader.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/trader.swf",
+   "blob": "2af33d2f40c94896b7badba5186b2012ba6b5def",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/trader.swf"
+  },
+  "data.dinorpg.com/img/pnj/wteamc.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/wteamc.swf",
+   "blob": "c4d8cffd7671e6bc38251d07ef8e8044546b3c4c",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/wteamc.swf"
+  },
+  "data.dinorpg.com/img/pnj/yakuzi.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/yakuzi.swf",
+   "blob": "1882ac2735ecd1a848c76078db17c19712cdc23d",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/yakuzi.swf"
+  },
+  "data.dinorpg.com/img/pnj/yakuziDisguise.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/yakuziDisguise.swf",
+   "blob": "35e1dc133b5d2939ab05645b9535925cf9ff4d91",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/yakuziDisguise.swf"
+  },
+  "data.dinorpg.com/img/pnj/yakuziFreeze.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/yakuziFreeze.swf",
+   "blob": "2a3e52bbb39b42f55d7e804424ead9cbe01a25cf",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/yakuziFreeze.swf"
+  },
+  "data.dinorpg.com/img/pnj/zenit.swf": {
+   "depot": "extra",
+   "source": "PNJ (SWF)/zenit.swf",
+   "blob": "c9baaf4e1578f4263c1858cdc398852add6bc10d",
+   "preuve": "pnj",
+   "url": "http://data.dinorpg.com/img/pnj/zenit.swf"
+  },
+  "data.dinorpg.com/swf/dino.swf": {
+   "depot": "extra",
+   "source": "SWF/dino.swf",
+   "blob": "55c6204d2f3b78e72cb4d21c43b6eedee72c457e",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/swf/dino.swf"
+  },
+  "data.dinorpg.com/swf/fight.swf": {
+   "depot": "extra",
+   "source": "SWF/fight.swf",
+   "blob": "8b8d8013842445820a7d1538ec848d0ed170c59f",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/swf/fight.swf"
+  },
+  "data.dinorpg.com/swf/map.swf": {
+   "depot": "extra",
+   "source": "SWF/map.swf",
+   "blob": "4034906f63df4306c79b3a4fe3a03d06cdaa4622",
+   "preuve": "swf_map",
+   "url": "http://data.dinorpg.com/swf/map.swf"
+  },
+  "data.dinorpg.com/swf/sdino.swf": {
+   "depot": "extra",
+   "source": "SWF/sdino.swf",
+   "blob": "634beb0c23552c246278a45e457d046337f0ee5b",
+   "preuve": "capture",
+   "url": "http://data.en.dinorpg.com/swf/sdino.swf"
+  },
+  "data.dinorpg.com/swf/smonster.swf": {
+   "depot": "extra",
+   "source": "SWF/smonster.swf",
+   "blob": "03b05f5fe26119967f4b7b885300756d3bf0a5ff",
+   "preuve": "swf_monstres",
+   "url": "http://data.dinorpg.com/swf/smonster.swf"
+  },
+  "data.dinorpg.com/swf/titles.swf": {
+   "depot": "extra",
+   "source": "SWF/titles.swf",
+   "blob": "32169344fa25c246ba59d793911021efac60de9a",
+   "preuve": "capture",
+   "url": "http://data.dinorpg.com/swf/0/titles.swf"
+  }
+ }
+}

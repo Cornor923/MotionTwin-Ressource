@@ -1,0 +1,191 @@
+{
+ "depots": {
+  "extra": {
+   "projet": "eternaltwin/minitroopers/minitroopers-extra",
+   "commit": "7db741384750d24081f4e743b4fbf5d9455d8e1f"
+  }
+ },
+ "preuves": {
+  "swf": "Empreinte identique à celle qu'archive.org a relevée en avril 2022 à cette adresse ; les trois autres SWF du même dossier sont identiques à nos copies d'archive.org.",
+  "empreinte": "Empreinte identique à celle qu'archive.org a relevée pour cette image sur le site du jeu (chemin /img/…, relevé sur des pages de troupes, aux sous-domaines au nom de joueurs non repris ici). Copie du site : 196 des 224 images du même dossier sont identiques à l'archive de Motion Twin ou à nos copies d'archive.org.",
+  "site": "Adresse d'origine inconnue. Copie du site : 196 des 224 images du même dossier sont identiques à l'archive de Motion Twin ou à nos copies d'archive.org, aucune ne les contredit."
+ },
+ "fichiers": {
+  "data.minitroopers.fr/swf/army.swf": {
+   "depot": "extra",
+   "source": "swf-original/army.swf",
+   "blob": "43315c5d9ad6f50f34c1e0f21611edbe2c63969c",
+   "preuve": "swf",
+   "url": "http://data.minitroopers.fr/swf/army.swf?v=2"
+  },
+  "data.minitroopers.com/swf/mini.swf": {
+   "depot": "extra",
+   "source": "swf-original/mini.swf",
+   "blob": "1d9cd9514a825d4282ad2dfe5351061cb30fabb8",
+   "preuve": "swf",
+   "url": "http://data.minitroopers.com/swf/mini.swf?v=1"
+  },
+  "copie-du-site/img/anim_small_chrono.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/anim_small_chrono.gif",
+   "blob": "4fe9046c53e94863a6a94337d82c0b26feb3db87",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/art_congrats.png": {
+   "depot": "extra",
+   "source": "site-elements/img/art_congrats.png",
+   "blob": "837c2a6349ed0555c8a3ff9b6d3a522d571615d4",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/bdefeat.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/bdefeat.gif",
+   "blob": "12395d5359b5d91afa1e5f45774a020fe851ed99",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/bgo.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/bgo.gif",
+   "blob": "f2579afa66905cda4816e969695ab2a11338dcba",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/bgo2.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/bgo2.gif",
+   "blob": "fc0dd029d62332b7fe6b382e8a21edc0c4d9fa91",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/bwin.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/bwin.gif",
+   "blob": "07d84e3230140f7967bb8806883faae952c685a7",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/mode/attic.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mode/attic.jpg",
+   "blob": "7b6c49900ec7234f403d9a18e9cc3877d6686214",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/mode/garden.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mode/garden.jpg",
+   "blob": "8041b3cb25819f5cec9d008cce99dcc539ddb56a",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/mode/road.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mode/road.jpg",
+   "blob": "76970d262661136c51b9715b5568f67aee679c29",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/mode/sewer.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mode/sewer.jpg",
+   "blob": "e6b76b90c0885476614ba3058c80367f7135263c",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/mode/wood.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mode/wood.jpg",
+   "blob": "c4b72f9fa913cf92ca22f1c96775315adc4e24b6",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/token.png": {
+   "depot": "extra",
+   "source": "site-elements/img/token.png",
+   "blob": "85405265059ab87f38c39e9857b3974b9d6b8334",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/top.png": {
+   "depot": "extra",
+   "source": "site-elements/img/top.png",
+   "blob": "8fedef2dbf39da5ac08d5492294685c76c594c60",
+   "preuve": "empreinte"
+  },
+  "copie-du-site/img/art_recruit.png": {
+   "depot": "extra",
+   "source": "site-elements/img/art_recruit.png",
+   "blob": "14cf583dc5ae82189dcedfd2f49f086f1316ef34",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bblock.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/bblock.gif",
+   "blob": "0f4cde1a412dcc1b158cc4ae995757337bb91409",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bblock_bg.png": {
+   "depot": "extra",
+   "source": "site-elements/img/bblock_bg.png",
+   "blob": "c3b44645fcd0c0f6a0deead5eb4b62bc54de5c05",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bblock_right.png": {
+   "depot": "extra",
+   "source": "site-elements/img/bblock_right.png",
+   "blob": "53a154e4ba0d68fda2e144e63d9cc67d7f933ae3",
+   "preuve": "site"
+  },
+  "copie-du-site/img/go.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/go.gif",
+   "blob": "214e60c66f6f4a1eedcfa4925eb667c809f839cc",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bg/attic.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/bg/attic.jpg",
+   "blob": "ab217de1960ba08adc0e0076d3f760311804b967",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bg/garden.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/bg/garden.jpg",
+   "blob": "816eed21f528dab2cbe3c7c0907243256193c508",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bg/road.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/bg/road.jpg",
+   "blob": "cb897b47d642cd7f9b533ad03a30873744ec40f6",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bg/sewer.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/bg/sewer.jpg",
+   "blob": "d690b9bc7afb564dd0033e922a264bc0e9eaf153",
+   "preuve": "site"
+  },
+  "copie-du-site/img/bg/wood.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/bg/wood.jpg",
+   "blob": "f0691366e9e961512010d06c18b9b10dfc3a6db9",
+   "preuve": "site"
+  },
+  "copie-du-site/img/mt/dinorpg_2.jpg": {
+   "depot": "extra",
+   "source": "site-elements/img/mt/dinorpg_2.jpg",
+   "blob": "5e7385116607f0560008cf69584711e20d6519d8",
+   "preuve": "site"
+  },
+  "copie-du-site/img/mt/intrusion.png": {
+   "depot": "extra",
+   "source": "site-elements/img/mt/intrusion.png",
+   "blob": "3d37576ed5f04008e20e1cbe9d3f5337b170c925",
+   "preuve": "site"
+  },
+  "copie-du-site/img/mt/s/intrusion.png": {
+   "depot": "extra",
+   "source": "site-elements/img/mt/s/intrusion.png",
+   "blob": "c198b411253090ae9df12a6d6d197e8e4418861c",
+   "preuve": "site"
+  },
+  "copie-du-site/img/mt/s/kingdom2.gif": {
+   "depot": "extra",
+   "source": "site-elements/img/mt/s/kingdom2.gif",
+   "blob": "9e420d304044114bf8a0732c16d139ebaa5fd1ec",
+   "preuve": "site"
+  }
+ }
+}

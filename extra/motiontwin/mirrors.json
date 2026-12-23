@@ -1,0 +1,20 @@
+{
+ "depots": {
+  "dinocard": {
+   "projet": "eternaltwin/dinocard/dinocard",
+   "commit": "adfe98ab3522af4016a786d571ace232f9ffa5bb"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte SHA-1 identique à la capture d'archive.org à cette adresse (12 novembre 2006)."
+ },
+ "fichiers": {
+  "www.dinocard.net/favicon.ico": {
+   "depot": "dinocard",
+   "source": "public/favicon.ico",
+   "blob": "1cb2c29e6fe6977bc66ce6321b0fd550c8962ceb",
+   "preuve": "capture",
+   "url": "http://www.dinocard.net/favicon.ico"
+  }
+ }
+}

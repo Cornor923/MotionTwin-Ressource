@@ -1,0 +1,47 @@
+{
+ "depots": {
+  "kadokadeo": {
+   "projet": "eternaltwin/kadokadeo/mirror",
+   "commit": "50cb0746bf09b9d2506362b0b7f1a77c22794c3e"
+  }
+ },
+ "preuves": {
+  "interface": "Habillage commun des jeux KadoKado (connexion, score, chiffres), absent de l'archive. Il partage 111 noms brouillés avec le game.swf officiel de Fragocytoz (même outil de brouillage de Motion Twin), et son logo K de 17 × 17 px est identique au pixel près à celui du chargeur de KadoKado capturé par archive.org en 2007. Le dépôt le donne sous trois noms de jeux différents.",
+  "kslash": "Jeu compilé, absent de l'archive. Ses 12 bitmaps et 320 de ses 324 formes sont ceux de gfx.swf et decor.swf du dossier KadoKado/Games/kslash de l'archive Motion Twin. Ses noms d'export sont brouillés comme ceux des SWF compilés que Motion Twin a publiés dans l'archive.",
+  "starfang": "Jeu compilé, absent de l'archive. Ses 11 bitmaps sont les images du dossier KadoKado/Games/starfang de l'archive (recompressées en JPEG) et 93 % de ses grandes courbes vectorielles sont dans les .fla du jeu. Ses noms d'export sont brouillés comme ceux des SWF compilés que Motion Twin a publiés dans l'archive.",
+  "tiananman": "Jeu compilé, absent de l'archive. Son bitmap est une image de gfx.fla du dossier KadoKado/Games/Tianan Man de l'archive (recompressée en JPEG) et toutes ses grandes courbes vectorielles sont dans ce .fla. Ses noms d'export sont brouillés comme ceux des SWF compilés que Motion Twin a publiés dans l'archive.",
+  "xianxiang": "Jeu compilé, absent de l'archive. Ses 16 bitmaps sont les images du dossier KadoKado/Games/xianxiang de l'archive (recompressées en JPEG) et 23 de ses 41 formes sont celles de son gfx.swf. Ses noms d'export sont brouillés comme ceux des SWF compilés que Motion Twin a publiés dans l'archive."
+ },
+ "fichiers": {
+  "copie-du-site/interface_as3.swf": {
+   "depot": "kadokadeo",
+   "source": "kadokao/swf/El_tortuga_Nemesis2.swf",
+   "blob": "6f0227dd92b0f19599e0645dbc4cee69f1e81e45",
+   "preuve": "interface"
+  },
+  "copie-du-site/kslash/K-slash.swf": {
+   "depot": "kadokadeo",
+   "source": "kadokao/swf/K-slash.swf",
+   "blob": "74848f13b6bf6c9a5fe4953c9b258ff0fafecc88",
+   "preuve": "kslash"
+  },
+  "copie-du-site/starfang/Starfang.swf": {
+   "depot": "kadokadeo",
+   "source": "kadokao/swf/Starfang.swf",
+   "blob": "4a692d0f4686ea850b7ef211c290aa7c37b8376d",
+   "preuve": "starfang"
+  },
+  "copie-du-site/tiananman/Tianan_man.swf": {
+   "depot": "kadokadeo",
+   "source": "kadokao/swf/Tianan_man.swf",
+   "blob": "eb394cb25a371f7d4a5097c931e65ef5ce07d7ce",
+   "preuve": "tiananman"
+  },
+  "copie-du-site/xianxiang/Xian-Xiang.swf": {
+   "depot": "kadokadeo",
+   "source": "kadokao/swf/Xian-Xiang.swf",
+   "blob": "e304c6ab7cfcb206739e4e08fe19c9fa74fca5e6",
+   "preuve": "xianxiang"
+  }
+ }
+}

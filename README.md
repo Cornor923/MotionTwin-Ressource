@@ -16,16 +16,18 @@ Twin, pour ce que l'archive n'a pas. La catégorie **Twinoid** réunit les icôn
 (récompenses et pictos, smileys des forums, interface des sites), retrouvées grâce aux dossiers d'icônes des sites et
 aux pages archivées de Pictoid ; les récompenses portent leur nom et leur description, tirés des listes de succès de
 l'archive. S'y ajoutent les boîtes des jeux de la liste de l'accueil de Twinoid, relevées sur ses pages archivées
-dans les quatre langues, de 2011 à 2023. La catégorie **Compléments de l'archive** garde les fichiers des sites de Pioupiouz et de Fever qui manquent
-aux dossiers des jeux dans l'archive. S'y ajoutent les images, SWF et sons des sites des jeux absents de l'archive : Frutiparc (2002),
+dans les quatre langues, de 2011 à 2023. La catégorie **Compléments de l'archive** garde les fichiers des sites de Pioupiouz, DinoRPG,
+Hordes, Fever et KadoKado qui manquent aux dossiers des jeux dans l'archive. S'y ajoutent les images, SWF et sons des sites des jeux absents de l'archive : Frutiparc (2002),
 Mon Lapin (2004), Naturalchimie (2005 ; de sa seconde version, l'archive n'a que le client Flash), Popotamo (2006),
 CroqueMonster, Studio Quiz, Hyperliner, Antiville (2007),
 Carapass, Conquisla (2008), Majority (2010), MotionBall 2, Mini Troopers, Tower Quest (2011, de Carpe
 Ludem, édité par Motion Twin), Arkadeo (2013), Street Writer, Braziball (2014), Drakarnage (2015) et le site de Motion
 Twin (logos, captures, portraits en pixel art de l'équipe…). Chaque fiche donne l'adresse d'origine et la date de
 capture. Ces fichiers sont sous licence Motion Twin (Tower Quest : Carpe Ludem et Motion Twin), pas sous la licence CC
-BY-NC-SA de l'archive (voir `NOTICE`). Naturalchimie est complété par les fichiers du site que l'équipe d'Eternaltwin
-avait copiés avant sa fermeture (musiques, décors, SWF ; dépôt, commit et preuve d'authenticité sur chaque fiche).
+BY-NC-SA de l'archive (voir `NOTICE`). DinoRPG, Hordes, KadoKado, Naturalchimie, Tower Quest, Mini Troopers, Popotamo et
+CroqueMonster sont complétés par les fichiers des sites que l'équipe d'Eternaltwin avait copiés avant leur fermeture
+(musiques, décors, dinoz, icônes, SWF ; dépôt, commit et preuve d'authenticité sur chaque fiche), Naturalchimie aussi par
+Flashpoint et Arquivo.pt.
 
 ![Clips Flash d'Alphabounce](docs/img/apercu.png)
 
@@ -64,22 +66,25 @@ avait copiés avant sa fermeture (musiques, décors, SWF ; dépôt, commit et pr
 
 Parmi les formes vectorielles, 5 905 symboles de `.fla` ont plusieurs images et sont animés (planche SVG).
 
-Hors archive, 14 998 ressources (copies d'archive.org, plus celles du GitLab d'Eternaltwin pour Naturalchimie, sous
+Hors archive, 24 986 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
 licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 
 | Section · jeu | Images | GIF animés | Clips Flash rendus | Formes vectorielles (SVG) | Sons |
 |---|---:|---:|---:|---:|---:|
 | **Compléments de l'archive** | | | | | |
 | Pioupiouz (site) | 4 | 0 | 84 | 667 | 0 |
+| DinoRPG (site) | 529 | 2 | 185 | 6 040 | 0 |
+| Hordes (site) | 787 | 29 | 0 | 0 | 0 |
 | Fever (site) | 1 | 0 | 2 | 2 | 0 |
+| KadoKado (site) | 51 | 0 | 86 | 649 | 0 |
 | **Twinoid** | | | | | |
 | Twinoid | 1 570 | 23 | 0 | 0 | 0 |
 | **Jeux absents de l'archive** | | | | | |
 | Frutiparc | 781 | 6 | 79 | 464 | 4 |
 | Mon Lapin | 207 | 3 | 0 | 0 | 0 |
-| Naturalchimie | 753 | 2 | 259 | 2 478 | 31 |
-| Popotamo | 227 | 2 | 1 | 1 | 0 |
-| CroqueMonster | 456 | 3 | 11 | 765 | 0 |
+| Naturalchimie | 756 | 2 | 268 | 2 548 | 31 |
+| Popotamo | 320 | 3 | 1 | 1 | 0 |
+| CroqueMonster | 461 | 3 | 13 | 865 | 0 |
 | Studio Quiz | 60 | 0 | 121 | 1 546 | 30 |
 | Hyperliner | 82 | 3 | 0 | 0 | 0 |
 | Antiville | 30 | 0 | 11 | 29 | 0 |
@@ -87,14 +92,14 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | Conquisla | 168 | 0 | 0 | 0 | 0 |
 | Majority | 16 | 0 | 0 | 0 | 0 |
 | MotionBall 2 | 83 | 0 | 0 | 0 | 0 |
-| Mini Troopers | 188 | 7 | 48 | 157 | 0 |
+| Mini Troopers | 350 | 10 | 94 | 438 | 0 |
 | Arkadeo | 249 | 2 | 40 | 177 | 0 |
 | Street Writer | 60 | 0 | 0 | 0 | 0 |
 | Braziball | 17 | 0 | 0 | 0 | 0 |
 | Drakarnage | 8 | 0 | 0 | 0 | 0 |
-| Tower Quest | 6 | 0 | 0 | 0 | 0 |
+| Tower Quest | 321 | 0 | 114 | 417 | 9 |
 | **Motion Twin** | | | | | |
-| Site de Motion Twin | 612 | 25 | 392 | 1 616 | 0 |
+| Motion Twin (site) | 612 | 25 | 392 | 1 616 | 0 |
 
 Galaxy55 a aussi **3 modèles 3D** (cosmonaute, foreuse, porte ouverte) et **12 réglages de son LabChirp**. Ses planches
 (`texture.png`, `tiles.png`, `icons.png`) sont découpées en morceaux aux pixels d'origine, nommés d'après le tableur et le
@@ -177,7 +182,8 @@ tools/models.py            modèles 3D (.bae, .md) : maillage, OBJ, aperçu (ren
 tools/fla_items.py         symboles, bitmaps et sons des .fla (xfl.py, fla_bin.py, fla_compose.py, vector_svg.py)
 tools/fla_decoder/         lecteur des .fla binaires repris de eddiemoore/fla-decoder (MIT), avec tools/olefile/ (BSD)
 tools/wayback.py           jeux et sites hors archive copiés d'archive.org (extra/<jeu>/ : relevé, fichiers, sources)
-tools/gitlab_mirror.py     fichiers des sites sauvés par Eternaltwin (extra/<jeu>/mirrors.json : dépôt, commit, empreinte, preuve)
+tools/gitlab_mirror.py     fichiers des sites sauvés par Eternaltwin, Arquivo.pt ou Flashpoint (extra/<jeu>/mirrors.json : origine,
+                           empreinte, preuve)
 tools/twinoid_icons.py     icônes Twinoid copiées d'archive.org (extra/twinoid/ : images, captures, sources, noms) ;
                            --boxes : boîtes des jeux de l'accueil de Twinoid (boxes.json)
 tools/fla_patch.py         corrections de fla-decoder (formes, instances), fla_archive.py (numéros MFC, calques,

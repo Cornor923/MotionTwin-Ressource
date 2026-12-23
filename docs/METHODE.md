@@ -202,7 +202,14 @@ fichier (les deux sont montrés). Chaque animation garde ses délais, sa planche
 
 ### 5.6 Catalogue (`build_catalog.py`, `swf_items.py`)
 
-`gen/` est vidé puis reconstruit à chaque fois. Pour chaque jeu de `games.json` :
+`gen/` est vidé puis reconstruit à chaque fois. Les jeux de l'archive ne dépendent pas les uns des autres : ils sont
+traités à plusieurs en même temps, chacun dans son processus (`MT_JOBS`, quatre au plus par défaut, à baisser si la
+mémoire manque). Les jeux hors archive suivent, un par un dans l'ordre de `games.json`, parce qu'une image déjà vue
+ailleurs se replie sur la fiche qui la porte. Le résultat des jeux de l'archive est gardé dans
+`MT_WORK/catalogue/archive.pickle` : `build_catalog.py --hors-archive` le reprend et ne refait que les jeux de `extra/`,
+quelques minutes au lieu d'une heure quand seul le hors archive change. L'option refuse de partir si le commit ou une
+entrée d'un jeu de l'archive a changé ; après un changement des outils ou des rendus de l'archive, il faut la
+construction complète. Pour chaque jeu :
 - **fichiers de l'archive** sous les dossiers `scan` (moins `exclude`) : images (png, jpg, gif, bmp, ico, webp),
   SVG, sons (mp3, wav, ogg) et `.gal` ; les images sont référencées sur place (`sources/…`), rien n'est copié ;
 - **SWF** : clips rendus, formes SVG, bitmaps et sons exportés, copiés dans `gen/<jeu>/swf/<chemin du SWF>/` ;
@@ -500,7 +507,7 @@ Quiz, Hyperliner, Antiville, Carapass, Conquisla, Fever, Majority, MotionBall 2,
 Arkadeo, Street Writer, Braziball, Drakarnage, Tower Quest et le site de Motion Twin. Pioupiouz, dont l'archive a le
 dossier (intégré depuis), est passé dans la section « Compléments de l'archive » (`pioupiouz_site` dans `games.json`,
 ensemble `pioupiouz` de `wayback.py`, placé après le jeu de l'archive : un fichier identique à celui de l'archive n'est
-noté que sur la fiche de l'archive) ; Arkadeo, Fever et Frutiparc ont eux aussi un dossier dans l'archive, pas encore
+noté que sur la fiche de l'archive) ; Arkadeo et Frutiparc ont eux aussi un dossier dans l'archive, pas encore
 intégré, et y passeront de même. Naturalchimie reste ici : sa première version manque à l'archive, qui n'a de la
 seconde que le client Flash (« Naturalchimie 2 »). Jeux trouvés dans la liste de
 Wikipédia (article Motion Twin) ; Tower Quest, développé par Carpe Ludem et édité par Motion Twin (Muxxu, 2011), est
@@ -564,7 +571,41 @@ l'authentifie. Pour Naturalchimie (`naturalchimie3`, `naturalchimie3-extra`) :
   d'adresse d'origine attestée ;
 - SWF : 9 des 17 du lot sont identiques à l'archive ou à archive.org ; les huit autres sont repris ;
 - écartés : les chiffres `score_*.gif`, `belt_slot.gif` et `bag.png` ajoutés plus tard sans source, les `.xcf`, `.svg`,
-  logos modifiés et images recadrées du projet, les exports FFDec.
+  logos modifiés et images recadrées du projet, les exports FFDec ;
+- deux autres archives publiques passent par le même `mirrors.json` : Flashpoint (zip d'une entrée ; sa copie du site
+  prise en 2022 donne `selector.swf`, `welMc.swf` et le décor `intro/guildian2.jpg`) et Arquivo.pt, l'archive du web
+  portugaise (333 de ses 337 images et SWF du site sont les nôtres, octet pour octet ; les quatre autres sont repris).
+
+DinoRPG (`dinorpg-extra`, ensemble `dinorpg_site`) : 488 fichiers, dont 288 ont l'empreinte qu'archive.org a relevée sur
+le serveur du jeu ; les autres sont nommés par les données officielles (`objects.xml`, `collection.xml`, dialogues) ou
+partagent symboles, images ou code brouillé avec les fichiers authentifiés. Les dinoz sont dans `dino.swf` et
+`sdino.swf`, sans leurs couleurs : le code les peint d'après le clip `palette`. Écartés : gazettes, captures d'écran,
+invocations retravaillées dans Photoshop ou Paint.NET.
+
+Hordes (`myhordes/assets`, ensemble `hordes_site`) : l'archive n'a que les clients Flash, les images du site viennent
+de la copie de `hordes.fr/gfx/` versée dans ce dépôt. 825 images, dont 399 identiques à une capture d'archive.org ; les
+272 dont l'adresse n'est pas attestée sont sous `copie-du-site/`. Dans les deux dossiers où la copie est contredite à la
+même adresse (`icons/`, `loc/de/`), chaque fichier est trié à part. Écartés : 352 captures de joueurs, 20 icônes
+« cassées » fabriquées par le remake (l'objet et un cadre rouge pur), le wiki Twinpedia, les envois de joueurs, une
+couverture de livre Disney pourtant servie par le site ; 427 fichiers restent douteux et ne sont pas repris.
+
+KadoKado (`kadokadeo/mirror`, ensemble `kadokado_site`) : quatre jeux compilés (K-slash, Starfang, Tianan Man,
+Xian-Xiang), reconnus aux bitmaps et aux courbes des sources de l'archive, et l'habillage commun des jeux. Écartés :
+quatre jeux déjà entiers dans l'archive et les 16 jeux d'Arkadeo du même dépôt, chiffrés (clé envoyée par le serveur du
+jeu) : rien n'y est lisible. Seul le chargeur d'Arkadeo de 2021, identique à la capture d'archive.org, est repris.
+
+Jeux absents de l'archive, complétés de la même façon :
+- Tower Quest (`towerquest/mirror`) : 9 musiques (étiquettes ID3 et encodage identiques, noms = thèmes des SWF),
+  `worldMap` et `tdMap` (crédit « CARPE LUDEM », appels au serveur du jeu). Les 83 images du dossier `twinpedia` sont
+  ajoutées sur décision de l'utilisateur, après planche contact : origine probable, pas prouvée une par une, ce que dit
+  leur fiche. Écartés : captures de joueurs et monstres recadrés dans ces captures ;
+- Mini Troopers (`minitroopers-extra`) : `army.swf`, `mini.swf` et 13 images à l'empreinte relevée par archive.org, 14
+  images du même lot (196 des 224 identiques à nos copies) ; `skills.png`, déjà là, est découpée en 140 compétences ;
+- Popotamo (`popotamo-extra`) : 77 lettres du plateau, chargées par `popotamo.js`, et 18 icônes. Écartés : bannières
+  « ePopotamo » du remake, avatars, images d'actualités prises ailleurs ;
+- CroqueMonster (`croquemonster`) : 5 images et le générateur de monstres de mars 2021, seuls fichiers dont archive.org
+  a relevé l'empreinte ; environ 470 images de l'application mobile du remake ne sont pas reprises, faute de preuve ;
+- l'icône du site de Dinocard, identique à la capture d'archive.org, rejoint « Motion Twin (site) ».
 
 Catalogue : collection = site et dossier d'origine ; la fiche donne la licence, l'adresse d'origine, la date de
 capture (et la description d'une récompense), avec un lien vers la copie d'archive.org ou de GitLab. Un fichier identique à une
@@ -588,7 +629,9 @@ de celle-ci (« Aussi dans l'archive : <jeu> : <copie> »).
 
 Une plateforme qui regroupe plusieurs jeux (`parts` de games.json : CaféJeux, KadoKado) déplie ses jeux sous sa ligne
 quand on la choisit ; chaque ressource porte son jeu (`sg`, plus long préfixe de chemin, `parts.py`), l'adresse le
-garde (`#jeu=cafejeux&sous=anticorps`) et la fiche l'affiche (« CaféJeux · Anticorp's »).
+garde (`#jeu=cafejeux&sous=anticorps`) et la fiche l'affiche (« CaféJeux · Anticorp's »). Un sous-jeu sans aucune
+ressource n'a pas de ligne : sous Twinoid, toutes les icônes de dix jeux sont déjà dans l'archive, donc sur les fiches de
+ces jeux.
 
 Miniatures : agrandissement entier en pixels nets pour les petites images matricielles, lissé pour le reste. Thèmes
 clair et sombre selon le système ; mise en page mobile avec volet de filtres.
@@ -754,7 +797,9 @@ encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de mi
 le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
 (planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz). Avec
 Pioupiouz et Naturalchimie 2 (71 471 ressources) : `gen/` 1 527 Mo, `catalog.js` 39 Mo ; le premier passage de
-`build_catalog.py` a pris 4 h 40.
+`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (87 720 ressources) : environ une heure pour
+les jeux de l'archive, quatre à la fois, puis une dizaine de minutes pour le hors archive, seule partie refaite par
+`--hors-archive` ; `catalog.js` 51 Mo.
 
 ## 13. Historique
 
@@ -982,3 +1027,16 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
 4. 62 734 ressources dans l'archive, 14 998 hors archive, 77 732 en tout ; `catalog.js` 43 Mo.
 5. Page : jeux par ordre alphabétique dans chaque section ; la colonne de gauche ne bouge plus au clic (`keepPlace`,
    `app.js` : le bouton cliqué reste à la même hauteur, position gardée aussi en fermant le volet sur mobile).
+
+**2026-12-23** — ce que le GitLab d'Eternaltwin a de plus que l'archive (§5.10) :
+1. Nouveaux ensembles dans « Compléments de l'archive » : DinoRPG (site) 6 756 fiches (dinoz, monstres, lieux,
+   objets), Hordes (site) 816, KadoKado (site) 786. Une image identique à celle de l'archive est notée
+   sur la fiche de l'archive.
+2. Ensembles complétés : Tower Quest (861 fiches au lieu de 6, dont 9 musiques), Mini Troopers (892),
+   Popotamo (325), CroqueMonster (1 342), Arkadeo (468), site de Motion Twin (icône de Dinocard).
+   Naturalchimie (3 605) reçoit sept fichiers de Flashpoint et d'Arquivo.pt.
+3. Construction : jeux de l'archive en parallèle (`MT_JOBS`) et `--hors-archive` ; les fiches de l'archive sont restées
+   les mêmes, comparées une par une à celles de la construction précédente.
+4. Page : une sous-catégorie sans ressource n'a plus de ligne (dix sous Twinoid, dont toutes les images sont sur les
+   fiches des jeux de l'archive).
+5. 62 734 ressources dans l'archive, 24 986 hors archive, 87 720 en tout ; `catalog.js` 51 Mo.

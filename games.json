@@ -711,7 +711,7 @@
       "summary": "Survie à plusieurs dans une ville assiégée par les zombies.",
       "notes": [
         "Pas de son dans l'archive.",
-        "Seuls les clients Flash (carte, exploration, attaque) sont dans l'archive, pas le site."
+        "Seuls les clients Flash (carte, exploration, attaque) sont dans l'archive, pas le site : voir « Hordes (site) »."
       ],
       "scan": ["fla/map/img"],
       "swf": [
@@ -1190,7 +1190,7 @@
       "folder": "DinoRPG",
       "summary": "Jeu de rôle en ligne : élever et faire combattre ses dinoz à travers Dinoland.",
       "notes": [
-        "Les dinoz eux-mêmes ne sont pas dans l'archive (le jeu charge leur SWF à part) : ici les portraits animés des PNJ, les combats, la carte et les donjons.",
+        "Les dinoz eux-mêmes ne sont pas dans l'archive (le jeu charge leur SWF à part) mais dans « DinoRPG (site) » : ici les portraits animés des PNJ, les combats, la carte et les donjons.",
         "Quelques PNJ et monstres parodient des personnages connus (Monstre en spaghettis volant…) : dessins de Motion Twin, gardés.",
         "Exclues : les images d'autres auteurs gardées comme modèles dans PNJ_01.fla (capture de Goldorak, créatures peintes, croquis) et les symboles qui les posent.",
         "Pas de son dans l'archive."
@@ -1581,7 +1581,7 @@
       "fetch": ["KadoKado/Games/Alphabounce"],
       "summary": "Site de mini-jeux à score.",
       "notes": [
-        "Seul Alphabounce est intégré pour l'instant.",
+        "Seul Alphabounce est intégré pour l'instant ; quatre autres jeux compilés sont dans « KadoKado (site) ».",
         "Pas de son dans l'archive."
       ],
       "scan": ["Games/Alphabounce"],
@@ -1689,13 +1689,14 @@
       "fetch": [],
       "local": "extra/naturalchimie",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org, du GitLab d'Eternaltwin, de Flashpoint ou d'Arquivo.pt, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Naturalchimie (V1 2005, V2 2010), jeu de réflexion d'alchimie : interface, inventaire, ingrédients, écoles, SWF du jeu (versions française et anglaise, Naturalchemist).",
       "notes": [
         "La première version est absente de l'archive Motion Twin, et de la seconde l'archive n'a que le client Flash (« Naturalchimie 2 ») : copies des fichiers servis par les sites, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
         "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
         "Complété par ce que l'équipe d'Eternaltwin avait copié depuis le site avant sa fermeture (dépôts GitLab naturalchimie3 et naturalchimie3-extra, commit épinglé) : 13 musiques, 47 décors de lieux, huit SWF, 36 images ; seulement les fichiers d'origine, pas ceux que ce projet a redessinés ; la fiche donne la copie et ce qui l'authentifie.",
+        "Sept fichiers viennent de deux autres archives publiques : deux SWF et un décor de la copie du site prise par Flashpoint en 2022, quatre images d'Arquivo.pt, l'archive du web portugaise.",
         "Musiques composées par Zotho Lhun, quatorze en tout ; titres tirés des étiquettes des fichiers. « cup » est celle de la Coupe des écoles.",
         "Sons introuvables : le jeu en chargeait 17 depuis data.naturalchimie.com/sfx/, qu'aucune source connue n'a gardés. Rideau de fin de partie : interface_endgame, shake ; panneau d'effet : interface_in, interface_out ; récolte des objets : wombat_dent2 ; wombat : wombat_loop, wombat_dent1, wombat_dent2 ; autres : special_start, special_loop, dynamite, protoplop, inversion, inversion_chorus, chute_accentue, arcelectrique, congelation, vent."
       ],
@@ -1728,15 +1729,16 @@
       "fetch": [],
       "local": "extra/popotamo",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Popotamo, jeu de lettres multijoueur : interface, plateau, options, récompenses, ligues, smileys (versions française et anglaise).",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Popotamo, jeu de lettres multijoueur : interface, plateau, lettres du plateau, options, récompenses, ligues, smileys (versions française et anglaise).",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Complété par ce que l'équipe d'Eternaltwin avait copié depuis le site (dépôt GitLab popotamo-extra, commit épinglé) : 77 lettres du plateau et 18 icônes ; les bannières de leur remake, les captures d'écran et les images de tiers sont écartées ; la fiche donne la copie et ce qui l'authentifie."
       ],
       "scan": [""],
-      "collections": {}
+      "collections": {"popotamo.com/gfx/game/letters": "Lettres du plateau", "copie-du-site/images": "Copie du site", "copie-du-site/pages": "Copie du site"}
     },
     {
       "id": "croquemonster",
@@ -1746,12 +1748,13 @@
       "fetch": [],
       "local": "extra/croquemonster",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "CroqueMonster, jeu de gestion d'une agence de monstres : interface, icônes, illustrations, actualités, forum, support, SWF du jeu.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Complété par 5 images et un SWF dont archive.org a relevé l'empreinte sans en garder la copie : ils viennent du dépôt GitLab du remake d'Eternaltwin (commit épinglé), à l'octet près ; la fiche donne la copie et ce qui l'authentifie."
       ],
       "scan": [""],
       "collections": {}
@@ -1811,6 +1814,106 @@
       "collections": {}
     },
     {
+      "id": "dinorpg_site",
+      "name": "DinoRPG (site)",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/dinorpg",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "DinoRPG, jeu de rôle en ligne : fichiers du jeu et du site qui manquent au dossier DinoRPG de l'archive (dinoz, monstres, combats, personnages, icônes, récompenses, fonds).",
+      "notes": [
+        "Complète le dossier DinoRPG de l'archive Motion Twin : fichiers que l'équipe d'Eternaltwin avait copiés depuis le jeu (dépôt GitLab dinorpg-extra, commit épinglé). Chaque fiche dit ce qui authentifie le fichier.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Adresse d'origine donnée seulement quand elle est attestée (archive.org, code ou données du jeu) ; sinon le fichier est rangé sous copie-du-site/.",
+        "Les dinoz (`dino.swf` : clips `zeMonster` et `pet`, une image par race ou par posture) sont sans leurs couleurs : le jeu les peint d'après le clip `palette`. Le carré rouge est le cadre du portrait, posé par Motion Twin dans le SWF.",
+        "Écartés : invocations refaites d'après le SWF des combats, captures d'écran (personnages, quêtes), gazettes des joueurs ; un fichier déjà dans l'archive ou ailleurs dans le catalogue n'est pas repris."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "hordes_site",
+      "name": "Hordes (site)",
+      "year": 2008,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/hordes",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : images du site copiées par l'équipe d'Eternaltwin (dépôt GitLab), sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Images du site de Hordes (Die2Nite, Zombinoia, Die Verdammten) : icônes d'objets, ville et carte, bandeaux, affiches et fonds d'écran.",
+      "notes": [
+        "Complète le dossier Hordes de l'archive Motion Twin, qui n'a que les clients Flash : copies du GitLab public d'Eternaltwin (myhordes/assets), à un commit épinglé ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "L'adresse d'origine n'est donnée que si archive.org ou le code du jeu l'atteste ; les autres fichiers sont rangés sous copie-du-site/. Captures de joueurs, wiki, envois de joueurs, retouches du remake et images de tiers écartés."
+      ],
+      "scan": [""],
+      "collections": {
+        "copie-du-site": "Divers",
+        "copie-du-site/gfx/icons": "Icônes",
+        "copie-du-site/gfx/map": "Carte",
+        "copie-du-site/gfx/design": "Interface",
+        "copie-du-site/gfx/sections": "Bandeaux des rubriques",
+        "copie-du-site/gfx/menu": "Menu",
+        "copie-du-site/gfx/books": "Papiers et écrits",
+        "copie-du-site/gfx/arma": "Arma",
+        "copie-du-site/gfx/art": "Illustrations",
+        "copie-du-site/gfx/fonts": "Chiffres",
+        "copie-du-site/gfx/bank": "Banque",
+        "copie-du-site/gfx/wallpapers": "Fonds d'écran",
+        "copie-du-site/gfx/teasing": "Annonces",
+        "copie-du-site/gfx/mail": "Courriels",
+        "copie-du-site/gfx/forum": "Forum",
+        "copie-du-site/gfx/screen": "Écrans",
+        "copie-du-site/gfx/loc/fr": "Images en français",
+        "copie-du-site/gfx/loc/en": "Images en anglais",
+        "copie-du-site/gfx/loc/de": "Images en allemand",
+        "copie-du-site/gfx/loc/es": "Images en espagnol",
+        "data.die2nite.com": "Divers",
+        "data.die2nite.com/gfx/icons": "Icônes",
+        "data.die2nite.com/gfx/map": "Carte",
+        "data.die2nite.com/gfx/design": "Interface",
+        "data.die2nite.com/gfx/sections": "Bandeaux des rubriques",
+        "data.die2nite.com/gfx/menu": "Menu",
+        "data.die2nite.com/gfx/books": "Papiers et écrits",
+        "data.die2nite.com/gfx/art": "Illustrations",
+        "data.die2nite.com/gfx/loc/en": "Images en anglais",
+        "data.dieverdammten.de": "Divers",
+        "data.dieverdammten.de/gfx/design": "Interface",
+        "data.dieverdammten.de/gfx/loc/de": "Images en allemand",
+        "data.hordes.fr": "Divers",
+        "data.hordes.fr/gfx/icons": "Icônes",
+        "data.hordes.fr/gfx/design": "Interface",
+        "data.hordes.fr/gfx/sections": "Bandeaux des rubriques",
+        "data.hordes.fr/gfx/menu": "Menu",
+        "data.hordes.fr/gfx/art": "Illustrations",
+        "data.hordes.fr/gfx/wallpapers": "Fonds d'écran",
+        "data.hordes.fr/gfx/screen": "Écrans",
+        "data.hordes.fr/gfx/loc/fr": "Images en français",
+        "data.zombinoia.com": "Divers",
+        "data.zombinoia.com/gfx/loc/es": "Images en espagnol",
+        "die2nite.com": "Divers",
+        "die2nite.com/img/icons": "Icônes",
+        "die2nite.com/gfx/art": "Illustrations",
+        "die2nite.com/gfx/loc/en": "Images en anglais",
+        "dieverdammten.de": "Divers",
+        "dieverdammten.de/gfx/loc/de": "Images en allemand",
+        "hordes.fr": "Divers",
+        "hordes.fr/gfx/icons": "Icônes",
+        "hordes.fr/gfx/sections": "Bandeaux des rubriques",
+        "hordes.fr/gfx/menu": "Menu",
+        "hordes.fr/gfx/art": "Illustrations",
+        "hordes.fr/gfx/fonts": "Chiffres",
+        "hordes.fr/gfx/teasing": "Annonces",
+        "hordes.fr/gfx/screen": "Écrans",
+        "hordes.fr/gfx/loc/fr": "Images en français",
+        "zombinoia.com": "Divers",
+        "zombinoia.com/gfx/icons": "Icônes",
+        "zombinoia.com/gfx/loc/es": "Images en espagnol"
+      }
+    },
+    {
       "id": "carapass",
       "name": "Carapass",
       "year": 2008,
@@ -1865,6 +1968,37 @@
       "collections": {}
     },
     {
+      "id": "kadokado_site",
+      "name": "KadoKado (site)",
+      "year": 2004,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/kadokado",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "KadoKado, site de mini-jeux à score : jeux compilés et habillage commun qui manquent à l'archive.",
+      "notes": [
+        "L'archive Motion Twin n'a de ces jeux que les sources : les SWF compilés et l'habillage commun viennent de ce que l'équipe d'Eternaltwin avait mis sur son GitLab (dépôt kadokadeo/mirror, commit épinglé). Aucune capture d'archive.org identique n'a été trouvée : chaque fiche donne ce qui authentifie le fichier.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Pas de son dans ces fichiers."
+      ],
+      "scan": [""],
+      "parts": [
+        {"id": "kslash", "name": "K-slash", "path": "copie-du-site/kslash"},
+        {"id": "starfang", "name": "Starfang", "path": "copie-du-site/starfang"},
+        {"id": "tiananman", "name": "Tianan Man", "path": "copie-du-site/tiananman"},
+        {"id": "xianxiang", "name": "Xian-Xiang", "path": "copie-du-site/xianxiang"}
+      ],
+      "root_part": "Interface commune",
+      "collections": {
+        "copie-du-site": "Interface commune",
+        "copie-du-site/kslash": "K-slash",
+        "copie-du-site/starfang": "Starfang",
+        "copie-du-site/tiananman": "Tianan Man",
+        "copie-du-site/xianxiang": "Xian-Xiang"
+      }
+    },
+    {
       "id": "majority",
       "name": "Majority",
       "year": 2010,
@@ -1908,15 +2042,19 @@
       "fetch": [],
       "local": "extra/minitroopers",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Mini Troopers, gestion d'une armée de petits soldats : interface, boutons, SWF du jeu (serveurs français, anglais, allemand et espagnol).",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Mini Troopers, gestion d'une armée de petits soldats : interface, boutons, compétences, fonds de combat, SWF du jeu (dont les soldats), serveurs français, anglais, allemand et espagnol.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Complété par ce que l'équipe d'Eternaltwin avait copié depuis le site (dépôt GitLab minitroopers-extra, commit épinglé) : army.swf, mini.swf et 27 images ; les découpes et exports faits par ce projet sont écartés ; la fiche donne la copie et ce qui l'authentifie."
       ],
       "scan": [""],
-      "collections": {}
+      "sheets": [
+        {"file": "data.minitroopers.fr/img/skills.png", "slices": [{"name": "compétence", "rect": [0, 0, 30, 30], "cols": 20, "rows": 7}]}
+      ],
+      "collections": {"copie-du-site/img": "Copie du site"}
     },
     {
       "id": "arkadeo",
@@ -1926,12 +2064,13 @@
       "fetch": [],
       "local": "extra/arkadeo",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Arkadeo, portail de mini-jeux de Twinoid : interface du site, images des jeux et des ligues, SWF.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Le chargeur de juillet 2021 vient de ce que l'équipe d'Eternaltwin avait mis sur son GitLab (dépôt kadokadeo/mirror, commit épinglé) ; il est identique à la capture d'archive.org. Les 16 jeux compilés du même dépôt sont chiffrés : aucun dessin ni son n'en est lisible."
       ],
       "scan": [""],
       "collections": {}
@@ -1998,16 +2137,30 @@
       "fetch": [],
       "local": "extra/towerquest",
       "section": "jeux",
-      "license": {"name": "Licence Carpe Ludem / Motion Twin", "holder": "Carpe Ludem / Motion Twin", "note": "© Carpe Ludem (développeur) et Motion Twin (éditeur), hors archive : copie d'archive.org, pas sous CC BY-NC-SA 4.0"},
-      "summary": "Tower Quest, tower defense multijoueur développé par Carpe Ludem et édité par Motion Twin sur Muxxu (2011) : icône du site, bannières de Muxxu, boîte de l'accueil de Twinoid et vignette des actualités de Motion Twin.",
+      "license": {"name": "Licence Carpe Ludem / Motion Twin", "holder": "Carpe Ludem / Motion Twin", "note": "© Carpe Ludem (développeur) et Motion Twin (éditeur), hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Tower Quest, tower defense multijoueur développé par Carpe Ludem et édité par Motion Twin sur Muxxu (2011) : musiques, carte du monde et niveaux (SWF), personnages, tours, récompenses et interface, icône du site, bannières de Muxxu, boîte de l'accueil de Twinoid et vignette des actualités de Motion Twin.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par towerquest.muxxu.com, data.muxxu.com (bannières), twinoid.com (boîte de la liste des jeux) et data.motion-twin.com (vignette des actualités), gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Développé par Carpe Ludem, édité par Motion Twin : ni licence Motion Twin seule, ni CC BY-NC-SA 4.0.",
-        "Peu de fichiers capturés : les pages du jeu demandaient une connexion. Écartés : towerquest.com, jamais le site du jeu (d'autres sociétés en 2004 et à partir de 2013), et la page de fermeture de 2023 (logo de Motion Twin seul).",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), de 2011 à 2022 ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Peu de fichiers capturés par archive.org : les pages du jeu demandaient une connexion. Écartés : towerquest.com, jamais le site du jeu (d'autres sociétés en 2004 et à partir de 2013), et la page de fermeture de 2023 (logo de Motion Twin seul).",
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), de 2011 à 2022 ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Complété par ce que l'équipe d'Eternaltwin avait copié depuis le site avant sa fermeture (dépôt GitLab towerquest/mirror, commit épinglé) : 9 musiques, les deux SWF du jeu et 83 images (portraits, tours, récompenses, interface) ; ces images viennent très probablement du site, sans preuve extérieure pour chacune ; les captures de joueurs du même dépôt sont écartées ; la fiche donne la copie et ce qui l'authentifie."
       ],
       "scan": [""],
-      "collections": {"twinoid.com/file": "Boîte de l'accueil de Twinoid"}
+      "collections": {
+        "twinoid.com/file": "Boîte de l'accueil de Twinoid",
+        "copie-du-site/mp3": "Musiques",
+        "copie-du-site/img": "Images diverses",
+        "copie-du-site/img/Chars": "Personnages",
+        "copie-du-site/img/Blobs": "Blobs",
+        "copie-du-site/img/Towers/mini": "Tours",
+        "copie-du-site/img/Rewards": "Récompenses",
+        "copie-du-site/img/Stats": "Caractéristiques",
+        "copie-du-site/img/Menu": "Menu",
+        "copie-du-site/img/Interface": "Interface",
+        "copie-du-site/swf/worldMap.v45.swf": "Carte du monde (SWF)",
+        "copie-du-site/swf/tdMap.version94.swf": "Niveaux de défense (SWF)"
+      }
     },
     {
       "id": "motiontwin",
@@ -2017,7 +2170,7 @@
       "fetch": [],
       "local": "extra/motiontwin",
       "section": "site",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Site de Motion Twin : logos et captures des jeux, icônes des sites, actualités, blog, support, dossier de presse, publicités, portraits en pixel art de l'équipe.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",

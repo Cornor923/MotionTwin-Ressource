@@ -25,7 +25,9 @@ Catalogue web des ressources graphiques et sonores **officielles** de jeux Motio
 python tools/rebuild.py --fetch     # archive seule : suffit pour afficher la page
 python tools/serve.py               # http://127.0.0.1:8642/ sans cache
 python tools/rebuild.py             # chaîne complète (numpy + Pillow, FFDec + Java), ~45 min la première fois
-python tools/build_catalog.py       # catalogue seul, si les exports et rendus de MT_WORK existent
+python tools/build_catalog.py       # catalogue seul, si les exports et rendus de MT_WORK existent (MT_JOBS=3 si la mémoire manque)
+python tools/build_catalog.py --hors-archive   # seulement extra/ : reprend les jeux de l'archive de la dernière construction complète
+python tools/gitlab_mirror.py [id…]  # copies d'Eternaltwin, d'Arquivo.pt et de Flashpoint décrites par extra/<id>/mirrors.json
 python tools/render_symbols.py <MT_WORK/x> <MT_WORK/render/x> id,id   # refaire quelques clips
 python tools/swf_inventory.py <f.swf>   # que contient un SWF (sons, bitmaps, symboles exportés)
 python tools/swf_diff.py <principal.swf> <autre.swf>   # clips différents entre deux versions
