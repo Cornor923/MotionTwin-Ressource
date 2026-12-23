@@ -63,7 +63,7 @@ MT.frameDelay = (item, frame) => {
 
 MT.fileName = (item, ext) => {
   const base = item.n.replace(/[^\w.-]+/g, '_');
-  return `${item.g}_${base}${ext}`;
+  return `${item.of || item.g}_${base}${ext}`;
 };
 
 MT.copy = async (text, message) => {
@@ -91,7 +91,7 @@ MT.loadImage = (src) => new Promise((resolve, reject) => {
 });
 
 MT.attribution = (item) => {
-  const own = MT.catalog.games.find((g) => g.id === item.g).license;  // hors archive : licence propre au jeu
+  const own = MT.catalog.games.find((g) => g.id === (item.of || item.g)).license;  // hors archive : licence propre au jeu
   const lic = own ? own.name : `${MT.catalog.license.name} ${MT.catalog.license.url}`;
   const holder = (own && own.holder) || 'Motion Twin';
   return `« ${item.n} » – ${MT.gameName(item.g, item.sg)}, © ${holder} (${item.u}) – ${lic}`;

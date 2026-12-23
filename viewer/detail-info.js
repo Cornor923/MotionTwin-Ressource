@@ -1,13 +1,15 @@
 // Panneau d'informations de la fenêtre de détail.
 MT.detailInfo = (item, $) => {
   const el = MT.el;
-  const game = MT.catalog.games.find((g) => g.id === item.g);
+  const game = MT.catalog.games.find((g) => g.id === (item.of || item.g));  // ensemble d'origine : licence, origines
+  const shown = MT.catalog.games.find((g) => g.id === item.g);
   $('d-name').textContent = item.n;
   $('d-badges').replaceChildren(
     el('span', { class: `badge t-${item.t}`, text: MT.TYPES[item.t].label }),
-    el('span', { class: 'badge plain', text: `${MT.gameName(item.g, item.sg)} (${game.year})` }));
+    el('span', { class: 'badge plain', text: MT.gameName(item.g, item.sg) + (shown.year ? ` (${shown.year})` : '') }));
 
   const rows = [['Collection', item.c]];
+  if (item.of) rows.push(['Ensemble', game.name]);
   if (item.w) {
     const k = MT.renderScale(item);
     rows.push(['Dimensions', k > 1

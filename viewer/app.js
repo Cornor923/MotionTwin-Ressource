@@ -66,7 +66,7 @@ MT.load(() => {
     $('f-games').replaceChildren(  // une section (archive, hors archive) : titre cliquable, puis ses jeux
       row('tous', 'Tous', total, !s.game && !s.sec, () => update({ sec: '', game: '', sub: '', coll: '' })),
       ...Object.entries(MT.SECTIONS).flatMap(([key, label]) => {
-        const games = MT.catalog.games.filter((g) => MT.sectionOf(g) === key);
+        const games = MT.catalog.games.filter((g) => MT.sectionOf(g) === key && !g.hidden);
         if (!games.length) return [];
         const n = games.reduce((a, g) => a + (f.games[g.id] || 0), 0);
         return [row(`section ${key}`, label, n, s.sec === key && !s.game,
@@ -75,8 +75,10 @@ MT.load(() => {
       }));
     const game = MT.catalog.games.find((g) => g.id === s.game);
     $('f-game-info').replaceChildren(...(game ? [
-      el('p', { text: `${game.summary} (${game.year})` }),
+      el('p', { text: game.summary + (game.year ? ` (${game.year})` : '') }),
       el('ul', {}, game.notes.map((note) => el('li', { text: note }))),
+    ] : s.sec === 'captures' ? [
+      el('p', { text: 'Écrans des jeux, de l’archive et hors archive : chaque fiche donne son ensemble et sa licence.' }),
     ] : s.sec && s.sec !== 'archive' ? [
       el('p', { text: 'Hors de l’archive officielle : copies que la Wayback Machine (archive.org) a gardées des '
         + 'fichiers servis par les sites de Motion Twin, sous licence Motion Twin (Tower Quest : Carpe Ludem et '
@@ -156,9 +158,9 @@ MT.load(() => {
 
   const c = MT.catalog;
   const part = (inside) => {  // archive officielle ou hors archive : nombre de ressources et jeux
-    const games = c.games.filter((g) => (MT.sectionOf(g) === 'archive') === inside);
+    const games = c.games.filter((g) => !g.capture && (MT.sectionOf(g) === 'archive') === inside);
     const ids = new Set(games.map((g) => g.id));
-    const n = c.items.filter((i) => ids.has(i.g)).length.toLocaleString('fr-FR');
+    const n = c.items.filter((i) => ids.has(i.of || i.g)).length.toLocaleString('fr-FR');
     return ` · ${n} ressources · ${games.map((g) => g.name).join(', ')}`;
   };
   $('source-line').replaceChildren('Archive officielle ',

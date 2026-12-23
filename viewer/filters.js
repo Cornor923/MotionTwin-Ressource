@@ -2,9 +2,11 @@
 MT.state = { q: '', sec: '', game: '', sub: '', types: new Set(), coll: '', sort: 'coll', anim: false, noShapes: false, bg: 'checker',
   thumb: 136 };
 
-// sections de la liste des jeux : l'archive, puis le hors archive (copies d'archive.org, `section` de games.json)
+// sections de la liste des jeux : l'archive, le hors archive (copies d'archive.org, `section` de games.json), puis les
+// captures de tous les ensembles (captures.js)
 MT.SECTIONS = { archive: 'Archive Motion Twin', complements: 'Hors archive · Compléments de l’archive',
-  twinoid: 'Hors archive · Twinoid', jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin' };
+  twinoid: 'Hors archive · Twinoid', jeux: 'Hors archive · Jeux absents de l’archive', site: 'Hors archive · Motion Twin',
+  captures: 'Captures de jeux' };
 MT.sectionOf = (game) => game.section || 'archive';
 
 // liste des jeux : ordre des sections, puis alphabétique (jeux, et jeux d'une plateforme) ; la grille suit le même ordre
@@ -16,6 +18,7 @@ MT.sortGames = (games) => {
 };
 
 MT.prepare = () => {
+  MT.groupCaptures();
   MT.sortGames(MT.catalog.games);
   const order = Object.fromEntries(MT.catalog.games.map((g, i) => [g.id, i]));
   const sections = Object.fromEntries(MT.catalog.games.map((g) => [g.id, MT.sectionOf(g)]));
