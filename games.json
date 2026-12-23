@@ -1657,7 +1657,7 @@
       "notes": [
         "Absent de l'archive Motion Twin : fichiers rassemblés par l'équipe d'Eternaltwin (dépôt GitLab motion-twin-websites, commit épinglé) ; chaque fiche donne la copie, l'adresse d'origine et ce qui l'authentifie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Seuls les fichiers dont l'origine est prouvée sont repris : empreinte identique à une capture d'archive.org à l'adresse d'origine."
+        "Seuls les fichiers dont l'origine est prouvée sont repris : empreinte identique à une capture d'archive.org à l'adresse d'origine ; seule exception, signalée : le bandeau « ERROR 404 » de MiniTroopers."
       ],
       "scan": [""],
       "parts": [
@@ -1687,6 +1687,7 @@
         {"id": "uppercup", "name": "Uppercup Football", "path": "uppercup"}
       ],
       "collections": {
+        "minitroopers/copie-du-site": "Bandeau « ERROR 404 » (origine non prouvée)",
         "alphabounce/alphabounce.com/favicon.ico": "Favicons",
         "alphabounce/data.twinoid.com": "Captures de la fiche officielle",
         "alphabounce/imgup.motion-twin.com": "Captures de la fiche officielle",
@@ -1886,15 +1887,16 @@
       "fetch": [],
       "local": "extra/studioquiz",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Studio Quiz, jeu de quiz multijoueur (version Muxxu de 2011) : interface et SWF du jeu.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Sons (origine non prouvée) : 13 MP3 de la reprise « DirectQuiz » (dépôt d'Eternaltwin), dont un montage et une retouche de sons du jeu ; rien ne confirme que les autres viennent de Motion Twin."
       ],
       "scan": [""],
-      "collections": {}
+      "collections": {"copie-du-site": "Sons (origine non prouvée)"}
     },
     {
       "id": "hyperliner",
@@ -2311,15 +2313,16 @@
       "fetch": [],
       "local": "extra/motionball2",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "MotionBall 2, jeu de réflexion (Muxxu) : interface, Fruticard, SWF du jeu.",
       "notes": [
         "Absent de l'archive Motion Twin : copies des fichiers servis par le site, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Sons (origine non prouvée) : 10 MP3 tirés d'un portage de MotionBall 2 (dépôt d'Eternaltwin) ; aucun original trouvé, rien ne confirme qu'ils viennent de Motion Twin."
       ],
       "scan": [""],
-      "collections": {}
+      "collections": {"copie-du-site": "Sons (origine non prouvée)"}
     },
     {
       "id": "minitroopers",
@@ -2466,6 +2469,115 @@
       ],
       "scan": [""],
       "collections": {}
+    },
+    {
+      "id": "captures",
+      "name": "Captures d'origine non prouvée",
+      "year": 2011,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/captures",
+      "section": "captures",
+      "license": {
+        "name": "Licence Motion Twin",
+        "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"
+      },
+      "summary": "Captures tirées des métadonnées Twinoid rassemblées par l'équipe d'Eternaltwin, d'origine non prouvée.",
+      "notes": [
+        "Absent de l'archive Motion Twin : dépôt GitLab motion-twin-websites d'Eternaltwin, commit épinglé.",
+        "Surtout les versions allemandes et espagnoles des métadonnées Twinoid ; rien ne confirme qu'elles viennent de Motion Twin."
+      ],
+      "scan": [
+        ""
+      ],
+      "parts": [
+        {
+          "id": "alphabounce",
+          "name": "Alphabounce",
+          "path": "alphabounce"
+        },
+        {
+          "id": "arkadeo",
+          "name": "Arkadeo",
+          "path": "arkadeo"
+        },
+        {
+          "id": "croquemotel",
+          "name": "CroqueMotel",
+          "path": "croquemotel"
+        },
+        {
+          "id": "dinorpg",
+          "name": "DinoRPG",
+          "path": "dinorpg"
+        },
+        {
+          "id": "hordes",
+          "name": "Hordes",
+          "path": "hordes"
+        },
+        {
+          "id": "kadokado",
+          "name": "KadoKado",
+          "path": "kadokado"
+        },
+        {
+          "id": "kingdom",
+          "name": "Kingdom",
+          "path": "kingdom"
+        },
+        {
+          "id": "labrute",
+          "name": "La Brute",
+          "path": "labrute"
+        },
+        {
+          "id": "minitroopers",
+          "name": "MiniTroopers",
+          "path": "minitroopers"
+        },
+        {
+          "id": "monsterhotel",
+          "name": "Monster Hotel",
+          "path": "monsterhotel"
+        },
+        {
+          "id": "mush",
+          "name": "Mush",
+          "path": "mush"
+        },
+        {
+          "id": "rockfaller",
+          "name": "Rockfaller Journey",
+          "path": "rockfaller"
+        },
+        {
+          "id": "snake",
+          "name": "Snake",
+          "path": "snake"
+        },
+        {
+          "id": "teacherstory",
+          "name": "Teacher Story",
+          "path": "teacherstory"
+        }
+      ],
+      "collections": {
+        "alphabounce/copie-du-site": "Captures (origine non prouvée)",
+        "arkadeo/copie-du-site": "Captures (origine non prouvée)",
+        "croquemotel/copie-du-site": "Captures (origine non prouvée)",
+        "dinorpg/copie-du-site": "Captures (origine non prouvée)",
+        "hordes/copie-du-site": "Captures (origine non prouvée)",
+        "kadokado/copie-du-site": "Captures (origine non prouvée)",
+        "kingdom/copie-du-site": "Captures (origine non prouvée)",
+        "labrute/copie-du-site": "Captures (origine non prouvée)",
+        "minitroopers/copie-du-site": "Captures (origine non prouvée)",
+        "monsterhotel/copie-du-site": "Captures (origine non prouvée)",
+        "mush/copie-du-site": "Captures (origine non prouvée)",
+        "rockfaller/copie-du-site": "Captures (origine non prouvée)",
+        "snake/copie-du-site": "Captures (origine non prouvée)",
+        "teacherstory/copie-du-site": "Captures (origine non prouvée)"
+      }
     }
   ]
 }

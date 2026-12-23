@@ -442,6 +442,12 @@ titre de section filtre toute la section (`#section=…`). Les jeux y sont par o
 toucher à l'ordre de `games.json`, qui décide quel jeu porte une image commune) ; la grille suit le même ordre. L'en-tête compte à part l'archive
 officielle et le hors archive, et le pied de page donne la licence de chaque ensemble.
 
+Section « Captures de jeux » (`viewer/captures.js`) : les images qui montrent un jeu, de l'archive comme hors archive,
+quittent la liste de leur ensemble et sont rangées par jeu. Le classement se fait au chargement de la page : aucun
+fichier n'est déplacé, chaque fiche garde son ensemble, sa provenance et sa licence. Un dossier de captures y entre en
+entier ; dans un dossier mélangé (portfolio, blog de Motion Twin), les images sont nommées une à une, sans les logos, les
+dessins ni les publicités. Après l'ajout d'un jeu ou d'un site, déclarer ses captures dans ce fichier.
+
 Téléchargement commun (`wayback.py`) : chaque fichier tel que servi (`web.archive.org/web/<date>id_/<adresse>`, sans
 la barre d'archive.org), trois requêtes à la fois et une seconde entre deux pour chacune (archive.org refuse les
 connexions un moment quand on va plus vite) ; une copie qui n'est ni une image, ni un SWF, ni un son (page d'erreur
@@ -606,8 +612,12 @@ jeu) : rien n'y est lisible. Seul le chargeur d'Arkadeo de 2021, identique à la
 Twinoid (`motion-twin-websites`, ensemble `twinoid_site`, section Twinoid) : 269 images, toutes identiques à une capture
 d'archive.org à leur adresse : 171 captures d'écran citées par la fiche officielle du jeu sur motion-twin.com, 70 de la
 même série dont la fiche archivée est vide (surtout l'anglais), 15 bannières du carrousel de l'accueil, 13 favicons.
-Écartées : une construction de joueur de Kube avec des personnages d'un autre éditeur, 103 captures renommées sans
-adresse d'origine, les drapeaux génériques ; les 8 images de Dead Cells ne sont pas reprises (jeu toujours vendu).
+Écartées : une construction de joueur de Kube avec des personnages d'un autre éditeur, les drapeaux génériques ; les 8
+images de Dead Cells ne sont pas reprises (jeu toujours vendu).
+
+Origine non prouvée, gardés sur décision de l'utilisateur et signalés sur leur fiche (« Fiabilité ») et dans leur
+collection : 103 captures renommées des mêmes métadonnées, surtout allemandes et espagnoles (ensemble `captures`,
+`extra/captures/` ; 95 fiches, les huit autres étant identiques à des écrans attestés de Hordes (site)), le bandeau « ERROR 404 » de Mini Troopers et 23 sons (ci-dessous). Le reste demande toujours une preuve.
 
 Frutiparc (`frutiparc/archive`) : 17 PSD de 2004-2005 (smileys animés, émotes, récompenses, icônes) et deux `.fla` du
 lecteur de jeux. Le dépôt est une copie des sources (101 des 118 fichiers du même dossier sont dans l'archive, octet pour
@@ -628,8 +638,8 @@ des sons absents de l'archive (pixels des formes et des bitmaps comparés) :
   inconnu n'ont pas de fiche (`exclude`) ;
 - Snake, Kingdom, Kube, SkyWar et CroqueMotel : rien que l'archive n'ait déjà.
 
-Rien à prendre pour MotionBall 2 (`mb2`) ni Studio Quiz : leurs MP3 sont des réencodages de sons de l'archive ou déjà
-extraits des SWF, et 23 autres n'ont pas d'original connu.
+MotionBall 2 (`mb2`) et Studio Quiz : leurs MP3 sont des réencodages de sons de l'archive ou déjà extraits des SWF, non
+repris ; 23 autres n'ont pas d'original connu (10 et 13, sous `copie-du-site/`, origine non prouvée).
 
 Jeux absents de l'archive, complétés de la même façon :
 - Tower Quest (`towerquest/mirror`) : 9 musiques (étiquettes ID3 et encodage identiques, noms = thèmes des SWF),
@@ -1087,3 +1097,6 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
    Miniville (71), Mush (472), Socrate (88) et Teacher Story (276) ; 148 images de Hordes retrouvées sur archive.org.
 7. 62 734 ressources dans l'archive, 27 776 hors archive, 90 510 en tout ; catalogue 53 Mo.
 8. Catalogue découpé : `catalog.js` ne garde que les jeux, les fiches passent dans `catalog/<jeu>.js` (§8).
+9. Section « Captures de jeux » (§5.10) : 661 images de 49 jeux, regroupées à l'affichage ; 119 ressources d'origine non
+   prouvée, signalées : 95 captures, un bandeau, 10 sons de MotionBall 2 et 13 de Studio Quiz. 27 895 ressources hors
+   archive, 90 629 en tout.

@@ -9,7 +9,8 @@
   "carrousel": "Empreinte SHA-1 identique à la capture d’archive.org à cette adresse : image du carrousel de l’accueil de Twinoid.",
   "favicon": "Empreinte SHA-1 identique à la capture d’archive.org à cette adresse.",
   "fiche": "Empreinte SHA-1 identique à la capture d’archive.org à cette adresse ; image citée par la fiche officielle du jeu sur motion-twin.com.",
-  "capture": "Empreinte SHA-1 identique à la capture d’archive.org à cette adresse ; la fiche française archivée du jeu ne cite pas cette image."
+  "capture": "Empreinte SHA-1 identique à la capture d’archive.org à cette adresse ; la fiche française archivée du jeu ne cite pas cette image.",
+  "sans_trace": "Origine non prouvée : rangée avec les captures officielles dans le dépôt d’Eternaltwin, mais aucune fiche archivée ne la cite et archive.org ne l’a pas gardée."
  },
  "fichiers": {
   "alphabounce/alphabounce.com/favicon.ico": {
@@ -1894,6 +1895,12 @@
    "blob": "07b8118c12f1fb78c2015c7cd8d5a6fa59574c12",
    "preuve": "fiche",
    "url": "http://imgup.motion-twin.com/twinoid/b/8/fb7aa686_8741542.jpg"
+  },
+  "minitroopers/copie-du-site/439e769b_197731.jpg": {
+   "depot": "sites",
+   "source": "motion-twin.com/official-game-screenshots/MiniTroopers/439e769b_197731.jpg",
+   "blob": "b08c3d7885abe9c5c589de0c6fce42421ac67d53",
+   "preuve": "sans_trace"
   }
  }
 }

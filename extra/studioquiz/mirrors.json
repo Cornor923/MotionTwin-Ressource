@@ -1,0 +1,93 @@
+{
+ "depots": {
+  "sons": {
+   "projet": "eternaltwin/studioquiz/studioquiz",
+   "commit": "4810b4f5e52ff5db0b8d76f7042025e4324338a5"
+  }
+ },
+ "preuves": {
+  "reprise": "Origine non prouvée : son de la reprise « DirectQuiz » de Studio Quiz (dépôt d’Eternaltwin), absent des SWF officiels.",
+  "montage": "Pas le fichier d’origine : montage d’un son des SWF officiels, tiré de la reprise « DirectQuiz » (dépôt d’Eternaltwin).",
+  "retouche": "Pas le fichier d’origine : retouche d’un son des SWF officiels, tirée de la reprise « DirectQuiz » (dépôt d’Eternaltwin)."
+ },
+ "fichiers": {
+  "copie-du-site/applause1.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/applause1.mp3",
+   "blob": "067d496964057a9e4c053db9aac2be2b13befa97",
+   "preuve": "reprise"
+  },
+  "copie-du-site/bip_button.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/bip_button.mp3",
+   "blob": "be88b04494b3383c6511b0208ecc0205cfc83abc",
+   "preuve": "reprise"
+  },
+  "copie-du-site/bip_error.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/bip_error.mp3",
+   "blob": "59a5029fcffee45b4dce36471d2744eaab53f783",
+   "preuve": "reprise"
+  },
+  "copie-du-site/bip_flood.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/bip_flood.mp3",
+   "blob": "de9a61ad94061f6a73c70297d171cedacc2b4494",
+   "preuve": "reprise"
+  },
+  "copie-du-site/bip_lettre.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/bip_lettre.mp3",
+   "blob": "f5d21ba31a51268ce692c56c83790c877dc6921d",
+   "preuve": "reprise"
+  },
+  "copie-du-site/connected.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/connected.mp3",
+   "blob": "aee05b08cf431a25da08842389121505f35ad11e",
+   "preuve": "reprise"
+  },
+  "copie-du-site/disconnected.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/disconnected.mp3",
+   "blob": "3d5e05b8aada5b890c477c9a4e27aa19daad7b34",
+   "preuve": "reprise"
+  },
+  "copie-du-site/elapsed.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/elapsed.mp3",
+   "blob": "57a87426ca3e6b5ab3d311bb704c93b068b3681a",
+   "preuve": "reprise"
+  },
+  "copie-du-site/flap.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/flap.mp3",
+   "blob": "7952d3d1851a595481ea48e7d28a2697938efa69",
+   "preuve": "reprise"
+  },
+  "copie-du-site/intro-game.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/intro-game.mp3",
+   "blob": "449a65f9ee96952eea9b51f24bf3899efd189fa4",
+   "preuve": "montage"
+  },
+  "copie-du-site/tac.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/tac.mp3",
+   "blob": "52cdde1c6157507301faa17899997c8a296fb8a0",
+   "preuve": "reprise"
+  },
+  "copie-du-site/tic.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/tic.mp3",
+   "blob": "8c48c2f3cb88b24fb335154d2219d9102ef1974b",
+   "preuve": "reprise"
+  },
+  "copie-du-site/tic_tac.mp3": {
+   "depot": "sons",
+   "source": "webclient/dev/tic_tac.mp3",
+   "blob": "aff8bfb2c87a237c61430ad504ca0e888a4e109b",
+   "preuve": "retouche"
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "depots": {
+  "sons": {
+   "projet": "eternaltwin/MotionBall2/mb2",
+   "commit": "3931b8f852c0953922b7d2ab8b4249ff16825b4f"
+  }
+ },
+ "preuves": {
+  "reencode": "Origine non prouvée : son du portage Haxe de MotionBall 2 (dépôt d’Eternaltwin), réencodé en MP3 ; aucun original trouvé.",
+  "differe": "Origine non prouvée : son du portage Haxe de MotionBall 2 (dépôt d’Eternaltwin), réencodé en MP3 ; il diffère du WAV de même nom de l’archive Motion Twin."
+ },
+ "fichiers": {
+  "copie-du-site/sounds/boss_loop.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/boss_loop.mp3",
+   "blob": "7c5f3d5c9f898186ad4fe8eb3625478032dbbab9",
+   "preuve": "differe"
+  },
+  "copie-du-site/sounds/eye.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/eye.mp3",
+   "blob": "aa00f644cfeacced6d3fd14f5ebdc959bdd69743",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/eye_new.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/eye_new.mp3",
+   "blob": "91a974a2bfe9a95ef12f2861b1282c85fe4e87f2",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/game_over.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/game_over.mp3",
+   "blob": "7325f8d4e450109ac9656650ee601dd5a485039b",
+   "preuve": "differe"
+  },
+  "copie-du-site/sounds/loop1.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/loop1.mp3",
+   "blob": "0168a5f11600f0a674feedbec4686ba9ecdb1758",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/loop2.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/loop2.mp3",
+   "blob": "8ba26a7134672da1703aade87a810cbb4d8eb3ab",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/loop3.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/loop3.mp3",
+   "blob": "568617d5fdb18c98c68340e7858be185e029a3b8",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/loop4.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/loop4.mp3",
+   "blob": "00b255f81f5b525fde33fc6abb27db89cbede55e",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/loop5.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/loop5.mp3",
+   "blob": "1670152b6bd02caffbdae7e3ffa21fb2d7e6003c",
+   "preuve": "reencode"
+  },
+  "copie-du-site/sounds/menu.mp3": {
+   "depot": "sons",
+   "source": "bin/sounds/reenc/menu.mp3",
+   "blob": "eaf25d26f09cacd809601d805229bba29d4d4ae1",
+   "preuve": "reencode"
+  }
+ }
+}

@@ -69,7 +69,7 @@ Flashpoint et Arquivo.pt.
 
 Parmi les formes vectorielles, 5 905 symboles de `.fla` ont plusieurs images et sont animés (planche SVG).
 
-Hors archive, 27 776 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
+Hors archive, 27 895 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
 licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 
 | Section · jeu | Images | GIF animés | Clips Flash rendus | Formes vectorielles (SVG) | Sons |
@@ -90,20 +90,20 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | Teacher Story (site) | 62 | 0 | 0 | 197 | 17 |
 | **Twinoid** | | | | | |
 | Twinoid | 1 570 | 23 | 0 | 0 | 0 |
-| Twinoid : fiches des jeux | 264 | 0 | 0 | 0 | 0 |
+| Twinoid : fiches des jeux | 265 | 0 | 0 | 0 | 0 |
 | **Jeux absents de l'archive** | | | | | |
 | Frutiparc | 797 | 6 | 79 | 486 | 4 |
 | Mon Lapin | 207 | 3 | 0 | 0 | 0 |
 | Naturalchimie | 756 | 2 | 268 | 2 548 | 31 |
 | Popotamo | 320 | 3 | 1 | 1 | 0 |
 | CroqueMonster | 461 | 3 | 13 | 865 | 0 |
-| Studio Quiz | 60 | 0 | 121 | 1 546 | 30 |
+| Studio Quiz | 60 | 0 | 121 | 1 546 | 43 |
 | Hyperliner | 82 | 3 | 0 | 0 | 0 |
 | Antiville | 30 | 0 | 11 | 29 | 0 |
 | Carapass | 67 | 0 | 27 | 235 | 0 |
 | Conquisla | 168 | 0 | 0 | 0 | 0 |
 | Majority | 16 | 0 | 0 | 0 | 0 |
-| MotionBall 2 | 83 | 0 | 0 | 0 | 0 |
+| MotionBall 2 | 83 | 0 | 0 | 0 | 10 |
 | Mini Troopers | 349 | 10 | 94 | 438 | 0 |
 | Arkadeo | 249 | 2 | 40 | 177 | 0 |
 | Street Writer | 60 | 0 | 0 | 0 | 0 |
@@ -112,6 +112,8 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | Tower Quest | 321 | 0 | 114 | 417 | 9 |
 | **Motion Twin** | | | | | |
 | Motion Twin (site) | 607 | 25 | 392 | 1 616 | 0 |
+| **Captures** | | | | | |
+| Captures d'origine non prouvée | 95 | 0 | 0 | 0 | 0 |
 
 Galaxy55 a aussi **3 modèles 3D** (cosmonaute, foreuse, porte ouverte) et **12 réglages de son LabChirp**. Ses planches
 (`texture.png`, `tiles.png`, `icons.png`) sont découpées en morceaux aux pixels d'origine, nommés d'après le tableur et le
@@ -141,7 +143,8 @@ La page permet de :
 - filtrer par jeu (et par jeu d'une plateforme : CaféJeux, KadoKado), type et collection (compteurs à jour selon les autres filtres) et trier (collection, nom, taille,
   nombre d'images, poids) ; la liste des jeux sépare l'archive du hors archive (sections compléments de l'archive,
   Twinoid, jeux absents de l'archive, site de Motion Twin), par ordre alphabétique dans chaque section, chaque titre de
-  section filtrant toute la section ;
+  section filtrant toute la section ; les captures d'écran de tous les jeux sont à part, rangées par jeu dans la section
+  « Captures de jeux » ;
 - régler la taille des miniatures et le fond (damier, sombre, clair) ; les animations se jouent au survol ;
 - tourner autour des modèles 3D (glisser, molette, double-clic) et écouter le son associé à un réglage LabChirp ;
 - ouvrir une fiche : zoom (ajusté, 1× à 8×, Ctrl + molette), lecture image par image, vitesse, métadonnées (dimensions,

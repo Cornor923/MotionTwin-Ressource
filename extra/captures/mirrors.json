@@ -1,0 +1,631 @@
+{
+ "depots": {
+  "sites": {
+   "projet": "eternaltwin/motion-twin-websites",
+   "commit": "20899808fdbda36af45be7872f9109151ae02e08"
+  }
+ },
+ "preuves": {
+  "metadonnees": "Origine non prouvée : capture tirée des métadonnées Twinoid rassemblées par l’équipe d’Eternaltwin (dépôt motion-twin-websites), renommée ; ni fiche archivée ni copie d’archive.org ne la confirme."
+ },
+ "fichiers": {
+  "alphabounce/copie-du-site/game-and-missions.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/game-and-missions.de.jpg",
+   "blob": "3502f8566ac1856102fa152193b1e5a1477681a1",
+   "preuve": "metadonnees"
+  },
+  "alphabounce/copie-du-site/game-ui.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/game-ui.de.jpg",
+   "blob": "f731f51311110b90485ea068ebf575af3841ce30",
+   "preuve": "metadonnees"
+  },
+  "alphabounce/copie-du-site/inventory.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/inventory.de.png",
+   "blob": "44d5b0660b5ae9b31b7ac1833fff4c5d4343b9b8",
+   "preuve": "metadonnees"
+  },
+  "alphabounce/copie-du-site/mission-ok.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/mission-ok.de.jpg",
+   "blob": "4e59f9a81047a1daab07b77ce7c2337a4bfffeea",
+   "preuve": "metadonnees"
+  },
+  "alphabounce/copie-du-site/missions.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/missions.de.jpg",
+   "blob": "59fe51cabfe0f9bbf2d3aef3529469f229e40ef0",
+   "preuve": "metadonnees"
+  },
+  "alphabounce/copie-du-site/rankings.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/alphabounce/screenshots/rankings.de.jpg",
+   "blob": "3608976f4a6df8c95f4249eabcec6565a384f87b",
+   "preuve": "metadonnees"
+  },
+  "arkadeo/copie-du-site/fafi-360.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/arkadeo/screenshots/fafi-360.png",
+   "blob": "d693f3adee7e434a190c44e253de36384d4daf17",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/client.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/client.es.png",
+   "blob": "5cb5755093ad21d2e29b49b76547f095e4a8edbb",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/home.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/home.de.jpg",
+   "blob": "b2b4d3759b16ddb6cb208ecbc7872ea6641247d6",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/hotel6.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/hotel6.de.jpg",
+   "blob": "796f5d0b3be4a94746a18c2f622a333c06760309",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/office.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/office.de.jpg",
+   "blob": "919e43982ba83134ba34dc96dfc18a6a112369d3",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/office.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/office.es.png",
+   "blob": "cd6d3c4b82a46666ccee1b0aaaa36f6b441775db",
+   "preuve": "metadonnees"
+  },
+  "croquemotel/copie-du-site/shop.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/croquemotel/screenshots/shop.de.jpg",
+   "blob": "dc082fba6c4a69765318150ee170db0129812e5f",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/combat-select.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/combat-select.de.png",
+   "blob": "4e71a923aaf1ea34cc8b1997d007c77c4a0ddf68",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/combat-select.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/combat-select.es.jpg",
+   "blob": "1dde3919b6640bd081b24ac7f113b0122f39f2d9",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/combat.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/combat.de.png",
+   "blob": "c8515560b01a7f96e39287fc99b7bec9ae5b4ac5",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/combat.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/combat.es.jpg",
+   "blob": "ad67785d8bc1a1e529d90790af4d323a43b87fca",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/dino-shop.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/dino-shop.es.jpg",
+   "blob": "d6c10aea9c74b78b04625446e9ab2dc799ec10c5",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/dojo.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/dojo.es.jpg",
+   "blob": "2fec6ab9ad048361fc936a683c23f860028938ad",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/map.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/map.de.png",
+   "blob": "810f90043cdd414e76a05ab2aca76d40d8bae86e",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/map.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/map.es.jpg",
+   "blob": "0dfe4765d0c564b698c01067758af0aed248e7e3",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/quests.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/quests.de.png",
+   "blob": "cd7eb629ff67d18b3911ea342c77a69469da379e",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/quests.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/quests.es.jpg",
+   "blob": "f1180c8085b29892e1da85daa4d7989f68a599e3",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/rankings.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/rankings.de.png",
+   "blob": "15e8a6903d98a4b6e16bd8efed0c14b36a506a4c",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/skills.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/skills.de.png",
+   "blob": "e0a57c26bb5c2ba19dc250a09379f2e461356392",
+   "preuve": "metadonnees"
+  },
+  "dinorpg/copie-du-site/user.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/dinorpg/screenshots/user.de.png",
+   "blob": "a52238c936fbb78227875d95f3b705a01811435d",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen1.de.png",
+   "blob": "5e33544455efcef2f81eb63d3fe938d199e484bc",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen1.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen1.es.png",
+   "blob": "f70f28f7220b1cfbc46d5078820ea74ab7f4ead0",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen2.de.png",
+   "blob": "418c8097dc77cd965a6b1eb1ebadbb49a17c73f5",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen2.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen2.es.png",
+   "blob": "18160e66c2dd660179e615e984a3bd536ac49ceb",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen3.de.png",
+   "blob": "aa4f15f390341e2e4898e24137bb7b4db06e8abc",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen3.es.png",
+   "blob": "ad1532e45bb7adcaa308c2c86d2b051f08cacc9d",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen4.de.png",
+   "blob": "b1961e6c77c9548b5c1a459ffcca9781d0d8e1eb",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen4.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen4.es.png",
+   "blob": "6247c67a4c44742d379b775bceb51d609d72c5af",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen5.de.png",
+   "blob": "e8e18ee26a0e0c62c26e4cd2ac5f092368171c23",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen5.es.png",
+   "blob": "98914c1a65a2aef8624980df980adb315ffac8d7",
+   "preuve": "metadonnees"
+  },
+  "hordes/copie-du-site/screen6.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/hordes/screenshots/screen6.de.png",
+   "blob": "1c13be704e42e0c28add7873120dba1df34c6dbf",
+   "preuve": "metadonnees"
+  },
+  "kadokado/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kadokado/screenshots/screen1.de.png",
+   "blob": "22229112ef755cf1baa4133bdfce3ad916afcd35",
+   "preuve": "metadonnees"
+  },
+  "kadokado/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kadokado/screenshots/screen3.de.png",
+   "blob": "c0f5574390ac7df5e75ee5ed2c12dd0ecdfd72e8",
+   "preuve": "metadonnees"
+  },
+  "kadokado/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kadokado/screenshots/screen4.de.png",
+   "blob": "f4989c4cbd9af67a8b3f98332eee922299c140e8",
+   "preuve": "metadonnees"
+  },
+  "kadokado/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kadokado/screenshots/screen5.de.png",
+   "blob": "2b493c82de25e9559eac439f248bb85349412bbc",
+   "preuve": "metadonnees"
+  },
+  "kadokado/copie-du-site/screen6.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kadokado/screenshots/screen6.de.png",
+   "blob": "3ea069c4ae88afdf281c5824d548a1a96ce3e7ba",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen1.de.png",
+   "blob": "907bb6b38770ddd3fe8d185215577f69012c8e58",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen2.de.png",
+   "blob": "d671d8db8f1dc2a69210f3b7cba8a91817f35562",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen3.de.png",
+   "blob": "2f5e57cf7d0310a718d37c5a57e5175edff9ad81",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen4.de.png",
+   "blob": "7134c784d53c8c1552658168a140544a8fad399f",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen5.de.png",
+   "blob": "3e977e0a4a1463db292f189e3d79096176a0dc7f",
+   "preuve": "metadonnees"
+  },
+  "kingdom/copie-du-site/screen6.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/kingdom/screenshots/screen6.de.png",
+   "blob": "4a37261e4889b147cc0bb9e4d90d73a4e1ba6f9e",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen1.de.png",
+   "blob": "a46d6337400ca8944bff100c0ab5c94201e5cca5",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen1.en.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen1.en.png",
+   "blob": "445671d371c6acfe520d1f92ee683cbe8852adcb",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen1.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen1.es.png",
+   "blob": "cd72f603b9dd41261363aac9e020fd8776e10e08",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen2.de.png",
+   "blob": "ef42a20b4092b04481d0e09a385a50b19119c33f",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen2.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen2.es.png",
+   "blob": "cdd991aac3b04afd3760ded6b54aa186e0b7993f",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen3.de.png",
+   "blob": "b52c6aef4e462558a500122613672c76b3f016e0",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen3.es.png",
+   "blob": "64fb002d321772efd4b76ced8147e8291e98dfb1",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen4.de.png",
+   "blob": "4f52acd7927695aba17407d453b6df350464d4dc",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen4.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen4.es.png",
+   "blob": "040f434800926599fd59b52010bd3cbfd4a3fa63",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen5.es.png",
+   "blob": "92d9ef1d8334792e2d458d23962683bf94887384",
+   "preuve": "metadonnees"
+  },
+  "labrute/copie-du-site/screen6.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/labrute/screenshots/screen6.es.png",
+   "blob": "e0a7babd0cae1661c88bd091c2b824b56b243d15",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen1.de.png",
+   "blob": "be8d06ef618430f5bd27a84fc519fc436da2c1df",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen1.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen1.es.png",
+   "blob": "8065c86438cb00756ba2f2771f5cf69ff1d0eb24",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen2.de.png",
+   "blob": "ff8f5902719828927504440b52bc3ebc999d7a3c",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen2.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen2.es.png",
+   "blob": "af6aedd6a0b2567aecb8a75172b0bbd5828d1cd8",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen3.de.png",
+   "blob": "8691a18daf8c619ab3b88e36dab1b2cc4c84072f",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen3.es.png",
+   "blob": "c385936a6848c7d5fb56f9e2537d2c496efda737",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen4.de.png",
+   "blob": "a8e2917ce4830bb6cac6580d81437d0d70d76e3a",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen5.de.png",
+   "blob": "2420366161d0ec32a4a76e93030d11089b944d9d",
+   "preuve": "metadonnees"
+  },
+  "minitroopers/copie-du-site/screen6.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/minitroopers/screenshots/screen6.de.png",
+   "blob": "e50e752ace6d60e255514f36b203d8f415112507",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen1.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen1.de.jpg",
+   "blob": "77db2a37bfa401bdbcf0e61976451d95791b29a3",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen2.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen2.de.jpg",
+   "blob": "41519ea206d1d8b70153d12702e85974879258d3",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen2.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen2.es.jpg",
+   "blob": "ee0b318f3d654fe61bce258ed69c78070f3a88a8",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen3.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen3.de.jpg",
+   "blob": "ca84ce6b1b9d78c8e9cc8934ba85cb190c9e8efc",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen3.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen3.es.jpg",
+   "blob": "6c33ea9faebf2ed6f49f18869ee2bd2bbdbb4ee4",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen4.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen4.de.jpg",
+   "blob": "dfcca0ccca8ae5eb7dd260ec1eaf0c02177e784a",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen4.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen4.es.jpg",
+   "blob": "a8a1d45a50e4e61cd60eedde0cae1b86b211eb30",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen5.de.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen5.de.jpg",
+   "blob": "7fe47a21c2d398ad335c42edf5e5c1a09c5a2ff4",
+   "preuve": "metadonnees"
+  },
+  "monsterhotel/copie-du-site/screen5.es.jpg": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/monsterhotel/screenshots/screen5.es.jpg",
+   "blob": "63ad9274c7ac6715bfbd744e3572282384ffdc9f",
+   "preuve": "metadonnees"
+  },
+  "mush/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/mush/screenshots/screen5.es.png",
+   "blob": "38e818b01e869c3bc895ffccd1ea8986264ca373",
+   "preuve": "metadonnees"
+  },
+  "mush/copie-du-site/screen6.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/mush/screenshots/screen6.es.png",
+   "blob": "f60508a0acde73e0304bb889cf9c1968c84e3cde",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen1.de.png",
+   "blob": "8f3ab0d9365bbc1b1f945dc0a86ba0cd57ed4e31",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen1.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen1.es.png",
+   "blob": "65807cbb13e07da78ad7a8f804f91b72e729d601",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen2.de.png",
+   "blob": "88c9215f7a09fd77696bd1d77e3e9335a82459ba",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen2.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen2.es.png",
+   "blob": "065b6fefb507ce91c1e395ff9df71fbbd4b9430f",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen3.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen3.de.png",
+   "blob": "538d972240e47a9806b78e66d66011fd9c5f69ad",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen3.es.png",
+   "blob": "4bbf91f5d23043a3a2b554a22356b70d6a46b999",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen4.de.png",
+   "blob": "bd3c9dec9e27ce41fa3bb4cedf079b57f0c0aa43",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen4.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen4.es.png",
+   "blob": "e9e52792e7f42c7bef6a28bb994da04432dcba25",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen5.de.png",
+   "blob": "45746cf1237d6ae2231c1cb10f9beb712b350d3a",
+   "preuve": "metadonnees"
+  },
+  "rockfaller/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/rockfaller/screenshots/screen5.es.png",
+   "blob": "809adfae6e72eee1f53cfb4c9371434ce31a0d35",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen1.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen1.de.png",
+   "blob": "d84142874d87c2912838c351d893033e032efd59",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen1.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen1.es.png",
+   "blob": "ffa884fa6e42c71bab3a02390b1c2130c5a78038",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen2.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen2.de.png",
+   "blob": "02a9582b0d81b93b1b3bba41b92645deae3d5b26",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen2.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen2.es.png",
+   "blob": "e7cda70676a013afaa5b4d1e225bfcbe74c4a749",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen3.es.png",
+   "blob": "c33716599e69965abfecd96461dfbdab465e55a8",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen4.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen4.de.png",
+   "blob": "5191c2fd9121eb66f7ac510330825be6b1639be7",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen4.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen4.es.png",
+   "blob": "c3baab2cb317c646628ede70a24b4993b4289e83",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen5.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen5.de.png",
+   "blob": "b902b6ad8e673d84be588603813917c9d14b5a31",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen5.es.png",
+   "blob": "f7d9dd7861a705704a519590493ec44d966a7af4",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen6.de.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen6.de.png",
+   "blob": "693d646ae26b1a82cba0655a14186229eda482a2",
+   "preuve": "metadonnees"
+  },
+  "snake/copie-du-site/screen6.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/snake/screenshots/screen6.es.png",
+   "blob": "d0c10e31c88ad365fa9cba61c061e1e53f2a686d",
+   "preuve": "metadonnees"
+  },
+  "teacherstory/copie-du-site/screen3.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/teacherstory/screenshots/screen3.es.png",
+   "blob": "5c33d46da19eee9f3b91c6ae4353dbb6bee43ed9",
+   "preuve": "metadonnees"
+  },
+  "teacherstory/copie-du-site/screen4.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/teacherstory/screenshots/screen4.es.png",
+   "blob": "2bf38f085b352178a8f30bba4fadf146f79e09ae",
+   "preuve": "metadonnees"
+  },
+  "teacherstory/copie-du-site/screen5.es.png": {
+   "depot": "sites",
+   "source": "Twinoid Metadata/games/teacherstory/screenshots/screen5.es.png",
+   "blob": "93a462bcf3323d42b70dfaec470fd922cde46406",
+   "preuve": "metadonnees"
+  }
+ }
+}
