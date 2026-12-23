@@ -22,7 +22,7 @@ import audio, cdb_images, fla_items, gal, gitlab_mirror, models, parts, presets,
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 GEN = os.path.join(ROOT, 'gen')
 STATE = os.path.join(WORK, 'catalogue', 'archive.pickle')  # fiches des jeux de l'archive, pour --hors-archive
-RASTER = {'.png', '.jpg', '.jpeg', '.gif', '.bmp', '.ico', '.webp', '.tga'}  # .tga : copie PNG dans gen/
+RASTER = {'.png', '.jpg', '.jpeg', '.gif', '.bmp', '.ico', '.webp', '.tga', '.psd'}  # .tga, .psd : copie PNG dans gen/
 AUDIO = {'.mp3', '.wav', '.ogg'}
 
 
@@ -89,12 +89,16 @@ class Game:
             return 'https://web.archive.org/web/%s/%s' % (o['capture'], o['url'])
         return '%s/blob/main/%s/%s' % (self.repo, self.cfg['folder'], path)
 
+    def copied_from(self, path):
+        """copie hors archive : adresse d'origine, puis date de capture ou dépôt GitLab et preuve"""
+        o = self.origin[path]
+        return dict(origin=o['url'], **{k: o[k] for k in (('mirror', 'commit', 'proof') if o.get('mirror') else ('capture',))})
+
     def provenance(self, item, path):
-        """copie hors archive : adresse d'origine, date de capture ou dépôt GitLab, nom (récompense, musique)"""
-        o, named = self.origin.get(path), self.names.get(path, {})
-        if o:
-            how = {k: o[k] for k in ('mirror', 'commit', 'proof')} if o.get('mirror') else dict(capture=o['capture'])
-            item['x'] = dict(origin=o['url'], **how, **({'desc': named['d']} if named.get('d') else {}))
+        """copie hors archive : origine du fichier, nom et description (récompense, musique)"""
+        named = self.names.get(path, {})
+        if path in self.origin:
+            item['x'] = dict(self.copied_from(path), **({'desc': named['d']} if named.get('d') else {}))
             if named.get('n'):
                 item['n'] = named['n']
         return item
@@ -147,7 +151,7 @@ class Game:
     def raster(self, full, path):
         try:
             im = Image.open(full)
-            n = getattr(im, 'n_frames', 1)
+            n = 1 if path.lower().endswith('.psd') else getattr(im, 'n_frames', 1)  # PSD : image composée
             w, h = im.size
             ph = pixel_hash(im)
         except Exception as e:
@@ -157,7 +161,7 @@ class Game:
         item = dict(i=path, t=t, n=os.path.splitext(os.path.basename(path))[0], s=rel(full), p=path, w=w, h=h,
                     f=n, z=os.path.getsize(full), fmt=os.path.splitext(path)[1][1:].upper(), u=self.source_url(path))
         self.provenance(item, path)
-        if path.lower().endswith('.tga'):  # le navigateur ne lit pas le TGA : copie PNG, fichier d'origine en `o`
+        if path.lower().endswith(('.tga', '.psd')):  # illisibles par le navigateur : copie PNG, fichier d'origine en `o`
             out = os.path.join(GEN, self.cfg['id'], 'conv', path + '.png')
             os.makedirs(os.path.dirname(out), exist_ok=True)
             im.convert('RGBA').save(out, optimize=True)
@@ -199,10 +203,14 @@ def build_game(gcfg, archive, repo):
         it.setdefault('k', words(it['n']))
         audio.measure(it, ROOT)  # durée des sons (`dur`, en secondes)
     parts.assign(gcfg, g.items)
+    # origine des fichiers dont viennent clips, formes, morceaux de planche et symboles : une fois par fichier
+    parents = {(it.get('x') or {}).get(k) for it in g.items for k in ('swf', 'sheet', 'fla')}
+    origins = {p: g.copied_from(p) for p in sorted(parents - {None}) if p in g.origin}
     game = dict(id=gcfg['id'], name=gcfg['name'], year=gcfg['year'], folder=gcfg['folder'],
                 summary=gcfg['summary'], notes=gcfg.get('notes', []), count=len(g.items),
                 swf=[dict(file=e['file'], also=e.get('also', [])) for e in swfs],
                 **{k: gcfg[k] for k in ('license', 'section') if k in gcfg},  # hors archive
+                **(dict(origins=origins) if origins else {}),
                 **parts.summary(gcfg, g.items))
     print('== %s : %d ressources %s, %.0f s' % (gcfg['name'], len(g.items),
                                                dict(collections.Counter(it['t'] for it in g.items)), time.time() - t0),

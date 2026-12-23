@@ -24,6 +24,7 @@ MT.detailInfo = (item, $) => {
   if (item.fmt) rows.push(['Format', item.fmt]);
   if (item.z && (!item.x || item.t === 'mdl' || item.t === 'lch')) rows.push(['Poids', MT.bytes(item.z)]);
   const x = item.x || {};
+  const copy = x.origin !== undefined ? x : (game.origins || {})[x.swf || x.sheet || x.fla] || {}; // copie hors archive
   if (x.swf) {
     rows.push(['SWF', x.swf]);
     rows.push(['Caractère', `#${x.id}` + (item.t === 'clip' ? ` · timeline de ${x.timeline} image${x.timeline > 1 ? 's' : ''}` : '')]);
@@ -49,14 +50,14 @@ MT.detailInfo = (item, $) => {
   }
   if (x.desc) rows.push(['Récompense', x.desc]);
   if (game.license) rows.push(['Licence', game.license.note || game.license.name]);
-  if (x.mirror) {
-    rows.push(['Adresse d\'origine', x.origin || 'inconnue']);
-    rows.push(['Copie', x.commit ? `GitLab d'Eternaltwin, ${x.mirror} (${x.commit})` : x.mirror]);
-    rows.push(['Fiabilité', x.proof]);
-  } else if (x.origin) {
-    const c = x.capture;
+  if (copy.mirror) {
+    rows.push(['Adresse d\'origine', copy.origin || 'inconnue']);
+    rows.push(['Copie', copy.commit ? `GitLab d'Eternaltwin, ${copy.mirror} (${copy.commit})` : copy.mirror]);
+    rows.push(['Fiabilité', copy.proof]);
+  } else if (copy.origin) {
+    const c = copy.capture;
     const date = `${c.slice(6, 8)}/${c.slice(4, 6)}/${c.slice(0, 4)}`;
-    rows.push(['Adresse d\'origine', x.origin]);
+    rows.push(['Adresse d\'origine', copy.origin]);
     rows.push(['Copie', `Wayback Machine (archive.org), capture du ${date}`]);
   }
   if (x.md5) {
@@ -90,7 +91,7 @@ MT.detailInfo = (item, $) => {
     }
   }
   rows.push(['Archive', el('a', { href: item.u, target: '_blank', rel: 'noopener',
-    text: x.commit ? 'copie sur GitLab' : x.mirror ? `copie sur ${x.mirror.split(',')[0]}` : x.origin ? 'copie sur archive.org' : x.swf || x.sheet || item.p })]);
+    text: copy.commit ? 'copie sur GitLab' : copy.mirror ? `copie sur ${copy.mirror.split(',')[0]}` : copy.origin ? 'copie sur archive.org' : x.swf || x.sheet || item.p })]);
   $('d-meta').replaceChildren(...rows.flatMap(([k, v]) => [el('dt', { text: k }), el('dd', {}, v)]));
 
   const ext = item.s.slice(item.s.lastIndexOf('.'));
