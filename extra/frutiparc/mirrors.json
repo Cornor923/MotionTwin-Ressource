@@ -1,0 +1,128 @@
+{
+ "depots": {
+  "frutiparc": {
+   "projet": "eternaltwin/frutiparc/archive",
+   "commit": "1d65077fe56b64f6d0edff7ca735665eb1fd2d34"
+  }
+ },
+ "preuves": {
+  "psd": "Fichier de travail Photoshop (2004-2005) du dépôt de sources de Frutiparc remis à Eternaltwin : il est rangé à côté d’images identiques, octet pour octet, à celles de l’archive Motion Twin (Frutiparc/frutiparc/bitmap), et son image composée reprend les images servies par le site (copies d’archive.org).",
+  "fla": "Source Flash (2004-2005) du dépôt de sources de Frutiparc remis à Eternaltwin : version plus récente du .fla de même nom de l’archive Motion Twin (Frutiparc/frusion, 2003), avec les mêmes symboles."
+ },
+ "fichiers": {
+  "copie-du-site/bitmap/emotesBarre/emotes.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/emotesBarre/emotes.psd",
+   "blob": "22c3daeae2e7cfa123eb888ec7c4386b4212f222",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/iconesFiches/icones.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/iconesFiches/icones.psd",
+   "blob": "9f52bcbfda9e2f75004bc4b7e96808d51d3a19e6",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/iconesHistorique/icones.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/iconesHistorique/icones.psd",
+   "blob": "dd16b59d911a7f18c1e6a474b530288b47f320b1",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/grapiz.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/grapiz.psd",
+   "blob": "21ecccee2fcb8967f7398fe9b28fbc4fa9904793",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/grapizLooser.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/grapizLooser.psd",
+   "blob": "6c3dec81cb2454254be8b1b206788d169ae32868",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/pictosBandasChamp.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/pictosBandasChamp.psd",
+   "blob": "5f64448b6f110eba9f25b99ed8c55b221878d55d",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/pictosConcourScreenshots.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/pictosConcourScreenshots.psd",
+   "blob": "5787fcdba4090d9c4735f60b3b297fb5a7a63787",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/pictosGrapizChamp.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/pictosGrapizChamp.psd",
+   "blob": "951e7a8a49b10106f51513a3761ea8bb73a8fd8e",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/rewards/porteCleHippo.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/rewards/porteCleHippo.psd",
+   "blob": "11249e9bc4457198137b5eaa77bf4fb84b317325",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_happy.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_happy.psd",
+   "blob": "f8711d521e295572364e9f8dc0578fda4298c8d7",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_laugh.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_laugh.psd",
+   "blob": "3fafce60db565169bfba05484705ef281d49606f",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_love.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_love.psd",
+   "blob": "827de5dc1abe288ae9a85dd587320f013b5cbf57",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_out.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_out.psd",
+   "blob": "2e0ec50fd31df21d691ad69c33ffc97bc66af177",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_sad.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_sad.psd",
+   "blob": "8fbaaaa7610428dc79dc5bf52a89415f78928f57",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_twirl.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_twirl.psd",
+   "blob": "999a1ef7bbd87e88e7fc3cd55410f450501ca151",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/anim_vomit.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/anim_vomit.psd",
+   "blob": "ad9d3c05100173ee5acf057e4341e4c793a6da92",
+   "preuve": "psd"
+  },
+  "copie-du-site/bitmap/smileys/smileys.psd": {
+   "depot": "frutiparc",
+   "source": "bitmap/smileys/smileys.psd",
+   "blob": "02e4d9da1a8e2ab0521863770c5a4a746850a735",
+   "preuve": "psd"
+  },
+  "copie-du-site/frusion/animFrusion.fla": {
+   "depot": "frutiparc",
+   "source": "frusion/animFrusion.fla",
+   "blob": "0ab583be1b78e39d31c3e4705d65a34ed7f7996d",
+   "preuve": "fla"
+  },
+  "copie-du-site/frusion/frusion_client.fla": {
+   "depot": "frutiparc",
+   "source": "frusion/frusion_client.fla",
+   "blob": "7ff2c3ce4677b2e6716efd360daba06345264f5e",
+   "preuve": "fla"
+  }
+ }
+}

@@ -583,16 +583,31 @@ partagent symboles, images ou code brouillé avec les fichiers authentifiés. Le
 invocations retravaillées dans Photoshop ou Paint.NET.
 
 Hordes (`myhordes/assets`, ensemble `hordes_site`) : l'archive n'a que les clients Flash, les images du site viennent
-de la copie de `hordes.fr/gfx/` versée dans ce dépôt. 825 images, dont 399 identiques à une capture d'archive.org ; les
-272 dont l'adresse n'est pas attestée sont sous `copie-du-site/`. Dans les deux dossiers où la copie est contredite à la
-même adresse (`icons/`, `loc/de/`), chaque fichier est trié à part. Écartés : 352 captures de joueurs, 20 icônes
+de la copie de `hordes.fr/gfx/` versée dans ce dépôt. 879 images, dont 399 identiques à une capture d'archive.org ; les
+326 dont l'adresse n'est pas attestée sont sous `copie-du-site/`. Dans les deux dossiers où la copie est contredite à la
+même adresse (`icons/`, `loc/de/`), chaque fichier est trié à part ; 54 images de ces dossiers, sans preuve complète, sont
+gardées sur décision de l'utilisateur, avec « origine probable » sur leur fiche. Écartés : 352 captures de joueurs, 20 icônes
 « cassées » fabriquées par le remake (l'objet et un cadre rouge pur), le wiki Twinpedia, les envois de joueurs, une
-couverture de livre Disney pourtant servie par le site ; 427 fichiers restent douteux et ne sont pas repris.
+couverture de livre Disney pourtant servie par le site ; 373 fichiers restent douteux et ne sont pas repris.
 
 KadoKado (`kadokadeo/mirror`, ensemble `kadokado_site`) : quatre jeux compilés (K-slash, Starfang, Tianan Man,
 Xian-Xiang), reconnus aux bitmaps et aux courbes des sources de l'archive, et l'habillage commun des jeux. Écartés :
 quatre jeux déjà entiers dans l'archive et les 16 jeux d'Arkadeo du même dépôt, chiffrés (clé envoyée par le serveur du
 jeu) : rien n'y est lisible. Seul le chargeur d'Arkadeo de 2021, identique à la capture d'archive.org, est repris.
+
+Twinoid (`motion-twin-websites`, ensemble `twinoid_site`, section Twinoid) : 269 images, toutes identiques à une capture
+d'archive.org à leur adresse : 171 captures d'écran citées par la fiche officielle du jeu sur motion-twin.com, 70 de la
+même série dont la fiche archivée est vide (surtout l'anglais), 15 bannières du carrousel de l'accueil, 13 favicons.
+Écartées : une construction de joueur de Kube avec des personnages d'un autre éditeur, 103 captures renommées sans
+adresse d'origine, les drapeaux génériques ; les 8 images de Dead Cells attendent la décision de l'utilisateur.
+
+Frutiparc (`frutiparc/archive`) : 17 PSD de 2004-2005 (smileys animés, émotes, récompenses, icônes) et deux `.fla` du
+lecteur de jeux. Le dépôt est une copie des sources (101 des 118 fichiers du même dossier sont dans l'archive, octet pour
+octet), et les images composées sont celles servies par le site. Un PSD est montré en image composée (copie PNG dans
+`gen/`, fichier d'origine en téléchargement), comme un TGA ; ses calques masqués ne se voient pas.
+
+Rien à prendre pour MotionBall 2 (`mb2`) ni Studio Quiz : leurs MP3 sont des réencodages de sons de l'archive ou déjà
+extraits des SWF, et 23 autres n'ont pas d'original connu.
 
 Jeux absents de l'archive, complétés de la même façon :
 - Tower Quest (`towerquest/mirror`) : 9 musiques (étiquettes ID3 et encodage identiques, noms = thèmes des SWF),
@@ -608,7 +623,8 @@ Jeux absents de l'archive, complétés de la même façon :
 - l'icône du site de Dinocard, identique à la capture d'archive.org, rejoint « Motion Twin (site) ».
 
 Catalogue : collection = site et dossier d'origine ; la fiche donne la licence, l'adresse d'origine, la date de
-capture (et la description d'une récompense), avec un lien vers la copie d'archive.org ou de GitLab. Un fichier identique à une
+capture (et la description d'une récompense), avec un lien vers la copie d'archive.org ou de GitLab. Un clip, une forme
+ou un morceau de planche montre l'origine de son fichier (`origins` du jeu dans `catalog.js`, une entrée par fichier). Un fichier identique à une
 ressource déjà vue (archive Motion Twin ou jeu précédent de `games.json`) n'est pas répété : il est noté sur la fiche
 de celle-ci (« Aussi dans l'archive : <jeu> : <copie> »).
 
@@ -797,7 +813,7 @@ encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de mi
 le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
 (planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz). Avec
 Pioupiouz et Naturalchimie 2 (71 471 ressources) : `gen/` 1 527 Mo, `catalog.js` 39 Mo ; le premier passage de
-`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (87 720 ressources) : environ une heure pour
+`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (88 071 ressources) : environ une heure pour
 les jeux de l'archive, quatre à la fois, puis une dizaine de minutes pour le hors archive, seule partie refaite par
 `--hors-archive` ; `catalog.js` 51 Mo.
 
@@ -1030,13 +1046,14 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
 
 **2026-12-23** — ce que le GitLab d'Eternaltwin a de plus que l'archive (§5.10) :
 1. Nouveaux ensembles dans « Compléments de l'archive » : DinoRPG (site) 6 756 fiches (dinoz, monstres, lieux,
-   objets), Hordes (site) 816, KadoKado (site) 786. Une image identique à celle de l'archive est notée
+   objets), Hordes (site) 869, KadoKado (site) 786. Une image identique à celle de l'archive est notée
    sur la fiche de l'archive.
-2. Ensembles complétés : Tower Quest (861 fiches au lieu de 6, dont 9 musiques), Mini Troopers (892),
+2. Ensembles complétés : Tower Quest (861 fiches au lieu de 6, dont 9 musiques), Mini Troopers (891),
    Popotamo (325), CroqueMonster (1 342), Arkadeo (468), site de Motion Twin (icône de Dinocard).
    Naturalchimie (3 605) reçoit sept fichiers de Flashpoint et d'Arquivo.pt.
 3. Construction : jeux de l'archive en parallèle (`MT_JOBS`) et `--hors-archive` ; les fiches de l'archive sont restées
    les mêmes, comparées une par une à celles de la construction précédente.
 4. Page : une sous-catégorie sans ressource n'a plus de ligne (dix sous Twinoid, dont toutes les images sont sur les
    fiches des jeux de l'archive).
-5. 62 734 ressources dans l'archive, 24 986 hors archive, 87 720 en tout ; `catalog.js` 51 Mo.
+5. Twinoid : fiches des jeux (264 fiches) et fichiers de travail de Frutiparc (1 372 fiches au lieu de 1 334), PSD compris.
+6. 62 734 ressources dans l'archive, 25 337 hors archive, 88 071 en tout ; `catalog.js` 51 Mo.

@@ -16,7 +16,8 @@ Twin, pour ce que l'archive n'a pas. La catégorie **Twinoid** réunit les icôn
 (récompenses et pictos, smileys des forums, interface des sites), retrouvées grâce aux dossiers d'icônes des sites et
 aux pages archivées de Pictoid ; les récompenses portent leur nom et leur description, tirés des listes de succès de
 l'archive. S'y ajoutent les boîtes des jeux de la liste de l'accueil de Twinoid, relevées sur ses pages archivées
-dans les quatre langues, de 2011 à 2023. La catégorie **Compléments de l'archive** garde les fichiers des sites de Pioupiouz, DinoRPG,
+dans les quatre langues, de 2011 à 2023, puis les bannières de cet accueil et les captures d'écran des fiches
+officielles des jeux. La catégorie **Compléments de l'archive** garde les fichiers des sites de Pioupiouz, DinoRPG,
 Hordes, Fever et KadoKado qui manquent aux dossiers des jeux dans l'archive. S'y ajoutent les images, SWF et sons des sites des jeux absents de l'archive : Frutiparc (2002),
 Mon Lapin (2004), Naturalchimie (2005 ; de sa seconde version, l'archive n'a que le client Flash), Popotamo (2006),
 CroqueMonster, Studio Quiz, Hyperliner, Antiville (2007),
@@ -24,8 +25,8 @@ Carapass, Conquisla (2008), Majority (2010), MotionBall 2, Mini Troopers, Tower 
 Ludem, édité par Motion Twin), Arkadeo (2013), Street Writer, Braziball (2014), Drakarnage (2015) et le site de Motion
 Twin (logos, captures, portraits en pixel art de l'équipe…). Chaque fiche donne l'adresse d'origine et la date de
 capture. Ces fichiers sont sous licence Motion Twin (Tower Quest : Carpe Ludem et Motion Twin), pas sous la licence CC
-BY-NC-SA de l'archive (voir `NOTICE`). DinoRPG, Hordes, KadoKado, Naturalchimie, Tower Quest, Mini Troopers, Popotamo et
-CroqueMonster sont complétés par les fichiers des sites que l'équipe d'Eternaltwin avait copiés avant leur fermeture
+BY-NC-SA de l'archive (voir `NOTICE`). DinoRPG, Hordes, KadoKado, Naturalchimie, Tower Quest, Mini Troopers, Popotamo,
+CroqueMonster et Frutiparc sont complétés par les fichiers des sites que l'équipe d'Eternaltwin avait copiés avant leur fermeture
 (musiques, décors, dinoz, icônes, SWF ; dépôt, commit et preuve d'authenticité sur chaque fiche), Naturalchimie aussi par
 Flashpoint et Arquivo.pt.
 
@@ -66,7 +67,7 @@ Flashpoint et Arquivo.pt.
 
 Parmi les formes vectorielles, 5 905 symboles de `.fla` ont plusieurs images et sont animés (planche SVG).
 
-Hors archive, 24 986 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
+Hors archive, 25 337 ressources (copies d'archive.org, du GitLab d'Eternaltwin, d'Arquivo.pt et de Flashpoint, sous
 licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 
 | Section · jeu | Images | GIF animés | Clips Flash rendus | Formes vectorielles (SVG) | Sons |
@@ -74,13 +75,14 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | **Compléments de l'archive** | | | | | |
 | Pioupiouz (site) | 4 | 0 | 84 | 667 | 0 |
 | DinoRPG (site) | 529 | 2 | 185 | 6 040 | 0 |
-| Hordes (site) | 787 | 29 | 0 | 0 | 0 |
+| Hordes (site) | 840 | 29 | 0 | 0 | 0 |
 | Fever (site) | 1 | 0 | 2 | 2 | 0 |
 | KadoKado (site) | 51 | 0 | 86 | 649 | 0 |
 | **Twinoid** | | | | | |
 | Twinoid | 1 570 | 23 | 0 | 0 | 0 |
+| Twinoid : fiches des jeux | 264 | 0 | 0 | 0 | 0 |
 | **Jeux absents de l'archive** | | | | | |
-| Frutiparc | 781 | 6 | 79 | 464 | 4 |
+| Frutiparc | 797 | 6 | 79 | 486 | 4 |
 | Mon Lapin | 207 | 3 | 0 | 0 | 0 |
 | Naturalchimie | 756 | 2 | 268 | 2 548 | 31 |
 | Popotamo | 320 | 3 | 1 | 1 | 0 |
@@ -92,14 +94,14 @@ licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 | Conquisla | 168 | 0 | 0 | 0 | 0 |
 | Majority | 16 | 0 | 0 | 0 | 0 |
 | MotionBall 2 | 83 | 0 | 0 | 0 | 0 |
-| Mini Troopers | 350 | 10 | 94 | 438 | 0 |
+| Mini Troopers | 349 | 10 | 94 | 438 | 0 |
 | Arkadeo | 249 | 2 | 40 | 177 | 0 |
 | Street Writer | 60 | 0 | 0 | 0 | 0 |
 | Braziball | 17 | 0 | 0 | 0 | 0 |
 | Drakarnage | 8 | 0 | 0 | 0 | 0 |
 | Tower Quest | 321 | 0 | 114 | 417 | 9 |
 | **Motion Twin** | | | | | |
-| Motion Twin (site) | 612 | 25 | 392 | 1 616 | 0 |
+| Motion Twin (site) | 609 | 25 | 392 | 1 616 | 0 |
 
 Galaxy55 a aussi **3 modèles 3D** (cosmonaute, foreuse, porte ouverte) et **12 réglages de son LabChirp**. Ses planches
 (`texture.png`, `tiles.png`, `icons.png`) sont découpées en morceaux aux pixels d'origine, nommés d'après le tableur et le

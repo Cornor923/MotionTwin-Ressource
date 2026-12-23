@@ -12,7 +12,9 @@
   "site": "Adresse d'origine non attestée. Copie de gfx/ du site de Hordes faite par BBH ; aucune image de ce dossier n'est contredite par la copie d'archive.org de son site à la même adresse.",
   "recoupe": "Nom donné par le code ou les données du jeu, et mêmes octets dans une seconde copie indépendante. Le dossier contient aussi des images refaites : il a été vérifié fichier par fichier.",
   "pixels": "Mêmes pixels qu'une image officielle déjà au catalogue (autre format ou autre nom).",
-  "pub": "Bannière publicitaire officielle : le dépôt la donne pour une copie de pub.motion-twin.com/hordes/, où archive.org a gardé à l'identique la bannière voisine (200×150)."
+  "pub": "Bannière publicitaire officielle : le dépôt la donne pour une copie de pub.motion-twin.com/hordes/, où archive.org a gardé à l'identique la bannière voisine (200×150).",
+  "probable_nom": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH, sous un nom cité par le code ou les données du jeu, mais sans seconde copie ; ajoutée sur décision de l'utilisateur, parce que le même dossier contient aussi quelques images refaites.",
+  "probable_copie": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH et à l'identique dans une seconde copie, mais sous un nom que rien n'atteste ; ajoutée sur décision de l'utilisateur, parce que le même dossier contient aussi quelques images refaites."
  },
  "fichiers": {
   "copie-du-site/gfx/arma/doomed1.gif": {
@@ -573,11 +575,311 @@
    "blob": "05e7b42b1096bf01a710ff41638c860214665e8b",
    "preuve": "pixels"
   },
+  "copie-du-site/gfx/icons/item_acid_part.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_acid_part.gif",
+   "blob": "b7901534d6e50ab9ed17f9c1b00e0d6881be4fc2",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_animal.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_animal.gif",
+   "blob": "8bce13b891ecc7bd2cc803465418b4b8bd9655e5",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_cadeau.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_cadeau.gif",
+   "blob": "b3346175c0ddea498d7e93c7a2219f954cd71468",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_chest_armag.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_chest_armag.gif",
+   "blob": "3f7faabd36836639af991d84440503c03b8327cb",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_club.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_club.gif",
+   "blob": "9ca58a4659ad1fdaaf2ebfe4222f07036de6166a",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_destroyed_rsc.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_destroyed_rsc.gif",
+   "blob": "82603e8b660a9469af6a937f8d407f8e2754a428",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_flag.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_flag.gif",
+   "blob": "3374454db0b3a464d20f6dbae1688f8624b392b7",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_hbplan_c.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_hbplan_c.gif",
+   "blob": "9033db7b2cba527a5b07b746c2d2e2835056a86d",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_lasgun.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_lasgun.gif",
+   "blob": "5e1e66e7f6ad08d33eb9093ba29edb60089188dc",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_lpoint1.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_lpoint1.gif",
+   "blob": "b24d2527d04dd163aeaba457cef5cef4eb75dfb9",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_lpoint2.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_lpoint2.gif",
+   "blob": "b03709795f4a47c2ca7f124d4e0fc4071d26fd66",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_lpoint3.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_lpoint3.gif",
+   "blob": "a8f8c72f5baa199399234205e613b86c3a87748c",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_lpoint4.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_lpoint4.gif",
+   "blob": "5289c359f7c057a60b17829b1b3c18b47c648461",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_pilegun_part.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_pilegun_part.gif",
+   "blob": "e331b3ce8bbadba3e327e2cc625f263c6cbbda1f",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_pq.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_pq.gif",
+   "blob": "b7335129007deb039c5d4f2325a0fcf54009dca8",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_reveil.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_reveil.gif",
+   "blob": "09cedf1ea5e3b93a2e69d4720fac3386136ecc06",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_reveil_off.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_reveil_off.gif",
+   "blob": "b711a4bb809004e8a7cf514028c740ccf4e1d702",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_soul.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_soul.gif",
+   "blob": "dec4369a389ca546889ced92cfbcb6a183eb8ed4",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_tagger_off.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_tagger_off.gif",
+   "blob": "b1d9d66198ac4a035378fb174d69727b77d95abc",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_taser_part.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_taser_part.gif",
+   "blob": "3c2d0b65e5f9081bde41b1554ad172c43d1e6a99",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/item_uraniu.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_uraniu.gif",
+   "blob": "46be14829f2f8e7867b8657e8c08cfd479c369ea",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_zombie_trap.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_zombie_trap.gif",
+   "blob": "d89c625ab55e10d4d8ec94659bb1a14f7f734476",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/item_zombie_trap_xl.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/item_zombie_trap_xl.gif",
+   "blob": "95abf133e55ed69ac3948fbce77d4e997662f7d1",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/r_shawin.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/r_shawin.gif",
+   "blob": "7b5fb05ceb482609b2a53bc7927f50a986c27918",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/r_tecwin.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/r_tecwin.gif",
+   "blob": "7047219892f2ac2189e796cdfef86a2420f67ff7",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/icons/small_attach.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_attach.gif",
+   "blob": "5790b6e28b3bc92845120f60ad34fae1f9bbe76b",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_def.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_def.gif",
+   "blob": "ae2cb926e549ee0260638fc6b533094db025159d",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_enter.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_enter.gif",
+   "blob": "c0e195f6bf0a0af035cfbe7b7e9174a9a609aefa",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_exit.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_exit.gif",
+   "blob": "51e59eb2c7ca5d99c6563ef1ede5036131230153",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_falsify.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_falsify.gif",
+   "blob": "d55f9e8bb0071156abc8a8ae6e36bba0670a278e",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_once.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_once.gif",
+   "blob": "5489095a10107f2c006ae92b3971c7eb593622a6",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_recycled.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_recycled.gif",
+   "blob": "f39587964ca3761c11f77b042dc102b109e23793",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_referer.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_referer.gif",
+   "blob": "a815e88b65060d62674a9802e6d376fae38825ca",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_scout_1.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_scout_1.gif",
+   "blob": "11a778cc54f3483c499dd2faa20aa7c4638b895e",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_scout_2.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_scout_2.gif",
+   "blob": "1270ae2b222f85d2e8f413a408de8ada214f6cb1",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_scout_3.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_scout_3.gif",
+   "blob": "53472bad86d3c568bcfccd1c41395054944e9a4f",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_sort.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_sort.gif",
+   "blob": "0956e11357887fd1dc8d2730cd4612b0b43ab037",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_sprint.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_sprint.gif",
+   "blob": "a7b1050305c45ce7b681246b3577245682d41b36",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_stealthy.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_stealthy.gif",
+   "blob": "b81833dc9439be6abf08e4b7653af8966e99e241",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/small_stop_escort.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/small_stop_escort.gif",
+   "blob": "3b0246531a0a6a7d5bc599c37273da3320880b77",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/status_healed.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/status_healed.gif",
+   "blob": "4ecf480cd50c13dd4ef5050b26b92ea771015ea7",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/upgrade_bunker.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/upgrade_bunker.gif",
+   "blob": "87751a017af27f620fba0419528679218a291e79",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/icons/upgrade_palace.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/icons/upgrade_palace.gif",
+   "blob": "efcac3cd432e144270ba2e66d9b1db98744bc0c2",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/loc/de/addict.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/addict.jpg",
+   "blob": "78eeff4420b97165ad96671ced7be1a871fae5f9",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/loc/de/chest.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/chest.gif",
+   "blob": "dec0c70f717f297759cb62a3853e9652c24e33ba",
+   "preuve": "probable_nom"
+  },
   "copie-du-site/gfx/loc/de/crowAvatar.gif": {
    "depot": "assets",
    "source": "_Others/Dumped by BBH/loc/de/crowAvatar.gif",
    "blob": "6a4c397b73c0bc965e157646783bc2159e915cb9",
    "preuve": "recoupe"
+  },
+  "copie-du-site/gfx/loc/de/ghost_blue.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/ghost_blue.jpg",
+   "blob": "055e8863583115afd95f748fc69fcc68d69fad58",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/loc/de/ghoulHunger.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/ghoulHunger.jpg",
+   "blob": "abe5933d8224e25956e3e8d4ca007adba30e43c8",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/loc/de/helpLink.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/helpLink.gif",
+   "blob": "43a978a06296e608760ce945e40f7e54cac942a5",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/loc/de/offline_card_v2.png": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/offline_card_v2.png",
+   "blob": "51694b66b028a4235b5713a50891b1c40e937c0d",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/loc/de/offline_infos.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/offline_infos.gif",
+   "blob": "00df1f1d4c414afe085dc47cfe94ae23162dad14",
+   "preuve": "probable_copie"
   },
   "copie-du-site/gfx/loc/de/offline_screen1.jpg": {
    "depot": "assets",
@@ -602,6 +904,30 @@
    "source": "_Others/Dumped by BBH/loc/de/offline_screen6.jpg",
    "blob": "1c13be704e42e0c28add7873120dba1df34c6dbf",
    "preuve": "recoupe"
+  },
+  "copie-du-site/gfx/loc/de/shave.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/shave.jpg",
+   "blob": "449221faa9f791074aef54ecec88e7b416da8f9e",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/loc/de/special_moderated.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/special_moderated.gif",
+   "blob": "b6a1772128a166c9a89a9a3a5f9434fd081d0a38",
+   "preuve": "probable_copie"
+  },
+  "copie-du-site/gfx/loc/de/status.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/status.gif",
+   "blob": "862bfaab275c4c2b399ace337a460ede3daad236",
+   "preuve": "probable_nom"
+  },
+  "copie-du-site/gfx/loc/de/underDevWhatNext.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/loc/de/underDevWhatNext.gif",
+   "blob": "30ff721733a6e8cf7fb132695d0d4246166d68a7",
+   "preuve": "probable_copie"
   },
   "copie-du-site/gfx/loc/en/addict.jpg": {
    "depot": "assets",
