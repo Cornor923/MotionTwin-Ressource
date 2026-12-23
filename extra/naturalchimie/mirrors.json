@@ -1,0 +1,715 @@
+{
+ "depots": {
+  "naturalchimie3": {
+   "projet": "eternaltwin/naturalchimie/naturalchimie3",
+   "commit": "435986d966463cf01896a03b3cd82f9e910b2f30"
+  },
+  "extra": {
+   "projet": "eternaltwin/naturalchimie/naturalchimie3-extra",
+   "commit": "d38d7f1b8c9976fe3c80c5742c3f0dba094801a1"
+  }
+ },
+ "preuves": {
+  "musique": "Adresse donnée par le code du jeu (SoundManager.hx : /sfx/music/<nom>.mp3, noms de data/map.xml ; gu1 par défaut dans Map.hx) ; étiquettes ID3 « Zotho LHUN », album « Naturalchimie », pistes 01 à 13 ; sk1.mp3, du même lot, est identique à la copie d'archive.org du serveur du jeu.",
+  "coupe": "Musique de la Coupe des écoles d'après le wiki d'Eternaltwin (même titre, même album, même durée). Étiquettes ID3 « Zotho LHUN », 2010, comme les treize autres musiques du lot, mais album « The Sorceress The Lover and The Barricade » et version suivante de l'encodeur ; adresse probable /sfx/music/cup.mp3, le code de l'archive ne nomme pas ce morceau.",
+  "decor": "Adresse donnée par le code du jeu (Stage.hx : /img/bg/<nom>.jpg, noms de data/map.xml). Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org.",
+  "swf": "Neuf des 17 SWF du même lot sont identiques à l'archive de Motion Twin ou aux copies d'archive.org du serveur du jeu ; noms donnés par les fichiers de compilation et le code du jeu.",
+  "icone": "Empreinte identique à celle qu'archive.org a relevée en 2014 à cette adresse (le fichier n'y est plus lisible).",
+  "site": "Adresse d'origine inconnue. Copie du site versée en bloc en janvier 2021 : 302 de ses 385 images sont identiques aux copies d'archive.org, aucune ne les contredit."
+ },
+ "fichiers": {
+  "data.naturalchimie.com/sfx/music/ap1.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/ap1.mp3",
+   "blob": "0363d0c7e549e371fa86cda115e997754843a421",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/ap1.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/ap2.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/ap2.mp3",
+   "blob": "325fd9ad5467c6b033689f4ce97d3bf3427cc2f7",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/ap2.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/ap3.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/ap3.mp3",
+   "blob": "ca250f19caed2ce682fed062e88b1427210b9bf2",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/ap3.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/cup.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/cup.mp3",
+   "blob": "a114def7e7f0b72d385e7353868ce06f6142cbe5",
+   "preuve": "coupe"
+  },
+  "data.naturalchimie.com/sfx/music/gm1.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/gm1.mp3",
+   "blob": "7f02431d461ee78ec511a5cb21c1820e5be25191",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/gm1.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/gm2.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/gm2.mp3",
+   "blob": "eb5fa6516ec8e4916d2fa6d791db25173cc86676",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/gm2.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/gm3.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/gm3.mp3",
+   "blob": "060298f8aef6836e961f98d3462bb654c12c6aae",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/gm3.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/gu1.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/gu1.mp3",
+   "blob": "284b5121bc9fed7d942e2a6c1d6f3cbfb55e3ac7",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/gu1.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/jz1.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/jz1.mp3",
+   "blob": "60b3c6f483aae8514d2fafcee7a295e33350b824",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/jz1.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/jz2.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/jz2.mp3",
+   "blob": "44a71c5ce2304d5896fc84d1ca3cef4a3e01d0f2",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/jz2.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/jz3.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/jz3.mp3",
+   "blob": "1389dac25b11f6b77d0a607960a6c743bf956e33",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/jz3.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/sk2.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/sk2.mp3",
+   "blob": "4b7f128f799536ade87773b4c996f67cc9c843a5",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/sk2.mp3"
+  },
+  "data.naturalchimie.com/sfx/music/sk3.mp3": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/bgm/sk3.mp3",
+   "blob": "2862d99f3546ed95ab0f4e1eadc1869d04672da5",
+   "preuve": "musique",
+   "url": "http://data.naturalchimie.com/sfx/music/sk3.mp3"
+  },
+  "data.naturalchimie.com/img/bg/agora.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/agora.jpg",
+   "blob": "69b347e50d24fe65fc70f54b72708e18525c7149",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/agora.jpg"
+  },
+  "data.naturalchimie.com/img/bg/aparmy.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/aparmy.jpg",
+   "blob": "a8a42a6e60a5bd1dbe0578a4007ce486bd5ae82a",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/aparmy.jpg"
+  },
+  "data.naturalchimie.com/img/bg/apchl.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/apchl.jpg",
+   "blob": "5d532a5fab0cda7599c8e03d756e92b58ccf2074",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/apchl.jpg"
+  },
+  "data.naturalchimie.com/img/bg/apcol.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/apcol.jpg",
+   "blob": "9c85f87ceb2c73cc537708d0b18db05b5a0807bc",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/apcol.jpg"
+  },
+  "data.naturalchimie.com/img/bg/apfbg.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/apfbg.jpg",
+   "blob": "ebbac5e154982235f6ab4a0f31421d932c965999",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/apfbg.jpg"
+  },
+  "data.naturalchimie.com/img/bg/aphall.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/aphall.jpg",
+   "blob": "c4b9a6bd970f61b611aef4ad7407088fa1bb4827",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/aphall.jpg"
+  },
+  "data.naturalchimie.com/img/bg/aphome.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/aphome.jpg",
+   "blob": "a93cee3868fe61a191d8e19471ba4019e800a35e",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/aphome.jpg"
+  },
+  "data.naturalchimie.com/img/bg/aplib.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/aplib.jpg",
+   "blob": "e1da696c2ff4ce37b10f1f688bb1db212fe0befb",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/aplib.jpg"
+  },
+  "data.naturalchimie.com/img/bg/apterr.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/apterr.jpg",
+   "blob": "e5ee983237d0b3aaa7ecaa318dd566f9b9e67415",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/apterr.jpg"
+  },
+  "data.naturalchimie.com/img/bg/apvos.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/apvos.jpg",
+   "blob": "7a939b513d76f84413fea388515624994f092711",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/apvos.jpg"
+  },
+  "data.naturalchimie.com/img/bg/bafa.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/bafa.jpg",
+   "blob": "325a659db9cd027a36f677be4aaf12dcd93237bc",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/bafa.jpg"
+  },
+  "data.naturalchimie.com/img/bg/cauldron.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/cauldron.jpg",
+   "blob": "91b26e7f0d0d244bdfc84dcac42abf221113a26d",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/cauldron.jpg"
+  },
+  "data.naturalchimie.com/img/bg/chouettex.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/chouettex.jpg",
+   "blob": "74f34e5e302ee8fea64c4f06529dddb951652103",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/chouettex.jpg"
+  },
+  "data.naturalchimie.com/img/bg/enfa.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/enfa.jpg",
+   "blob": "e03f257d2468aad13ad84192307ea2d8eed06c80",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/enfa.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmclim.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmclim.jpg",
+   "blob": "b6103896f485a191b1fde22cd1d763f03fc34ea3",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmclim.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmfal.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmfal.jpg",
+   "blob": "cf410caa3f57e442256e5cbcc90c4d037c72837e",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmfal.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmhome.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmhome.jpg",
+   "blob": "1457f2b707f9d7b3821a533474a1e464b52bba88",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmhome.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmkork.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmkork.jpg",
+   "blob": "c7d6601330a7211777e6437a26ac9706e7399d38",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmkork.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmkrom.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmkrom.jpg",
+   "blob": "7f9f68824e756c448961cbab8f5065cf8c3d44f7",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmkrom.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmoree.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmoree.jpg",
+   "blob": "60abd2048ac8b602fa4e43064bdcb72c4d04aa4f",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmoree.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmprai.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmprai.jpg",
+   "blob": "593aa322b62c39b660f7a2fd065fe22bdd78efd1",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmprai.jpg"
+  },
+  "data.naturalchimie.com/img/bg/gmsch.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/gmsch.jpg",
+   "blob": "f5816e6f2e24584a68089599e67bb4b4bde801ab",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/gmsch.jpg"
+  },
+  "data.naturalchimie.com/img/bg/grenier.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/grenier.jpg",
+   "blob": "571414e17d253c5020c9143449c6aaf43f0ab09e",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/grenier.jpg"
+  },
+  "data.naturalchimie.com/img/bg/guildian.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/guildian.jpg",
+   "blob": "d8ed5ee12a69b6c01bc522acad7e2a40f9ba1020",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/guildian.jpg"
+  },
+  "data.naturalchimie.com/img/bg/guwell.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/guwell.jpg",
+   "blob": "c1de1eb57238e4345b91948eb45f6e1bef7634c7",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/guwell.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzboy.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzboy.jpg",
+   "blob": "04c187d43c118041fc41898633848a2dce32ca7c",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzboy.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzcata.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzcata.jpg",
+   "blob": "ddb56afcfd462403ce9264255ddb7f3491784108",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzcata.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzclai.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzclai.jpg",
+   "blob": "8f5a27acbab02203b05eea04330dc2d3b27e0c38",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzclai.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzdoor.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzdoor.jpg",
+   "blob": "bd85f2755194fa96a00a2cdbf3563a130c37c2c4",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzdoor.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzhome.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzhome.jpg",
+   "blob": "9f075c896cb8a42986f7e169be2f9aeab1dcc3ff",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzhome.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzlabo.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzlabo.jpg",
+   "blob": "4551f0cf84640da28d731821d96c84e3dac0306a",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzlabo.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzsaka.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzsaka.jpg",
+   "blob": "d0ce2eabd59c9dd55c9ffcf8d289fda946d22453",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzsaka.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jztire.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jztire.jpg",
+   "blob": "062e6888499177dd078f3672eb4e827765473c49",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jztire.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzvent.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzvent.jpg",
+   "blob": "18b2cc559522c12615ba7cc5120e4590441e92cb",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzvent.jpg"
+  },
+  "data.naturalchimie.com/img/bg/jzzig.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/jzzig.jpg",
+   "blob": "2a2f75dd6e64ef47a7f695e55867156669d5fded",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/jzzig.jpg"
+  },
+  "data.naturalchimie.com/img/bg/kirvie.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/kirvie.jpg",
+   "blob": "6e41c487b2630c85abb5935f572edcef6d7df43f",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/kirvie.jpg"
+  },
+  "data.naturalchimie.com/img/bg/scroad.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/scroad.jpg",
+   "blob": "75d29949e76466b42847a20b72a45037658e5e66",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/scroad.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skflak.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skflak.jpg",
+   "blob": "7c91c04d5e2e51b52657b5e8927e7231b28303f5",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skflak.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skguic.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skguic.jpg",
+   "blob": "ccceb778a3b67b950e71e4bc0e8b0552de2c5b71",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skguic.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skhoma.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skhoma.jpg",
+   "blob": "c79f3a716cba1a03063c8a33a9b86803fed1204e",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skhoma.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skhomb.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skhomb.jpg",
+   "blob": "2b6b60f3e5a1072e1e9da93a7dce67e0448fce43",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skhomb.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skmedi.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skmedi.jpg",
+   "blob": "c5711f1a7bbe9addac137b442d5a4ef3279bd4bb",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skmedi.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skoasi.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skoasi.jpg",
+   "blob": "8da48b1b84b5edcf34a57d2ecb0a29e5349ac12f",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skoasi.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skobs.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skobs.jpg",
+   "blob": "b059a1338d47cfd3e5c9bc76e65ee2f526e7bac3",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skobs.jpg"
+  },
+  "data.naturalchimie.com/img/bg/skshar.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/skshar.jpg",
+   "blob": "5781fec9078cf0e9bab66942ac5f2254cc9c784e",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/skshar.jpg"
+  },
+  "data.naturalchimie.com/img/bg/sktupu.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/sktupu.jpg",
+   "blob": "f39d3186197fe5fe2a51a968badf95cc34ffff38",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/sktupu.jpg"
+  },
+  "data.naturalchimie.com/img/bg/steampunk.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/locations/steampunk.jpg",
+   "blob": "2edf6334fbfcf0c92f845028fdc7716e6580dc43",
+   "preuve": "decor",
+   "url": "http://data.naturalchimie.com/img/bg/steampunk.jpg"
+  },
+  "data.naturalchimie.com/img/inventory/tpjz.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/items/non-game_items/tpjz.png",
+   "blob": "cf2f958541328ae571e856685f3c31ca2244a979",
+   "preuve": "icone",
+   "url": "http://data.naturalchimie.com/img/inventory/tpjz.png"
+  },
+  "data.naturalchimie.com/img/inventory/tpska.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/items/non-game_items/tpska.png",
+   "blob": "8ff34cab729a18099f1dfdb1591d5e76ff81e97b",
+   "preuve": "icone",
+   "url": "http://data.naturalchimie.com/img/inventory/tpska.png"
+  },
+  "copie-du-site/cauldron/avatar_bottom_r.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/avatar_bottom_r.png",
+   "blob": "12ed1535a005de12f9e6e773c3240a3e6ae192af",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/avatar_pattern_r.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/avatar_pattern_r.png",
+   "blob": "ef3236b21801ad764d0cf175d10cfbaaeb6de91c",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/avatar_shoes_r.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/avatar_shoes_r.png",
+   "blob": "56d0b3c4cd1af423c4361c6555111e8973e0265c",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/avatar_shoes_s.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/avatar_shoes_s.png",
+   "blob": "6b2f859cbd20dab840b62c711157bea76a490434",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/avatar_top_r.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/avatar_top_r.png",
+   "blob": "68b72eea086017d3dff7d4e023d55e57477376aa",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/end_off.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/end_off.gif",
+   "blob": "94121bd0f93cc0ef3a55ee7c4b03dc51139da88f",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/grim_title_0.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/grim_title_0.jpg",
+   "blob": "154e59ceb8f0e0f87710954911b5333403482f0d",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/grim_title_1.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/grim_title_1.jpg",
+   "blob": "48c0f43e20fbf38b7f28c8377fec7d8a94311a76",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/grim_title_2.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/grim_title_2.jpg",
+   "blob": "475c42344111eddc6782abaa0d95c599ac178a61",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/grim_title_3.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/grim_title_3.jpg",
+   "blob": "98a11028e9c44c91674e06fe85d07ba31ce79f2f",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/grim_title_4.jpg": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/grim_title_4.jpg",
+   "blob": "52e38b98024b36ac34926d370e90da64881e2176",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/help_star.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/help_star.gif",
+   "blob": "09c489a3cf263ebda22d5982add7d06c0489f21a",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/next_off.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/next_off.gif",
+   "blob": "69e897a36d58e7f2dedfbc5e32a928d4d1d798b6",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/prev_off.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/prev_off.gif",
+   "blob": "05dd346f3a7dd8eeddcc220f3e214d6f39a8e89f",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/puce_failsmall.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/puce_failsmall.gif",
+   "blob": "5a309f64990fb2aa71b5c766e5c2e4c1d84e11da",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/puce_ticksmall.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/puce_ticksmall.gif",
+   "blob": "c9310cb9afb55c1f9b12f96ef869b3e907e21317",
+   "preuve": "site"
+  },
+  "copie-du-site/cauldron/start_off.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/cauldron/start_off.gif",
+   "blob": "016708fe234fbcf2c027a96481086c8e20511c28",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/actSmall.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/actSmall.gif",
+   "blob": "cd5b8e17c95dba4a9663f67253b266a0ee253907",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/classe.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/classe.gif",
+   "blob": "265baec429dbb0c5feb881bf42463e1232d33aae",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/classement.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/classement.gif",
+   "blob": "1d9c7cafcaef5e1d5096acccf6db47793c475fb9",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/coffre.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/coffre.gif",
+   "blob": "2ed0d1105cb3fde07bd236e43c580af074c6274c",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/cycle.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/cycle.png",
+   "blob": "f39c1a5953461291275cb756cc2a8b9da9622ac8",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/engrenage.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/engrenage.gif",
+   "blob": "4dc6b919b00001f55d373d508216fcb0bc1b35b2",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/icon_map.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/icon_map.gif",
+   "blob": "92c56a64b03270ffe22cec92fc306ee0cd8cc6af",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/knowpow.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/knowpow.gif",
+   "blob": "d13af7ea15cc8c1023a817b03490f9b17e942059",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/lock.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/lock.gif",
+   "blob": "38ef15144cd6a3bb0e87da58afa9d2f5fa38a5de",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/objectif.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/objectif.gif",
+   "blob": "957b2fb7d1bdc0ea608f74144b9bbce5157d28c2",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/published.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/published.gif",
+   "blob": "05d1fe0e398612449938d533ed6441a9ba33aeac",
+   "preuve": "site"
+  },
+  "copie-du-site/icons/slash.gif": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/icons/slash.gif",
+   "blob": "7911d097df0b6db03738b2c010cd3963ccce33ad",
+   "preuve": "site"
+  },
+  "copie-du-site/lutte/point_savoir.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/lutte/point_savoir.png",
+   "blob": "a269990402f67f10efc9544fd4fd8e63f7f0a939",
+   "preuve": "site"
+  },
+  "copie-du-site/quests/daily.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/quests/daily.png",
+   "blob": "bdce279235845645140564011c59eb57c11cfb7b",
+   "preuve": "site"
+  },
+  "copie-du-site/quests/icon_questGivup.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/quests/icon_questGivup.png",
+   "blob": "15978dbab76ed04a67631fb8b06a04b311a5cd76",
+   "preuve": "site"
+  },
+  "copie-du-site/quests/icon_questPause.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/quests/icon_questPause.png",
+   "blob": "c603e1a558d82258fd375cf624b90509c623b4e2",
+   "preuve": "site"
+  },
+  "copie-du-site/quests/icon_questPlay.png": {
+   "depot": "naturalchimie3",
+   "source": "front/src/assets/img/quests/icon_questPlay.png",
+   "blob": "e10f5a9a2cfa2855589dcfcafcdd6a7f8dfef74c",
+   "preuve": "site"
+  },
+  "data.naturalchimie.com/swf/cauldron.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/cauldron.swf",
+   "blob": "5b4953f4e2f5337ee4393fb940abdc2ade83ad9d",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/cauldron.swf"
+  },
+  "data.naturalchimie.com/swf/game.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/game.swf",
+   "blob": "169650be208756bb7309419930ef313245ac4a76",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/game.swf"
+  },
+  "data.naturalchimie.com/swf/mapData.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/mapData.swf",
+   "blob": "373c45807499ad07da0161de97b41f462c48ad39",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/mapData.swf"
+  },
+  "data.naturalchimie.com/swf/pnjAp.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/pnjAp.swf",
+   "blob": "c185403abde1dd1a5a92eb7487ae269f4ea6bbf5",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/pnjAp.swf"
+  },
+  "data.naturalchimie.com/swf/pnjCaul.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/pnjCaul.swf",
+   "blob": "8af425339b2f7b635cdf35e1f8e8e70ec3f58925",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/pnjCaul.swf"
+  },
+  "data.naturalchimie.com/swf/pnjGm.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/pnjGm.swf",
+   "blob": "2470a61215b28e235d5b7d619f19a77f441c1046",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/pnjGm.swf"
+  },
+  "data.naturalchimie.com/swf/pnjJz.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/pnjJz.swf",
+   "blob": "fea82f17e218b601b5e9ce640d57420d729ddc06",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/pnjJz.swf"
+  },
+  "data.naturalchimie.com/swf/wheel.swf": {
+   "depot": "extra",
+   "source": "SWF/_SWFs/wheel.swf",
+   "blob": "6f556d5e9986ff6249f643aa68fd86c12eef9ae9",
+   "preuve": "swf",
+   "url": "http://data.naturalchimie.com/swf/wheel.swf"
+  }
+ }
+}

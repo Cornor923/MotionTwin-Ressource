@@ -1689,12 +1689,15 @@
       "fetch": [],
       "local": "extra/naturalchimie",
       "section": "jeux",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie d'archive.org ou du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Naturalchimie (V1 2005, V2 2010), jeu de réflexion d'alchimie : interface, inventaire, ingrédients, écoles, SWF du jeu (versions française et anglaise, Naturalchemist).",
       "notes": [
         "La première version est absente de l'archive Motion Twin, et de la seconde l'archive n'a que le client Flash (« Naturalchimie 2 ») : copies des fichiers servis par les sites, gardées par la Wayback Machine (archive.org) ; chaque fiche donne l'adresse d'origine et la date de capture, avec un lien vers la copie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+        "Première capture de chaque adresse, puis chaque contenu différent servi ensuite à la même adresse (version redessinée : <nom>@<date>), avant 2021 ; envois des membres et éléments tiers écartés ; une image déjà dans l'archive ou dans une autre catégorie est seulement notée sur sa fiche (« Aussi dans l'archive »).",
+        "Complété par ce que l'équipe d'Eternaltwin avait copié depuis le site avant sa fermeture (dépôts GitLab naturalchimie3 et naturalchimie3-extra, commit épinglé) : 13 musiques, 47 décors de lieux, huit SWF, 36 images ; seulement les fichiers d'origine, pas ceux que ce projet a redessinés ; la fiche donne la copie et ce qui l'authentifie.",
+        "Musiques composées par Zotho Lhun, quatorze en tout ; titres tirés des étiquettes des fichiers. « cup » est celle de la Coupe des écoles.",
+        "Sons introuvables : le jeu en chargeait 17 depuis data.naturalchimie.com/sfx/, qu'aucune source connue n'a gardés. Rideau de fin de partie : interface_endgame, shake ; panneau d'effet : interface_in, interface_out ; récolte des objets : wombat_dent2 ; wombat : wombat_loop, wombat_dent1, wombat_dent2 ; autres : special_start, special_loop, dynamite, protoplop, inversion, inversion_chorus, chute_accentue, arcelectrique, congelation, vent."
       ],
       "scan": [""],
       "collections": {}

@@ -543,8 +543,28 @@ rendus, mais elle a ses propres exports et garde ses formes, bitmaps et sons, d�
 versions du client de Studio Quiz, sans clip différent, passent ainsi en quelques secondes au lieu de deux heures et
 demie de rendu chacune.
 
+**Copies d'Eternaltwin** (`gitlab_mirror.py`, `extra/<id>/mirrors.json`) : ce qu'archive.org n'a pas gardé et que
+l'équipe d'Eternaltwin avait copié depuis un site avant sa fermeture. `mirrors.json`, tenu à la main, donne pour chaque
+fichier le dépôt GitLab et son commit, le chemin, l'empreinte git (un contenu différent est refusé), l'adresse
+d'origine quand elle est attestée et la preuve retenue, montrée sur la fiche. Ces dépôts mêlent copies du site et
+éléments redessinés pour le nouveau jeu : un fichier n'est repris que si quelque chose d'extérieur au dépôt
+l'authentifie. Pour Naturalchimie (`naturalchimie3`, `naturalchimie3-extra`) :
+- images : le commit `9961d7c` (20 janvier 2021) verse 385 fichiers du site d'un coup ; 302 sont identiques octet pour
+  octet à nos copies d'archive.org, et deux autres (`tpjz.png`, `tpska.png`) ont l'empreinte qu'archive.org en avait
+  relevée sans pouvoir les rendre. Repris : les 83 qui manquaient, dont 47 décors de lieux (`/img/bg/<nom>.jpg`, noms
+  de `data/map.xml` dans l'archive). Les 34 dont l'adresse n'est pas attestée sont sous `copie-du-site/` ;
+- musiques : adresse et noms donnés par `SoundManager.hx` et `data/map.xml` ; `sk1.mp3` est identique à la copie
+  d'archive.org, et les treize fichiers ont le même encodeur, l'album « Naturalchimie » et des pistes qui se suivent. Le
+  wiki d'Eternaltwin intervertit les titres de `gm2` / `gm3` et d'`ap2` / `ap3` : les étiquettes font foi. L'album
+  de khinsider (13 pistes) a les mêmes titres, durées et tailles : rien de plus. La quatorzième, `cup.mp3` (Coupe des
+  écoles), a un autre album et une version suivante de l'encodeur, et le code de l'archive ne la nomme pas ; reprise
+  parce que ses étiquettes (titre, album, Zotho Lhun, 2010) et sa durée sont celles que donne le wiki, sans adresse
+  d'origine attestée ;
+- SWF : 9 des 17 du lot sont identiques à l'archive ou à archive.org ; les huit autres sont repris ;
+- écartés : les chiffres `score_*.gif`, `belt_slot.gif` et `bag.png` ajoutés plus tard sans source, les `.xcf`, `.svg`, logos modifiés et images recadrées du projet, les exports FFDec.
+
 Catalogue : collection = site et dossier d'origine ; la fiche donne la licence, l'adresse d'origine, la date de
-capture (et la description d'une récompense), avec un lien vers la copie d'archive.org. Un fichier identique à une
+capture (et la description d'une récompense), avec un lien vers la copie d'archive.org ou de GitLab. Un fichier identique à une
 ressource déjà vue (archive Motion Twin ou jeu précédent de `games.json`) n'est pas répété : il est noté sur la fiche
 de celle-ci (« Aussi dans l'archive : <jeu> : <copie> »).
 
@@ -683,6 +703,10 @@ d'images, `sh` planche (WebP ou PNG), `cols` colonnes de la planche, `fps` caden
 ## 10. Limites connues
 
 - Pas de son pour Mush et Alphabounce (absent de l'archive) ; Galaxy55 a ses 12 bruitages en WAV.
+- Naturalchimie 2 : 17 bruitages chargés depuis `data.naturalchimie.com/sfx/` manquent partout (archive, archive.org,
+  GitLab d'Eternaltwin et son historique, wiki, khinsider) : `interface_endgame`, `shake`, `interface_in`,
+  `interface_out`, `wombat_loop`, `wombat_dent1`, `wombat_dent2`, `special_start`, `special_loop`, `dynamite`,
+  `protoplop`, `inversion`, `inversion_chorus`, `chute_accentue`, `arcelectrique`, `congelation`, `vent`.
 - Galaxy55 : paramètres LabChirp non décodés ; `.bae` sans couleurs de matériaux (gris) ; en `file://` le navigateur
   refuse la texture dans WebGL, la porte s'affiche alors sans texture (l'aperçu PNG la montre) ; données Haxe chiffrées
   de explore.swf non lues ; `ui.fla` / `ui.swf` vides.
@@ -940,3 +964,14 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
    Story, Rockfaller) et notées sur sa fiche ; la boîte de Tower Quest rejoint son ensemble (6 fiches).
 4. 62 734 ressources dans l'archive, 14 019 hors archive, 76 753 en tout ; `gen/` 1 601 Mo (Fever 75 Mo),
    `catalog.js` 42 Mo ; `build_catalog.py` 1 h 19 avec les caches remplis.
+
+**2026-12-23** — Naturalchimie complété par les copies d'Eternaltwin :
+1. Demande : les sons de la partie (rideau, récolte, wombat), chargés depuis `data.naturalchimie.com/sfx/` et absents
+   des SWF. `SoundManager.hx` donne leurs noms ; 17 restent introuvables (§10).
+2. GitLab de Naturalchimie 3 (§5.10) : 104 fichiers repris par `gitlab_mirror.py`, empreintes contrôlées : 13 musiques
+   (la quatorzième, `sk1`, était déjà là), 47 décors, 34 images du site sans adresse attestée, 2 icônes, 8 SWF. Les 17
+   bruitages de `sfx/game` sont ceux de `sound.swf`, déjà extraits. L'album de khinsider reprend les mêmes 13 pistes.
+3. Naturalchimie passe de 2 544 à 3 523 fiches : 1 041 nouvelles, 62 anciennes repliées sur un dessin identique des
+   nouveaux SWF (contenus comparés). `chouettex`, `enfa` et `guildian`, identiques à des images de Naturalchimie 2,
+   sont notés sur leur fiche.
+4. 62 734 ressources dans l'archive, 14 998 hors archive, 77 732 en tout ; `catalog.js` 43 Mo.

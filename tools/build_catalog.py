@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'flash'))
-import audio, cdb_images, fla_items, gal, models, parts, presets, sheets, swf_items, wayback, xcf
+import audio, cdb_images, fla_items, gal, gitlab_mirror, models, parts, presets, sheets, swf_items, wayback, xcf
 
 WORK = os.environ.get('MT_WORK', os.path.join(os.path.expanduser('~'), 'motiontwin-assets-work'))
 GEN = os.path.join(ROOT, 'gen')
@@ -68,6 +68,7 @@ class Game:
         if cfg.get('local'):  # dossier du dépôt hors de l'archive : copies d'archive.org (wayback.py)
             self.base = os.path.join(ROOT, cfg['local'])
             self.origin = json.load(open(os.path.join(self.base, 'sources.json'), encoding='utf-8'))
+            self.origin.update(gitlab_mirror.load(self.base))  # copies reprises d'un GitLab d'Eternaltwin
             names = os.path.join(self.base, 'names.json')  # noms des récompenses (Twinoid)
             self.names = json.load(open(names, encoding='utf-8')) if os.path.exists(names) else {}
         self.items = []
@@ -78,9 +79,21 @@ class Game:
 
     def source_url(self, path):
         o = self.origin.get(path.split('#')[0])
+        if o and o.get('mirror'):
+            return o['page']
         if o:  # copie de la Wayback Machine
             return 'https://web.archive.org/web/%s/%s' % (o['capture'], o['url'])
         return '%s/blob/main/%s/%s' % (self.repo, self.cfg['folder'], path)
+
+    def provenance(self, item, path):
+        """copie hors archive : adresse d'origine, date de capture ou dépôt GitLab, nom (récompense, musique)"""
+        o, named = self.origin.get(path), self.names.get(path, {})
+        if o:
+            how = {k: o[k] for k in ('mirror', 'commit', 'proof')} if o.get('mirror') else dict(capture=o['capture'])
+            item['x'] = dict(origin=o['url'], **how, **({'desc': named['d']} if named.get('d') else {}))
+            if named.get('n'):
+                item['n'] = named['n']
+        return item
 
     def excluded(self, path):
         return any(fnmatch.fnmatch(path, pat) for pat in self.cfg.get('exclude', []))
@@ -117,8 +130,9 @@ class Game:
                         self.add(dict(i=path, t='svg', n=os.path.splitext(fn)[0], s=rel(full), p=path,
                                       z=os.path.getsize(full), u=self.source_url(path)))
                     elif ext in AUDIO:
-                        self.add(dict(i=path, t='snd', n=os.path.splitext(fn)[0], s=rel(full), p=path,
-                                      z=os.path.getsize(full), u=self.source_url(path)))
+                        self.add(self.provenance(
+                            dict(i=path, t='snd', n=os.path.splitext(fn)[0], s=rel(full), p=path,
+                                 z=os.path.getsize(full), u=self.source_url(path)), path))
                     elif ext == '.gal':
                         gal.add(self, full, path, sys.modules[__name__])
                     elif ext == '.xcf':
@@ -138,11 +152,7 @@ class Game:
         t = 'gif' if n > 1 else 'img'
         item = dict(i=path, t=t, n=os.path.splitext(os.path.basename(path))[0], s=rel(full), p=path, w=w, h=h,
                     f=n, z=os.path.getsize(full), fmt=os.path.splitext(path)[1][1:].upper(), u=self.source_url(path))
-        if path in self.origin:  # copie d'archive.org : adresse d'origine, date de capture, nom de la récompense
-            o, named = self.origin[path], self.names.get(path, {})
-            item['x'] = dict(origin=o['url'], capture=o['capture'], **({'desc': named['d']} if named.get('d') else {}))
-            if named.get('n'):
-                item['n'] = named['n']
+        self.provenance(item, path)
         if path.lower().endswith('.tga'):  # le navigateur ne lit pas le TGA : copie PNG, fichier d'origine en `o`
             out = os.path.join(GEN, self.cfg['id'], 'conv', path + '.png')
             os.makedirs(os.path.dirname(out), exist_ok=True)

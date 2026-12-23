@@ -24,7 +24,8 @@ Carapass, Conquisla (2008), Majority (2010), MotionBall 2, Mini Troopers, Tower 
 Ludem, édité par Motion Twin), Arkadeo (2013), Street Writer, Braziball (2014), Drakarnage (2015) et le site de Motion
 Twin (logos, captures, portraits en pixel art de l'équipe…). Chaque fiche donne l'adresse d'origine et la date de
 capture. Ces fichiers sont sous licence Motion Twin (Tower Quest : Carpe Ludem et Motion Twin), pas sous la licence CC
-BY-NC-SA de l'archive (voir `NOTICE`).
+BY-NC-SA de l'archive (voir `NOTICE`). Naturalchimie est complété par les fichiers du site que l'équipe d'Eternaltwin
+avait copiés avant sa fermeture (musiques, décors, SWF ; dépôt, commit et preuve d'authenticité sur chaque fiche).
 
 ![Clips Flash d'Alphabounce](docs/img/apercu.png)
 
@@ -63,8 +64,8 @@ BY-NC-SA de l'archive (voir `NOTICE`).
 
 Parmi les formes vectorielles, 5 905 symboles de `.fla` ont plusieurs images et sont animés (planche SVG).
 
-Hors archive, 14 019 ressources (copies d'archive.org sous licence Motion Twin ;
-Tower Quest : Carpe Ludem et Motion Twin) :
+Hors archive, 14 998 ressources (copies d'archive.org, plus celles du GitLab d'Eternaltwin pour Naturalchimie, sous
+licence Motion Twin ; Tower Quest : Carpe Ludem et Motion Twin) :
 
 | Section · jeu | Images | GIF animés | Clips Flash rendus | Formes vectorielles (SVG) | Sons |
 |---|---:|---:|---:|---:|---:|
@@ -76,7 +77,7 @@ Tower Quest : Carpe Ludem et Motion Twin) :
 | **Jeux absents de l'archive** | | | | | |
 | Frutiparc | 781 | 6 | 79 | 464 | 4 |
 | Mon Lapin | 207 | 3 | 0 | 0 | 0 |
-| Naturalchimie | 672 | 2 | 107 | 1 762 | 1 |
+| Naturalchimie | 753 | 2 | 259 | 2 478 | 31 |
 | Popotamo | 227 | 2 | 1 | 1 | 0 |
 | CroqueMonster | 456 | 3 | 11 | 765 | 0 |
 | Studio Quiz | 60 | 0 | 121 | 1 546 | 30 |
@@ -175,6 +176,7 @@ tools/models.py            modèles 3D (.bae, .md) : maillage, OBJ, aperçu (ren
 tools/fla_items.py         symboles, bitmaps et sons des .fla (xfl.py, fla_bin.py, fla_compose.py, vector_svg.py)
 tools/fla_decoder/         lecteur des .fla binaires repris de eddiemoore/fla-decoder (MIT), avec tools/olefile/ (BSD)
 tools/wayback.py           jeux et sites hors archive copiés d'archive.org (extra/<jeu>/ : relevé, fichiers, sources)
+tools/gitlab_mirror.py     fichiers des sites sauvés par Eternaltwin (extra/<jeu>/mirrors.json : dépôt, commit, empreinte, preuve)
 tools/twinoid_icons.py     icônes Twinoid copiées d'archive.org (extra/twinoid/ : images, captures, sources, noms) ;
                            --boxes : boîtes des jeux de l'accueil de Twinoid (boxes.json)
 tools/fla_patch.py         corrections de fla-decoder (formes, instances), fla_archive.py (numéros MFC, calques,

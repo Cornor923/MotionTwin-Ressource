@@ -69,8 +69,9 @@ Après une reconstruction, versionner `catalog.js` et `gen/` avec `games.json` (
   et jeux absents (`tools/wayback.py`, `SETS`), copies d'archive.org (`captures.json` -> fichiers, `sources.json`) ;
   jeux `local` de games.json avec `license` (licence Motion Twin, pas CC ; `holder` pour un autre ayant droit : Tower
   Quest, de Carpe Ludem, dont les fichiers sont retirés des icônes Twinoid et du site). Ne rien y ajouter qui ne
-  vienne pas d'un serveur de Motion Twin ; écarter envois des membres, badges, logos de réseaux sociaux et de sites
-  partenaires. Versions : `<nom>@<date>` (4e champ de `captures.json`) ; filtre modifié : `wayback.py
+  vienne pas d'un serveur de Motion Twin (une copie prise sur un GitLab d'Eternaltwin passe par `extra/<id>/mirrors.json`
+  et `tools/gitlab_mirror.py`, avec une preuve extérieure à ce dépôt : ils mêlent originaux et remakes) ; écarter
+  envois des membres, badges, logos de réseaux sociaux et de sites partenaires. Versions : `<nom>@<date>` (4e champ de `captures.json`) ; filtre modifié : `wayback.py
   --refilter`. archive.org refuse les connexions si on va trop vite : trois requêtes à la fois au plus,
   téléchargements en arrière-plan. Boîtes des jeux de l'accueil de Twinoid : `twinoid_icons.py --boxes`
   (`extra/twinoid/boxes.json`, pages en cache dans `MT_WORK/twinoid_accueil`) ; jamais de relevé en bloc de

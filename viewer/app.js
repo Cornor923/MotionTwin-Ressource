@@ -144,7 +144,7 @@
   };
   $('source-line').replaceChildren('Archive officielle ',
     el('a', { href: c.repo, target: '_blank', rel: 'noopener', text: 'motion-twin/WebGamesArchives' }),
-    part(true), el('br'), 'Hors archive (archive.org)', part(false));
+    part(true), el('br'), 'Hors archive (archive.org, GitLab d’Eternaltwin)', part(false));
   $('licence').replaceChildren(
     el('strong', { text: 'Licence' }), el('br'),
     'Ressources © Motion Twin, publiées sous ',
@@ -153,7 +153,7 @@
     ...[...new Set(c.games.filter((g) => g.license).map((g) => g.license.name))].flatMap((name) => {
       const games = c.games.filter((g) => g.license && g.license.name === name);  // hors archive, par licence
       const holder = games[0].license.holder || 'Motion Twin';
-      return [el('br'), el('br'), `Hors archive (${games.map((g) => g.name).join(', ')}) : copies d'archive.org, `
+      return [el('br'), el('br'), `Hors archive (${games.map((g) => g.name).join(', ')}) : copies d'archive.org ou du GitLab d'Eternaltwin, `
         + `© ${holder}, sous ${name.replace(/^Licence/, 'licence')} et non sous CC BY-NC-SA.`];
     }),
     el('br'), el('br'),

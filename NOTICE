@@ -17,7 +17,8 @@ Muxxu/LaBrute/, Muxxu/Odyssey/, Muxxu/Snake/ ; TwinoidGoals/ pour les noms des r
 Exception : extra/ (catégories « hors archive » de la page : icônes Twinoid dans extra/twinoid/, jeux et site de
 Motion Twin absents de l'archive dans extra/<jeu>/) contient des fichiers qui ne sont pas dans l'archive : copies
 que la Wayback Machine (https://web.archive.org) a gardées des fichiers servis par les sites de Motion Twin (adresse
-d'origine et date de capture de chacun dans extra/<jeu>/sources.json), ainsi que les fichiers que la page en tire
+d'origine et date de capture de chacun dans extra/<jeu>/sources.json) ou que l'équipe d'Eternaltwin avait faites
+(https://gitlab.com/eternaltwin, dépôt et commit de chacun dans extra/<jeu>/mirrors.json), ainsi que les fichiers que la page en tire
 dans gen/. Ils restent (c) Motion Twin, sous licence Motion Twin (extra/towerquest/ : Tower Quest, (c) Carpe Ludem,
 développeur, et Motion Twin, éditeur) : ils ne sont pas couverts par la licence CC BY-NC-SA 4.0 de l'archive ni par
 celle de ce dépôt, et aucune licence libre publiée pour ces fichiers n'a été trouvée. Ils sont montrés dans le même
