@@ -1,0 +1,27 @@
+{
+ "depots": {
+  "mirror": {
+   "projet": "eternaltwin/mush/mirror",
+   "commit": "e731f936707e7e496c277f9b7b7d81b935cc13ea"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du serveur de Mush.",
+  "code": "Adresse d'origine non attestée. Client nommé par le code du jeu dans l'archive Motion Twin (src/common/Const.hx : /swf/iso.swf) ; 15 de ses 16 images sont dans l'archive, la seizième est la planche des personnages."
+ },
+ "fichiers": {
+  "copie-du-site/swf/iso.swf": {
+   "depot": "mirror",
+   "source": "swf/iso.swf",
+   "blob": "c587bc32c663be2990a1cfa9ece81aa7013b42df",
+   "preuve": "code"
+  },
+  "mush.twinoid.com/swf/trailer.swf": {
+   "depot": "mirror",
+   "source": "swf/trailer.swf",
+   "blob": "4663397b0e1bd3cc54965398644d4a6cb3094a35",
+   "preuve": "capture",
+   "url": "http://mush.twinoid.com/swf/trailer.swf"
+  }
+ }
+}

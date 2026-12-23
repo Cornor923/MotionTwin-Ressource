@@ -1,0 +1,20 @@
+{
+ "depots": {
+  "socratomancie": {
+   "projet": "eternaltwin/socratomancie/socratomancie",
+   "commit": "fc1414771907491064f20927cae0084c4f40e52c"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du serveur de Socratomancie (20050531134924)."
+ },
+ "fichiers": {
+  "socratomancie.com/socrate.swf": {
+   "depot": "socratomancie",
+   "source": "public/socrate.swf",
+   "blob": "f6149523ac67da3395611493abeecdd72a091db5",
+   "preuve": "capture",
+   "url": "http://www.socratomancie.com/socrate.swf"
+  }
+ }
+}

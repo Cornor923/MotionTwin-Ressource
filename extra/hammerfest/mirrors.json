@@ -1,0 +1,602 @@
+{
+ "depots": {
+  "archive": {
+   "projet": "eternaltwin/hammerfest/archive",
+   "commit": "cd0625406dd0f19f3bea92344ab212a95c0d0f4d"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du site de Hammerfest.",
+  "site": "Adresse d'origine inconnue. Copie des fichiers du site, versée en bloc par Eternaltwin : 75 des 89 images du même commit sont identiques octet pour octet aux copies d'archive.org du serveur du jeu, aucune ne les contredit (aucune des autres adresses n'a été capturée)."
+ },
+ "fichiers": {
+  "copie-du-site/img/design/headers/fr/header_christmas.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/fr/header_christmas.jpg",
+   "blob": "20e6ffdf0cd7fefaf8e5d6c13dbd5cbd23938bcf",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/adventure1.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/adventure1.gif",
+   "blob": "32067baf2d66d7bf0b52863c04cc99a5ead44589",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/adventure2.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/adventure2.gif",
+   "blob": "5efed53c49f71c0407964f929515718998148d85",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/icon_endGame_menu.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/icon_endGame_menu.gif",
+   "blob": "58106061003f1fb40eb2fb77cabd63309c0bd652",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/multiscreen01.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/menu/multiscreen01.jpg",
+   "blob": "3362e809014c2155fe949b7425277538c6a7ff0b",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/multiscreen02.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/menu/multiscreen02.jpg",
+   "blob": "4748c283d22fc7266dfc62f625499f6a81911269",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/set_soc_0.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/set_soc_0.gif",
+   "blob": "090c416200d7b18351da62e3ca6cd117e0ae8d46",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/set_soc_1.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/set_soc_1.gif",
+   "blob": "fe38401424e42ed66c1af308e63cc270b1040284",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/set_soc_2.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/set_soc_2.gif",
+   "blob": "206edd50187f584f49448f34a4e90694f9b77dbe",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/set_soc_3.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/set_soc_3.gif",
+   "blob": "10555290e8743275a089b7fb92b1bd418bf83846",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/set_ta_0.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/set_ta_0.gif",
+   "blob": "f22128a4e0c194e39233a4bf13f99d4a86e0d820",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/smarrow_002.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/smarrow_002.gif",
+   "blob": "853fa4cb61784cfb99c37828303ed0ddc9d12aa0",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/tutorial1.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/tutorial1.gif",
+   "blob": "c31fb35c7821536756860c43285fa15aa87ba1c8",
+   "preuve": "site"
+  },
+  "copie-du-site/img/design/menu/tutorial2.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/tutorial2.gif",
+   "blob": "afccc0f12018a7cd42d1ed88461ccaaf41aa4a92",
+   "preuve": "site"
+  },
+  "hammerfest.es/img/design/headers/es/header.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/es/header.jpg",
+   "blob": "0691efabbcca069b99df4f31dd95f3da8ec268b8",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.es/img/design/headers/es/header.jpg"
+  },
+  "hammerfest.es/img/design/icon_foro.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_foro.png",
+   "blob": "ec1c1d23de3e065b8054a879641aa7a90efd633d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.es/img/design/icon_foro.png"
+  },
+  "hammerfest.fr/img/design/button_intro.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/button_intro.jpg",
+   "blob": "304dbed615b51b31abae5c793780ab118c6bf045",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/button_intro.jpg"
+  },
+  "hammerfest.fr/img/design/button_learn.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/button_learn.jpg",
+   "blob": "5ef4c95b56a4175c3624ec613baa4238e3dc5ab5",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/button_learn.jpg"
+  },
+  "hammerfest.fr/img/design/button_subscribe.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/button_subscribe.jpg",
+   "blob": "1942bdca6e3b1f3fc4a4b0f82a7ff351a79a66a1",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/button_subscribe.jpg"
+  },
+  "hammerfest.fr/img/design/contentbg.gif": {
+   "depot": "archive",
+   "source": "static/img/design/contentbg.gif",
+   "blob": "92228a5855c1b362ce816e4b865f36b0c41a77c2",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/contentbg.gif"
+  },
+  "hammerfest.fr/img/design/feature_01.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/feature_01.jpg",
+   "blob": "fd1ad5a0e745bfa201c2e9068a0d70da9f4e8bdf",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/feature_01.jpg"
+  },
+  "hammerfest.fr/img/design/feature_02.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/feature_02.jpg",
+   "blob": "e2c930151199a91cfe012b43aa163d5c429b4dc0",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/feature_02.jpg"
+  },
+  "hammerfest.fr/img/design/feature_03.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/feature_03.jpg",
+   "blob": "a350d7960ba7df62568af09054ea85167b7786da",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/feature_03.jpg"
+  },
+  "hammerfest.fr/img/design/footer.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/footer.jpg",
+   "blob": "103ae65aa48b0cf68e932162a1bbbfd22c36985d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/footer.jpg"
+  },
+  "hammerfest.fr/img/design/gamebottombar.gif": {
+   "depot": "archive",
+   "source": "static/img/design/gamebottombar.gif",
+   "blob": "2c28cb1e44cbdf529dbd8ae3c82f5879c321e5ad",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/gamebottombar.gif"
+  },
+  "hammerfest.fr/img/design/gametopbar.gif": {
+   "depot": "archive",
+   "source": "static/img/design/gametopbar.gif",
+   "blob": "238e751b8f5bb7df6b0f92915ce7befebddaa0b9",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/gametopbar.gif"
+  },
+  "hammerfest.fr/img/design/header.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/fr/header.jpg",
+   "blob": "d42436b9b6fc3e4771ba570827c9492e732f6b7a",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/header.jpg"
+  },
+  "hammerfest.fr/img/design/header_soccer.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/fr/header_soccer.jpg",
+   "blob": "a5e43434321c61fd81ff9469b10279a051d94517",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/header_soccer.jpg"
+  },
+  "hammerfest.fr/img/design/headers/fr/header_new.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/fr/header_new.jpg",
+   "blob": "55e9cc4f33542ed07b10f8f4ce71ffa1c7fb2833",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/headers/fr/header_new.jpg"
+  },
+  "hammerfest.fr/img/design/headers/fr/header_noel.gif": {
+   "depot": "archive",
+   "source": "static/img/design/headers/fr/header_noel.gif",
+   "blob": "2729f535781fcaba43ef7a0afcd1ccacee8e97f8",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/headers/fr/header_noel.gif"
+  },
+  "hammerfest.fr/img/design/help_adventure.gif": {
+   "depot": "archive",
+   "source": "static/img/design/help_adventure.gif",
+   "blob": "e3a1fbfdd85e79eea465d5d9baa2040cb5dd0141",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/help_adventure.gif"
+  },
+  "hammerfest.fr/img/design/help_fridge.gif": {
+   "depot": "archive",
+   "source": "static/img/design/help_fridge.gif",
+   "blob": "cb62250be7ff47022bf82e30f5bc7af371629381",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/help_fridge.gif"
+  },
+  "hammerfest.fr/img/design/help_opt.gif": {
+   "depot": "archive",
+   "source": "static/img/design/help_opt.gif",
+   "blob": "d44cfe16927959f236cd28ff79ec0680b091007a",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/help_opt.gif"
+  },
+  "hammerfest.fr/img/design/help_pyr.gif": {
+   "depot": "archive",
+   "source": "static/img/design/help_pyr.gif",
+   "blob": "3eb4ab0006036f73edf832ab16f2ab85286004eb",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/help_pyr.gif"
+  },
+  "hammerfest.fr/img/design/help_quest.gif": {
+   "depot": "archive",
+   "source": "static/img/design/help_quest.gif",
+   "blob": "3ec63552ce4d3d341c936ee8a257b5c4b427d625",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/help_quest.gif"
+  },
+  "hammerfest.fr/img/design/iadv_blue.gif": {
+   "depot": "archive",
+   "source": "static/img/design/iadv_blue.gif",
+   "blob": "f8ef399c9b27d59b1b5c30fc418307b131b6815e",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/iadv_blue.gif"
+  },
+  "hammerfest.fr/img/design/icon_account.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_account.png",
+   "blob": "efbe125d7fc12bf5a638dffca9231f0af086cd1f",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_account.png"
+  },
+  "hammerfest.fr/img/design/icon_attention.gif": {
+   "depot": "archive",
+   "source": "static/img/design/icon_attention.gif",
+   "blob": "e57b05ff5480829ed4ba401f5d8d55795e3823ff",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_attention.gif"
+  },
+  "hammerfest.fr/img/design/icon_forum.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_forum.png",
+   "blob": "3cca9b61d98de0ef36b835465aa2538c6d2d256d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_forum.png"
+  },
+  "hammerfest.fr/img/design/icon_inventory.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_inventory.png",
+   "blob": "8a9f26b4d6f345cecede2ae3738e4b5d884843ee",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_inventory.png"
+  },
+  "hammerfest.fr/img/design/icon_inventory_on.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_inventory_on.png",
+   "blob": "c7b36d6010745f5305f14664e97f47785efdf045",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_inventory_on.png"
+  },
+  "hammerfest.fr/img/design/icon_logout.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_logout.png",
+   "blob": "0082a0517a90f2b4a01d0b631bc39085df7b0bcf",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_logout.png"
+  },
+  "hammerfest.fr/img/design/icon_play.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_play.png",
+   "blob": "118601a42dc3d65914ba2c8d36c80eddb3f453ce",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_play.png"
+  },
+  "hammerfest.fr/img/design/icon_play_on.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_play_on.png",
+   "blob": "be404081023d1eef1803db3c2f3421a4a5064500",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_play_on.png"
+  },
+  "hammerfest.fr/img/design/icon_pyramid_1.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_pyramid_1.png",
+   "blob": "7008678c63d3db39e2a97b7805bb9271e33b1a3d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_pyramid_1.png"
+  },
+  "hammerfest.fr/img/design/icon_pyramid_2.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_pyramid_2.png",
+   "blob": "0fc89da127cfee51906704c374278593e95cb08e",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_pyramid_2.png"
+  },
+  "hammerfest.fr/img/design/icon_pyramid_3.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_pyramid_3.png",
+   "blob": "d216368584e54b2427bc18ea01b3aba56e896fb3",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_pyramid_3.png"
+  },
+  "hammerfest.fr/img/design/icon_pyramid_4.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_pyramid_4.png",
+   "blob": "7a1db90b02baf45eb9142f98e070e5252e6628c4",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_pyramid_4.png"
+  },
+  "hammerfest.fr/img/design/icon_pyramid_hof.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_pyramid_hof.png",
+   "blob": "be7157e74d4a09b187a07583015c1d97d4e662dc",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_pyramid_hof.png"
+  },
+  "hammerfest.fr/img/design/icon_quests.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_quests.png",
+   "blob": "93c8307dc7fe832d2a7f5d9bb2fb16e1ec9e219d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_quests.png"
+  },
+  "hammerfest.fr/img/design/icon_quests_on.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_quests_on.png",
+   "blob": "628fff262e402cc287850300cdbaaaf4d5bc0c2d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_quests_on.png"
+  },
+  "hammerfest.fr/img/design/icon_score.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_score.png",
+   "blob": "2bcef5c0d5c3c0f9df5d8a581d19abad03a296d9",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_score.png"
+  },
+  "hammerfest.fr/img/design/icon_score_on.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_score_on.png",
+   "blob": "a7b1144f8c69ae31ff5ee0620a7edd41a56add83",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_score_on.png"
+  },
+  "hammerfest.fr/img/design/icon_shop.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_shop.png",
+   "blob": "9148f4009b1f8640971c81d654035b5a3c76b0c8",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_shop.png"
+  },
+  "hammerfest.fr/img/design/icon_sponsor.png": {
+   "depot": "archive",
+   "source": "static/img/design/icon_sponsor.png",
+   "blob": "74482fe244f0f4bc11a1284909b7b6c799c0b50b",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/icon_sponsor.png"
+  },
+  "hammerfest.fr/img/design/iint_blue.gif": {
+   "depot": "archive",
+   "source": "static/img/design/iint_blue.gif",
+   "blob": "ccfb3208a57f0f9957df09d56690da945e6c2971",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/iint_blue.gif"
+  },
+  "hammerfest.fr/img/design/itutorial_blue.gif": {
+   "depot": "archive",
+   "source": "static/img/design/itutorial_blue.gif",
+   "blob": "9d746af1028cd9ce2ed51f89953dc943e7257e44",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/itutorial_blue.gif"
+  },
+  "hammerfest.fr/img/design/landscape.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/landscape.jpg",
+   "blob": "ef302c408f9b5b3142f5878d4455839192e95606",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/landscape.jpg"
+  },
+  "hammerfest.fr/img/design/menu/arrow.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/arrow.gif",
+   "blob": "c9002f7d9c8671a8449e2a1a13b3d2463407aa06",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/arrow.gif"
+  },
+  "hammerfest.fr/img/design/menu/iadv.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/iadv.gif",
+   "blob": "4637d53ce546ba8b45ba24e27bcb4c9ca4a6e933",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/iadv.gif"
+  },
+  "hammerfest.fr/img/design/menu/iadv_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/iadv_over.gif",
+   "blob": "bed160756fa6578b15c3d1352c71d52357373f2d",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/iadv_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/ibossrush.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/ibossrush.gif",
+   "blob": "53d8c4a2dafea04d3ef6b2f09d7340f3b8b2f968",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/ibossrush.gif"
+  },
+  "hammerfest.fr/img/design/menu/ibossrush_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/ibossrush_over.gif",
+   "blob": "47dd78e714a0fd08f948db5bdd61365e7c584ea0",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/ibossrush_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/igorwonder.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/igorwonder.gif",
+   "blob": "1ebb54015c12ba0b1a581f3bd6beb8851781a99e",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/igorwonder.gif"
+  },
+  "hammerfest.fr/img/design/menu/imenub.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/imenub.gif",
+   "blob": "3d48b48682691c7611be934455558957da482254",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/imenub.gif"
+  },
+  "hammerfest.fr/img/design/menu/imulticoop.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/imulticoop.gif",
+   "blob": "114cd7ef768c3d900a105b3a3d2a7d0c188f23f6",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/imulticoop.gif"
+  },
+  "hammerfest.fr/img/design/menu/imulticoop_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/imulticoop_over.gif",
+   "blob": "f1facf256bc91acea406d6e7a2f1a324b0aac087",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/imulticoop_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/imultitime.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/imultitime.gif",
+   "blob": "c3d12143f9296048863939b3343ca7605e2ab805",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/imultitime.gif"
+  },
+  "hammerfest.fr/img/design/menu/imultitime_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/imultitime_over.gif",
+   "blob": "5376e7c32df1caa415857bb8f3c10b27c3cb2120",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/imultitime_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/isoccer.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/isoccer.gif",
+   "blob": "2e0b8012d7735a076837cd52c8a0fa4bb48c3454",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/isoccer.gif"
+  },
+  "hammerfest.fr/img/design/menu/isoccer_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/isoccer_over.gif",
+   "blob": "e10e49ab1ac1b588381a0bcdd5840995a9013aa8",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/isoccer_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/itatt.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/itatt.gif",
+   "blob": "a2b19bc5a806590f40358cf9ebf49fcd8a9cdffb",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/itatt.gif"
+  },
+  "hammerfest.fr/img/design/menu/itatt_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/itatt_over.gif",
+   "blob": "af80b7ba7193c149af468c409d5b621084632b4f",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/itatt_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/itutorial.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/itutorial.gif",
+   "blob": "f2533cca48f9423937fea6e45126fa05d2ec6e42",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/itutorial.gif"
+  },
+  "hammerfest.fr/img/design/menu/itutorial_over.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/itutorial_over.gif",
+   "blob": "2df621f31ab2331d71751b273ebfaea1696ee9a0",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/itutorial_over.gif"
+  },
+  "hammerfest.fr/img/design/menu/menubbg.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menubbg.gif",
+   "blob": "9f9775ecb2a4b876a2cd40f3ad5ebec933336505",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menubbg.gif"
+  },
+  "hammerfest.fr/img/design/menu/menubbot.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menubbot.gif",
+   "blob": "7e9b20481e3a02d4c4f91aefa73b45c5a4292c51",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menubbot.gif"
+  },
+  "hammerfest.fr/img/design/menu/menubg.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menubg.gif",
+   "blob": "a93c021534dbf2b1b0aa594fc6eaeedccff0a4fd",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menubg.gif"
+  },
+  "hammerfest.fr/img/design/menu/menubot.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menubot.gif",
+   "blob": "8aee53e1c437df041c7ccd8eceb83f60f18a3ba5",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menubot.gif"
+  },
+  "hammerfest.fr/img/design/menu/menubtop.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menubtop.gif",
+   "blob": "6579622de149a5b6f4066bcdaf2a0722f48708ca",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menubtop.gif"
+  },
+  "hammerfest.fr/img/design/menu/menutop.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/menutop.gif",
+   "blob": "6687ad0faf9128393418551cd205f45a50e85781",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/menutop.gif"
+  },
+  "hammerfest.fr/img/design/menu/news/igormap.gif": {
+   "depot": "archive",
+   "source": "static/img/design/menu/news/igormap.gif",
+   "blob": "fe9038911ade9920f892baca10752288f6c0905c",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/menu/news/igormap.gif"
+  },
+  "hammerfest.fr/img/design/snow_flake.gif": {
+   "depot": "archive",
+   "source": "static/img/design/snow_flake.gif",
+   "blob": "49f9e53d11eba9fb7cbd20a0bca0022b2d587bcd",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/snow_flake.gif"
+  },
+  "hammerfest.fr/img/design/snow_flake_blue.gif": {
+   "depot": "archive",
+   "source": "static/img/design/snow_flake_blue.gif",
+   "blob": "3ba135b38c8db2a9faaebd1171d0ce79b98cfa44",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/snow_flake_blue.gif"
+  },
+  "hammerfest.fr/img/design/stars.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/stars.jpg",
+   "blob": "61a8a7aa7505f7ce791d28f67b00525fb15eb373",
+   "preuve": "capture",
+   "url": "http://www.hammerfest.fr/img/design/stars.jpg"
+  },
+  "hfest.net/img/design/headers/en/header.jpg": {
+   "depot": "archive",
+   "source": "static/img/design/headers/en/header.jpg",
+   "blob": "43eec4d2b6d7f60e8b41ad8e0b4a32a828f3d96e",
+   "preuve": "capture",
+   "url": "http://www.hfest.net/img/design/headers/en/header.jpg"
+  }
+ }
+}

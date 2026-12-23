@@ -1,0 +1,213 @@
+{
+ "depots": {
+  "remake": {
+   "projet": "eternaltwin/miniville/miniville",
+   "commit": "ccb415b0e5a2cf8e812d5230fb7a982f4ac732ac"
+  },
+  "extra": {
+   "projet": "eternaltwin/miniville/miniville-extra",
+   "commit": "848ca1c5573f24af8610707059e4e8570d8fdd24"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du serveur de Miniville."
+ },
+ "fichiers": {
+  "data.miniville.fr/img/boxInfo.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/boxInfo.gif",
+   "blob": "d99421f24214721ec4413dd4536868ffd4474136",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/boxInfo.gif"
+  },
+  "data.miniville.fr/img/btn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/btn.gif",
+   "blob": "cf86edd9b644a0e9ca95ea0eecc3514df656d3f3",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/btn.gif"
+  },
+  "data.miniville.fr/img/btnOn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/btnOn.gif",
+   "blob": "8497b1c0cbf8e43c163bb72f0e5cb09ef0fa2e92",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/btnOn.gif"
+  },
+  "data.miniville.fr/img/btnSmall.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/btnSmall.gif",
+   "blob": "ff5bf5ac4d5583d119052a014cc7fbca2e8e18dd",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/btnSmall.gif"
+  },
+  "data.miniville.fr/img/btnSmallOn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/btnSmallOn.gif",
+   "blob": "c19277cd05b10808b5ad8e976b9918a42781ffb9",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/btnSmallOn.gif"
+  },
+  "data.miniville.fr/img/header.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/header.gif",
+   "blob": "4189f6dffbdc9f1ee4ff0621e1eebeedfa714460",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/header.gif"
+  },
+  "data.miniville.fr/img/icons/birth.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/birth.gif",
+   "blob": "1cc9b138c6c268687b050f2f4d571b9d669d6bab",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/icons/birth.gif"
+  },
+  "data.miniville.fr/img/inputBox.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/inputBox.gif",
+   "blob": "f4ff5dd1ca62a9376c7a9a59ad0eb38235825b8b",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/inputBox.gif"
+  },
+  "data.miniville.fr/img/largeBtn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/largeBtn.gif",
+   "blob": "c076898d398263b733eada83e87060e2ab157167",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/largeBtn.gif"
+  },
+  "data.miniville.fr/img/largeBtnOn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/largeBtnOn.gif",
+   "blob": "b321d99bf7871e635146559111f460bee88a5e2c",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/largeBtnOn.gif"
+  },
+  "data.miniville.fr/img/largeBtnRed.gif": {
+   "depot": "remake",
+   "source": "web/public/anti/img/largeBtnRed.gif",
+   "blob": "e1493c88c07c981c8bba05f82925ced3c002b34d",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/largeBtnRed.gif"
+  },
+  "data.miniville.fr/img/largeBtnRedOn.gif": {
+   "depot": "remake",
+   "source": "web/public/anti/img/largeBtnRedOn.gif",
+   "blob": "46f0cbe3987d0507c7c19929a900322e25b61a98",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/largeBtnRedOn.gif"
+  },
+  "data.miniville.fr/img/lineup.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/lineup.gif",
+   "blob": "baf2bc277261817358e94c1dacc34d8309d0e323",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/lineup.gif"
+  },
+  "data.miniville.fr/img/main_bg.jpg": {
+   "depot": "remake",
+   "source": "web/public/mv/img/main_bg.jpg",
+   "blob": "72f4ca4359a4018c98a7e4012c15988ee9303b87",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/main_bg.jpg"
+  },
+  "data.miniville.fr/img/motiontwin.gif": {
+   "depot": "extra",
+   "source": "original-site-pages/miniville.fr/Nadawoo - Miniville_fichiers/motiontwin.gif",
+   "blob": "7346b94bd0561283c4cc1ac44716b95779a51e54",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/motiontwin.gif"
+  },
+  "data.miniville.fr/img/ray6.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/ray6.gif",
+   "blob": "0f0d5dbf7acccb61eb9b5dc8934b07bc7aed59b1",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/ray6.gif"
+  },
+  "data.miniville.fr/img/rightBtn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/rightBtn.gif",
+   "blob": "e15a8f9a8f8f5470497003fb44a4b298057093df",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/rightBtn.gif"
+  },
+  "data.miniville.fr/img/rightBtnOn.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/rightBtnOn.gif",
+   "blob": "51b7b2d5cc43d0b829d41a900780a0431e0d0971",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/rightBtnOn.gif"
+  },
+  "data.miniville.fr/img/sep.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/sep.gif",
+   "blob": "db6b5df227328ff0bb0a02de1f69d9768e8685f5",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/sep.gif"
+  },
+  "data.miniville.fr/img/slotGreen.gif": {
+   "depot": "remake",
+   "source": "web/public/anti/img/slotGreen.gif",
+   "blob": "78167ca3863fed46f1cdb345c941950009276935",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/slotGreen.gif"
+  },
+  "data.miniville.fr/img/slotPink.gif": {
+   "depot": "remake",
+   "source": "web/public/anti/img/slotPink.gif",
+   "blob": "603fa16fb7d54f113bfc688e4614055554e18bd7",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/slotPink.gif"
+  },
+  "data.miniville.fr/img/slot_link.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/slot_link.gif",
+   "blob": "20d30a80ec0afed218497d398b6c114d0bfd4053",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/slot_link.gif"
+  },
+  "data.miniville.fr/img/statsbg.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/statsbg.gif",
+   "blob": "a926593cf1eba9dea34bf808b34e79af1b439f18",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/statsbg.gif"
+  },
+  "data.miniville.fr/img/winbot.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/winbot.gif",
+   "blob": "d8732845307a869debfe79f0a46af4eb0088dcb1",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/winbot.gif"
+  },
+  "data.miniville.fr/img/wincreated_top.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/wincreated_top.gif",
+   "blob": "8a9a8135a30e07ac6f1908761a08686c070ffd39",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/wincreated_top.gif"
+  },
+  "data.miniville.fr/img/wintop.gif": {
+   "depot": "remake",
+   "source": "web/public/mv/img/wintop.gif",
+   "blob": "b66b87ccf3122d0801dcc8e2920880eab1665916",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/img/wintop.gif"
+  },
+  "data.miniville.fr/swf/name.swf": {
+   "depot": "remake",
+   "source": "web/public/flash/name.swf",
+   "blob": "482d64e18a34c132ef4cb110693951bece5b55f6",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/swf/name.swf?v=0"
+  },
+  "data.miniville.fr/swf/rank.swf": {
+   "depot": "extra",
+   "source": "original-swf/rank.swf",
+   "blob": "ad616987f359db81fb58cfd01534c71e8e143158",
+   "preuve": "capture",
+   "url": "http://data.miniville.fr/swf/rank.swf?v=0"
+  }
+ }
+}

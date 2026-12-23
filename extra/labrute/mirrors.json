@@ -1,0 +1,27 @@
+{
+ "depots": {
+  "assets": {
+   "projet": "eternaltwin/labrute/labrute-original-assets",
+   "commit": "77cb59581f901a9f183a5887a62faf8eb9b3cbeb"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du serveur de La Brute.",
+  "mini": "Adresse d'origine inconnue. SWF nommé par le code du jeu dans l'archive Motion Twin (fla/client/src/Game.hx : swf/mini_perso.swf ; source fla/mini/mini_perso.fla) ; 289 de ses 367 formes sont identiques à celles de perso.swf, copie attestée par archive.org."
+ },
+ "fichiers": {
+  "copie-du-site/swf/mini_perso.swf": {
+   "depot": "assets",
+   "source": "PageAffrontement/data.labrute.muxxu.com/swf/mini_perso.swf",
+   "blob": "a7e0c955dbace89ed34bd305a7d7cc01c2423779",
+   "preuve": "mini"
+  },
+  "data.labrute.muxxu.com/swf/perso.swf": {
+   "depot": "assets",
+   "source": "PageAffrontement/data.labrute.muxxu.com/swf/perso.swf",
+   "blob": "a7030f5cbca5c8cc20eb27f780c8b7faf7f996ca",
+   "preuve": "capture",
+   "url": "http://data.labrute.muxxu.com/swf/perso.swf?v=1"
+  }
+ }
+}

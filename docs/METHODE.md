@@ -167,7 +167,8 @@ Chaque **symbole exporté** (nom de liaison Flash) qui est un clip est rendu ave
 - **Images montrées** : un clip de N > 1 images montre chacune de ses images (ses propres scripts sont ignorés, pour tout
   voir : variantes d'icônes, étapes d'animation), ses clips imbriqués jouent leur timeline et leurs scripts
   (stop / play / goto). Un clip d'une seule image montre autant d'images que sa plus longue timeline imbriquée
-  (animations internes). Plafonds : 120 images (60 pour les animations imbriquées). Si toutes les images sont
+  (animations internes). Plafonds : 120 images (60 pour les animations imbriquées). Un clip géant (plus d'un milliard de pixels en tout, comme le
+  décor parcouru par la caméra du `trailer.swf` de Mush) ne rend que ses premières images, autant que la planche en accepte. Si toutes les images sont
   identiques, une seule est gardée.
 - Sorties : `<id>.png` (première image), `<id>_sheet.png` (planche en grille à peu près carrée, 8192 px maximum),
   `symbols.json` (dimensions, nombre d'images, colonnes, cadence = celle de l'en-tête du SWF).
@@ -462,6 +463,11 @@ est rangé à côté sous `<nom>@<date>.<ext>` (date et heure si deux le même j
 pixels identiques (fichier réenregistré) n'en font qu'une dans le catalogue (« Aussi dans »). Icônes Twinoid :
 `twinoid_icons.py --versions` (un relevé par dossier, ajouté à `captures.json`, nom de la récompense repris).
 
+Compléter des copies reprises d'un GitLab (`only_missing`, ensemble `hordes`) : le relevé ne garde que les contenus
+qu'aucun fichier de `extra/` ni le dossier de l'archive n'a (empreinte de la capture = SHA-1 du fichier) ; à une adresse
+dont le fichier repris (`mirrors.json`) diffère, celui-ci garde le nom et la capture est rangée à côté, sous
+`<nom>@<date>`.
+
 **Icônes Twinoid** (`twinoid_icons.py`, `extra/twinoid/<jeu>/<site>/<chemin>`) : récompenses et pictos, smileys des
 forums, interface de Twinoid, de Muxxu et des jeux. `TwinoidGoals` n'a que les listes de succès (noms, descriptions,
 nom de fichier de chaque icône) et les adresses des smileys. Adresses :
@@ -584,11 +590,13 @@ invocations retravaillées dans Photoshop ou Paint.NET.
 
 Hordes (`myhordes/assets`, ensemble `hordes_site`) : l'archive n'a que les clients Flash, les images du site viennent
 de la copie de `hordes.fr/gfx/` versée dans ce dépôt. 879 images, dont 399 identiques à une capture d'archive.org ; les
-326 dont l'adresse n'est pas attestée sont sous `copie-du-site/`. Dans les deux dossiers où la copie est contredite à la
+332 dont l'adresse n'est pas attestée sont sous `copie-du-site/`. Dans les deux dossiers où la copie est contredite à la
 même adresse (`icons/`, `loc/de/`), chaque fichier est trié à part ; 54 images de ces dossiers, sans preuve complète, sont
-gardées sur décision de l'utilisateur, avec « origine probable » sur leur fiche. Écartés : 352 captures de joueurs, 20 icônes
+gardées sur décision de l'utilisateur, avec « origine probable » sur leur fiche. Six images de `design/` portent la même mention :
+archive.org n'a, à leur adresse, qu'un autre rendu du même dessin. Le relevé d'archive.org ajoute 148 fichiers (83 images
+différentes) des quatre sites : habillage, bandeaux et affiches de chaque langue. Écartés : 352 captures de joueurs, 20 icônes
 « cassées » fabriquées par le remake (l'objet et un cadre rouge pur), le wiki Twinpedia, les envois de joueurs, une
-couverture de livre Disney pourtant servie par le site ; 373 fichiers restent douteux et ne sont pas repris.
+couverture de livre Disney pourtant servie par le site, les logos de presse ; 373 fichiers restent douteux et ne sont pas repris.
 
 KadoKado (`kadokadeo/mirror`, ensemble `kadokado_site`) : quatre jeux compilés (K-slash, Starfang, Tianan Man,
 Xian-Xiang), reconnus aux bitmaps et aux courbes des sources de l'archive, et l'habillage commun des jeux. Écartés :
@@ -599,12 +607,25 @@ Twinoid (`motion-twin-websites`, ensemble `twinoid_site`, section Twinoid) : 269
 d'archive.org à leur adresse : 171 captures d'écran citées par la fiche officielle du jeu sur motion-twin.com, 70 de la
 même série dont la fiche archivée est vide (surtout l'anglais), 15 bannières du carrousel de l'accueil, 13 favicons.
 Écartées : une construction de joueur de Kube avec des personnages d'un autre éditeur, 103 captures renommées sans
-adresse d'origine, les drapeaux génériques ; les 8 images de Dead Cells attendent la décision de l'utilisateur.
+adresse d'origine, les drapeaux génériques ; les 8 images de Dead Cells ne sont pas reprises (jeu toujours vendu).
 
 Frutiparc (`frutiparc/archive`) : 17 PSD de 2004-2005 (smileys animés, émotes, récompenses, icônes) et deux `.fla` du
 lecteur de jeux. Le dépôt est une copie des sources (101 des 118 fichiers du même dossier sont dans l'archive, octet pour
 octet), et les images composées sont celles servies par le site. Un PSD est montré en image composée (copie PNG dans
 `gen/`, fichier d'origine en téléchargement), comme un TGA ; ses calques masqués ne se voient pas.
+
+SWF compilés et images de sites des jeux de l'archive (ensembles `<id>_site`) ; un SWF n'est repris que s'il a des dessins ou
+des sons absents de l'archive (pixels des formes et des bitmaps comparés) :
+- Hammerfest : 86 images du site, 72 identiques aux captures d'archive.org ; les 14 autres, jamais capturées, sont sous
+  `copie-du-site/` ;
+- CaféJeux : `magmax` (jeu absent de l'archive), les avatars, les coffrets cadeaux et la visionneuse ;
+- La Brute : `perso.swf` et `mini_perso.swf`, les corps des brutes, que l'archive n'a que dans des `.fla` non lisibles ;
+- Dinoparc : bannière, marchand, prophète. `fight`, `map`, `dinoz`, `fusion`, `sacrifice` et `pubLittleBoy` diffèrent des
+  versions capturées ou ne sont pas attestés : non repris ;
+- Miniville : 26 images de l'interface, `name.swf` et `rank.swf` ; `silo.swf` et `name_anti.swf` ne sont pas attestés ;
+- Mush : `trailer.swf` (moins ses boutons Twitter, Google+ et Facebook) et `iso.swf` (planche des personnages) ; Socrate : le SWF de l'oracle (capture de 2005) ;
+- Teacher Story : `TeaserEN.swf`, officiel, contient trois dessins de joueurs : non repris ;
+- Snake, Kingdom, Kube, SkyWar et CroqueMotel : rien que l'archive n'ait déjà.
 
 Rien à prendre pour MotionBall 2 (`mb2`) ni Studio Quiz : leurs MP3 sont des réencodages de sons de l'archive ou déjà
 extraits des SWF, et 23 autres n'ont pas d'original connu.
@@ -681,7 +702,7 @@ rendu » ; la solution de kadokadeo est de faire rendre ce clip image par image 
 | `license` | nom, adresse et texte d'attribution affichés |
 | `games[].id`, `name`, `year`, `folder`, `summary`, `notes` | identité du jeu, dossier dans l'archive, textes de la page |
 | `games[].scan` | dossiers parcourus (relatifs au dossier du jeu) |
-| `games[].exclude` | motifs `fnmatch` exclus (éléments tiers) ; `chemin.fla#nom` pour un bitmap, un son ou un symbole d'un `.fla` |
+| `games[].exclude` | motifs `fnmatch` exclus (éléments tiers) ; `chemin.fla#nom` pour un bitmap, un son ou un symbole d'un `.fla`, `chemin.swf#bitmap12` (`#shape12`, `#sound12`, `#12` pour un clip) dans un SWF |
 | `games[].swf[]` | `file`, `work`, et au besoin `also` (copies identiques) ou `variant_of` (autre version) |
 | `games[].sheets[]` | planches à découper : `file`, `slices` (`name`, `rect`, `cols`, `rows`, `names`), `slices_from`, `grid`, `cells`, `marks`, `gap`, `groups`, `bleed`, `background` (§5.7) |
 | `games[].models[]` | modèles 3D : `file`, et pour un `.md` `texture` + `cell` (§5.8) |
@@ -813,7 +834,7 @@ encodage WebP de toutes les planches (méthode 6) prend plusieurs dizaines de mi
 le hors archive (66 252 ressources) : `build_catalog.py` environ 32 minutes caches compris, 1 h 40 au premier passage
 (planches neuves à encoder) ; rendu des clips d'un client hors archive jusqu'à deux heures et demie (Studio Quiz). Avec
 Pioupiouz et Naturalchimie 2 (71 471 ressources) : `gen/` 1 527 Mo, `catalog.js` 39 Mo ; le premier passage de
-`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (88 071 ressources) : environ une heure pour
+`build_catalog.py` a pris 4 h 40. Avec les compléments de décembre 2026 (90 234 ressources) : environ une heure pour
 les jeux de l'archive, quatre à la fois, puis une dizaine de minutes pour le hors archive, seule partie refaite par
 `--hors-archive` ; `catalog.js` 51 Mo.
 
@@ -1046,7 +1067,7 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
 
 **2026-12-23** — ce que le GitLab d'Eternaltwin a de plus que l'archive (§5.10) :
 1. Nouveaux ensembles dans « Compléments de l'archive » : DinoRPG (site) 6 756 fiches (dinoz, monstres, lieux,
-   objets), Hordes (site) 869, KadoKado (site) 786. Une image identique à celle de l'archive est notée
+   objets), Hordes (site) 946, KadoKado (site) 786. Une image identique à celle de l'archive est notée
    sur la fiche de l'archive.
 2. Ensembles complétés : Tower Quest (861 fiches au lieu de 6, dont 9 musiques), Mini Troopers (891),
    Popotamo (325), CroqueMonster (1 342), Arkadeo (468), site de Motion Twin (icône de Dinocard).
@@ -1056,4 +1077,6 @@ bruitages de `_sounds.swf`) ; un son en flux vide (`-1.wav`, en-tête sans donn�
 4. Page : une sous-catégorie sans ressource n'a plus de ligne (dix sous Twinoid, dont toutes les images sont sur les
    fiches des jeux de l'archive).
 5. Twinoid : fiches des jeux (264 fiches) et fichiers de travail de Frutiparc (1 372 fiches au lieu de 1 334), PSD compris.
-6. 62 734 ressources dans l'archive, 25 337 hors archive, 88 071 en tout ; `catalog.js` 51 Mo.
+6. SWF et images des sites de Hammerfest (86 fiches), CaféJeux (537), La Brute (501), Dinoparc (333),
+   Miniville (71), Mush (472) et Socrate (88) ; 148 images de Hordes retrouvées sur archive.org.
+7. 62 734 ressources dans l'archive, 27 500 hors archive, 90 234 en tout ; `catalog.js` 53 Mo.

@@ -1,0 +1,41 @@
+{
+ "depots": {
+  "neoparc": {
+   "projet": "eternaltwin/dinoparc/dinoparc",
+   "commit": "f1e63cb0f8d6aeeaeeaba03a9c3f7ad5e451b75e"
+  }
+ },
+ "preuves": {
+  "capture": "Empreinte identique à celle d'une copie qu'archive.org a gardée de cette adresse du site de Dinoparc.",
+  "marchand": "Adresse d'origine inconnue. SWF nommé par les textes du jeu dans l'archive Motion Twin (data/fr/dialogs.xml et data/es/dialogs.xml : swf=\"marchand.swf\").",
+  "prophete": "Adresse d'origine inconnue. SWF nommé par les textes du jeu dans l'archive Motion Twin (data/*/dialogs.xml : swf=\"prophete.swf\") ; ses dessins sont tous dans la version qu'archive.org a gardée du serveur."
+ },
+ "fichiers": {
+  "copie-du-site/swf/marchand.swf": {
+   "depot": "neoparc",
+   "source": "frontend/src/media/swf/marchand.swf",
+   "blob": "46c2607d7b7bab66e941babd45c063a252ba4f37",
+   "preuve": "marchand"
+  },
+  "copie-du-site/swf/prophete.swf": {
+   "depot": "neoparc",
+   "source": "frontend/src/media/swf/prophete.swf",
+   "blob": "ef8708c9a5b194c8645e4361b2c28ec000c28a48",
+   "preuve": "prophete"
+  },
+  "data.dinoparc.com/swf/banner.swf": {
+   "depot": "neoparc",
+   "source": "frontend/src/media/swf/banner.swf",
+   "blob": "e38622ad76aea5d13414123971abc8dfcc70ca1b",
+   "preuve": "capture",
+   "url": "http://data.dinoparc.com/swf/banner.swf?$version=2"
+  },
+  "es.dinoparc.com/favicon.ico": {
+   "depot": "neoparc",
+   "source": "frontend/public/favicon.ico",
+   "blob": "91b5101b0eb39579cde8f895c3e42f10962f7a82",
+   "preuve": "capture",
+   "url": "http://es.dinoparc.com/favicon.ico"
+  }
+ }
+}

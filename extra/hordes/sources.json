@@ -1,1 +1,594 @@
-{}
+{
+"data.die2nite.com/gfx/books/white_big.gif": {
+"url": "http://data.die2nite.com/gfx/books/white_big.gif",
+"capture": "20150424181732"
+},
+"data.die2nite.com/gfx/design/anim_smallArrow.gif": {
+"url": "http://data.die2nite.com/gfx/design/anim_smallArrow.gif",
+"capture": "20110203095452"
+},
+"data.die2nite.com/gfx/design/anim_upArrow.gif": {
+"url": "http://data.die2nite.com/gfx/design/anim_upArrow.gif",
+"capture": "20110203095346"
+},
+"data.die2nite.com/gfx/design/bg_big.jpg": {
+"url": "http://data.die2nite.com/gfx/design/bg_big.jpg",
+"capture": "20130120144217"
+},
+"data.die2nite.com/gfx/design/content_bg@20110203.jpg": {
+"url": "http://data.die2nite.com/gfx/design/content_bg.jpg",
+"capture": "20110203095946"
+},
+"data.die2nite.com/gfx/design/deco_footer.gif": {
+"url": "http://data.die2nite.com/gfx/design/deco_footer.gif",
+"capture": "20130120144217"
+},
+"data.die2nite.com/gfx/design/forumDesign_core.gif": {
+"url": "http://data.die2nite.com/gfx/design/forumDesign_core.gif",
+"capture": "20130627104422"
+},
+"data.die2nite.com/gfx/design/forumDesign_footer.gif": {
+"url": "http://data.die2nite.com/gfx/design/forumDesign_footer.gif",
+"capture": "20130627104422"
+},
+"data.die2nite.com/gfx/design/forumDesign_header.gif": {
+"url": "http://data.die2nite.com/gfx/design/forumDesign_header.gif",
+"capture": "20130627104422"
+},
+"data.die2nite.com/gfx/design/ghostDesign_header.gif": {
+"url": "http://data.die2nite.com/gfx/design/ghostDesign_header.gif",
+"capture": "20120308114319"
+},
+"data.die2nite.com/gfx/design/gloryhordes.png": {
+"url": "http://data.die2nite.com/gfx/design/gloryhordes.png",
+"capture": "20131006175057"
+},
+"data.die2nite.com/gfx/design/heroUp_front.gif": {
+"url": "http://data.die2nite.com/gfx/design/heroUp_front.gif",
+"capture": "20131006175437"
+},
+"data.die2nite.com/gfx/design/loading.gif": {
+"url": "http://data.die2nite.com/gfx/design/loading.gif",
+"capture": "20120517002128"
+},
+"data.die2nite.com/gfx/design/rankingSeasons.png": {
+"url": "http://data.die2nite.com/gfx/design/rankingSeasons.png",
+"capture": "20131006174128"
+},
+"data.die2nite.com/gfx/design/soul_night.jpg": {
+"url": "http://data.die2nite.com/gfx/design/soul_night.jpg",
+"capture": "20131006174317"
+},
+"data.die2nite.com/gfx/design/winnerPost@20110203.png": {
+"url": "http://data.die2nite.com/gfx/design/winnerPost.png",
+"capture": "20110203095716"
+},
+"data.die2nite.com/gfx/loc/en/promo_panel.png": {
+"url": "http://data.die2nite.com/gfx/loc/en/promo_panel.png",
+"capture": "20131006174637"
+},
+"data.die2nite.com/gfx/loc/en/promo_panel@20131101.png": {
+"url": "http://data.die2nite.com/gfx/loc/en/promo_panel.png",
+"capture": "20131101055734"
+},
+"data.die2nite.com/gfx/loc/en/promo_panel_1.png": {
+"url": "http://data.die2nite.com/gfx/loc/en/promo_panel_1.png",
+"capture": "20140417081313"
+},
+"data.die2nite.com/gfx/loc/en/promo_panel_1@20141011.png": {
+"url": "http://data.die2nite.com/gfx/loc/en/promo_panel_1.png",
+"capture": "20141011155014"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen1_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen1_small.jpg",
+"capture": "20171216163919"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen2_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen2_small.jpg",
+"capture": "20171216163919"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen3_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen3_small.jpg",
+"capture": "20171216163919"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen4_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen4_small.jpg",
+"capture": "20171216163919"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen5_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen5_small.jpg",
+"capture": "20171216163919"
+},
+"data.die2nite.com/gfx/loc/en/thumbs/offline_screen6_small.jpg": {
+"url": "http://data.die2nite.com/gfx/loc/en/thumbs/offline_screen6_small.jpg",
+"capture": "20171216163919"
+},
+"data.dieverdammten.de/gfx/design/anim_smallArrow.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/anim_smallArrow.gif",
+"capture": "20110202235202"
+},
+"data.dieverdammten.de/gfx/design/anim_upArrow.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/anim_upArrow.gif",
+"capture": "20110202233552"
+},
+"data.dieverdammten.de/gfx/design/bg_big.jpg": {
+"url": "http://data.dieverdammten.de/gfx/design/bg_big.jpg",
+"capture": "20121019113045"
+},
+"data.dieverdammten.de/gfx/design/content_bg.jpg": {
+"url": "http://data.dieverdammten.de/gfx/design/content_bg.jpg",
+"capture": "20110202235316"
+},
+"data.dieverdammten.de/gfx/design/deco_footer.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/deco_footer.gif",
+"capture": "20121019112942"
+},
+"data.dieverdammten.de/gfx/design/forumDesign_core.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/forumDesign_core.gif",
+"capture": "20121019112000"
+},
+"data.dieverdammten.de/gfx/design/forumDesign_footer.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/forumDesign_footer.gif",
+"capture": "20121019112819"
+},
+"data.dieverdammten.de/gfx/design/forumDesign_header.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/forumDesign_header.gif",
+"capture": "20130325062648"
+},
+"data.dieverdammten.de/gfx/design/ghostDesign_header.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/ghostDesign_header.gif",
+"capture": "20121019112534"
+},
+"data.dieverdammten.de/gfx/design/gloryhordes.png": {
+"url": "http://data.dieverdammten.de/gfx/design/gloryhordes.png",
+"capture": "20121019113546"
+},
+"data.dieverdammten.de/gfx/design/gloryhordes@20130325.png": {
+"url": "http://data.dieverdammten.de/gfx/design/gloryhordes.png",
+"capture": "20130325032859"
+},
+"data.dieverdammten.de/gfx/design/heroUp_front.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/heroUp_front.gif",
+"capture": "20121019113821"
+},
+"data.dieverdammten.de/gfx/design/loading.gif": {
+"url": "http://data.dieverdammten.de/gfx/design/loading.gif",
+"capture": "20121124144941"
+},
+"data.dieverdammten.de/gfx/design/rankingSeasons.png": {
+"url": "http://data.dieverdammten.de/gfx/design/rankingSeasons.png",
+"capture": "20121019113328"
+},
+"data.dieverdammten.de/gfx/design/soul_night.jpg": {
+"url": "http://data.dieverdammten.de/gfx/design/soul_night.jpg",
+"capture": "20121019112418"
+},
+"data.dieverdammten.de/gfx/design/winnerPost.png": {
+"url": "http://data.dieverdammten.de/gfx/design/winnerPost.png",
+"capture": "20110202235037"
+},
+"data.dieverdammten.de/gfx/icons/item_reveil.gif": {
+"url": "http://data.dieverdammten.de/gfx/icons/item_reveil.gif",
+"capture": "20180718155044"
+},
+"data.dieverdammten.de/gfx/icons/item_shield_mt.gif": {
+"url": "http://data.dieverdammten.de/gfx/icons/item_shield_mt.gif",
+"capture": "20180718153014"
+},
+"data.dieverdammten.de/gfx/loc/de/cbbt01.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/cbbt01.png",
+"capture": "20121019112849"
+},
+"data.dieverdammten.de/gfx/loc/de/cbbt02.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/cbbt02.png",
+"capture": "20121019112205"
+},
+"data.dieverdammten.de/gfx/loc/de/content_header.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/content_header.jpg",
+"capture": "20110202234725"
+},
+"data.dieverdammten.de/gfx/loc/de/content_header@20110601.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/content_header.jpg",
+"capture": "20110601130951"
+},
+"data.dieverdammten.de/gfx/loc/de/content_header_s5_offer.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/content_header_s5_offer.jpg",
+"capture": "20130325060632"
+},
+"data.dieverdammten.de/gfx/loc/de/deco_logo_01_de.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/deco_logo_01_de.png",
+"capture": "20121019110310"
+},
+"data.dieverdammten.de/gfx/loc/de/deco_logo_02_de.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/deco_logo_02_de.png",
+"capture": "20121019110303"
+},
+"data.dieverdammten.de/gfx/loc/de/infoBar@20121019.gif": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/infoBar.gif?v=2",
+"capture": "20121019110332"
+},
+"data.dieverdammten.de/gfx/loc/de/infoBar_hover@20121019.gif": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/infoBar_hover.gif?v=2",
+"capture": "20121019110316"
+},
+"data.dieverdammten.de/gfx/loc/de/infoBar_offgame@20121019.gif": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/infoBar_offgame.gif?v=2",
+"capture": "20121019110253"
+},
+"data.dieverdammten.de/gfx/loc/de/infoBar_offgame_hover@20121019.gif": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/infoBar_offgame_hover.gif?v=2",
+"capture": "20121019110321"
+},
+"data.dieverdammten.de/gfx/loc/de/promo_panel.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/promo_panel.png",
+"capture": "20130816092254"
+},
+"data.dieverdammten.de/gfx/loc/de/promo_panel@20131205.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/promo_panel.png",
+"capture": "20131205182132"
+},
+"data.dieverdammten.de/gfx/loc/de/promo_panel_1.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/promo_panel_1.png",
+"capture": "20140605072617"
+},
+"data.dieverdammten.de/gfx/loc/de/smsbt01.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/smsbt01.png",
+"capture": "20121019112306"
+},
+"data.dieverdammten.de/gfx/loc/de/smsbt02.png": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/smsbt02.png",
+"capture": "20121019112632"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen1_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen1_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen2_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen2_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen3_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen3_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen4_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen4_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen5_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen5_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen6_small.jpg": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/thumbs/offline_screen6_small.jpg",
+"capture": "20191231185047"
+},
+"data.dieverdammten.de/gfx/loc/de/underDevBanner@20110202.gif": {
+"url": "http://data.dieverdammten.de/gfx/loc/de/underDevBanner.gif?v=27",
+"capture": "20110202235053"
+},
+"data.hordes.fr/gfx/books/white_big.gif": {
+"url": "http://data.hordes.fr/gfx/books/white_big.gif",
+"capture": "20150807032118"
+},
+"data.hordes.fr/gfx/design/anim_smallArrow.gif": {
+"url": "http://data.hordes.fr/gfx/design/anim_smallArrow.gif",
+"capture": "20081111155031"
+},
+"data.hordes.fr/gfx/design/anim_upArrow.gif": {
+"url": "http://data.hordes.fr/gfx/design/anim_upArrow.gif",
+"capture": "20081111155020"
+},
+"data.hordes.fr/gfx/design/bg_big@20120401.jpg": {
+"url": "http://data.hordes.fr/gfx/design/bg_big.jpg",
+"capture": "20120401200352"
+},
+"data.hordes.fr/gfx/design/content_bg.jpg": {
+"url": "http://data.hordes.fr/gfx/design/content_bg.jpg",
+"capture": "20081112154223"
+},
+"data.hordes.fr/gfx/design/deco_footer.gif": {
+"url": "http://data.hordes.fr/gfx/design/deco_footer.gif",
+"capture": "20120401200354"
+},
+"data.hordes.fr/gfx/design/forumDesign_core.gif": {
+"url": "http://data.hordes.fr/gfx/design/forumDesign_core.gif",
+"capture": "20120515063906"
+},
+"data.hordes.fr/gfx/design/forumDesign_footer.gif": {
+"url": "http://data.hordes.fr/gfx/design/forumDesign_footer.gif",
+"capture": "20120515064838"
+},
+"data.hordes.fr/gfx/design/forumDesign_header.gif": {
+"url": "http://data.hordes.fr/gfx/design/forumDesign_header.gif",
+"capture": "20120515064859"
+},
+"data.hordes.fr/gfx/design/ghostDesign_header@20120315.gif": {
+"url": "http://data.hordes.fr/gfx/design/ghostDesign_header.gif",
+"capture": "20120315020619"
+},
+"data.hordes.fr/gfx/design/gloryhordes.png": {
+"url": "http://data.hordes.fr/gfx/design/gloryhordes.png",
+"capture": "20120515064444"
+},
+"data.hordes.fr/gfx/design/gloryhordes@20130120.png": {
+"url": "http://data.hordes.fr/gfx/design/gloryhordes.png",
+"capture": "20130120135809"
+},
+"data.hordes.fr/gfx/design/heroLogo.gif": {
+"url": "http://data.hordes.fr/gfx/design/heroLogo.gif",
+"capture": "20081111154525"
+},
+"data.hordes.fr/gfx/design/heroUp_front@20120515.gif": {
+"url": "http://data.hordes.fr/gfx/design/heroUp_front.gif",
+"capture": "20120515064309"
+},
+"data.hordes.fr/gfx/design/infoBar.gif": {
+"url": "http://data.hordes.fr/gfx/design/infoBar.gif",
+"capture": "20081111155808"
+},
+"data.hordes.fr/gfx/design/infoBar_hover.gif": {
+"url": "http://data.hordes.fr/gfx/design/infoBar_hover.gif",
+"capture": "20081112153836"
+},
+"data.hordes.fr/gfx/design/joinGame_bg.png": {
+"url": "http://data.hordes.fr/gfx/design/joinGame_bg.png",
+"capture": "20081112153849"
+},
+"data.hordes.fr/gfx/design/loading.gif": {
+"url": "http://data.hordes.fr/gfx/design/loading.gif",
+"capture": "20081111153623"
+},
+"data.hordes.fr/gfx/design/rankingSeasons@20120515.png": {
+"url": "http://data.hordes.fr/gfx/design/rankingSeasons.png",
+"capture": "20120515064645"
+},
+"data.hordes.fr/gfx/design/rewardsBg_footer.gif": {
+"url": "http://data.hordes.fr/gfx/design/rewardsBg_footer.gif",
+"capture": "20081111153651"
+},
+"data.hordes.fr/gfx/design/rewardsBg_header.gif": {
+"url": "http://data.hordes.fr/gfx/design/rewardsBg_header.gif",
+"capture": "20081111154910"
+},
+"data.hordes.fr/gfx/design/soul_night.jpg": {
+"url": "http://data.hordes.fr/gfx/design/soul_night.jpg",
+"capture": "20120515063646"
+},
+"data.hordes.fr/gfx/design/underDevBanner.gif": {
+"url": "http://data.hordes.fr/gfx/design/underDevBanner.gif?v=3",
+"capture": "20081111154700"
+},
+"data.hordes.fr/gfx/loc/fr/cbbt01.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/cbbt01.png",
+"capture": "20130120135051"
+},
+"data.hordes.fr/gfx/loc/fr/cbbt02.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/cbbt02.png",
+"capture": "20130120140143"
+},
+"data.hordes.fr/gfx/loc/fr/content_header_s8@20131019.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/content_header_s8.jpg",
+"capture": "20131019155355"
+},
+"data.hordes.fr/gfx/loc/fr/promo_panel.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/promo_panel.png",
+"capture": "20130603145212"
+},
+"data.hordes.fr/gfx/loc/fr/promo_panel_1.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/promo_panel_1.png",
+"capture": "20140417063707"
+},
+"data.hordes.fr/gfx/loc/fr/smsbt01.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/smsbt01.png",
+"capture": "20130120135903"
+},
+"data.hordes.fr/gfx/loc/fr/smsbt02.png": {
+"url": "http://data.hordes.fr/gfx/loc/fr/smsbt02.png",
+"capture": "20130120135239"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen1_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen1_small.jpg",
+"capture": "20161019211227"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen2_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen2_small.jpg",
+"capture": "20161019211228"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen3_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen3_small.jpg",
+"capture": "20161019211227"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen4_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen4_small.jpg",
+"capture": "20161019211227"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen5_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen5_small.jpg",
+"capture": "20161019211228"
+},
+"data.hordes.fr/gfx/loc/fr/thumbs/offline_screen6_small.jpg": {
+"url": "http://data.hordes.fr/gfx/loc/fr/thumbs/offline_screen6_small.jpg",
+"capture": "20161019211228"
+},
+"data.zombinoia.com/gfx/books/white_big.gif": {
+"url": "http://data.zombinoia.com/gfx/books/white_big.gif",
+"capture": "20151106163656"
+},
+"data.zombinoia.com/gfx/design/anim_smallArrow.gif": {
+"url": "http://data.zombinoia.com/gfx/design/anim_smallArrow.gif",
+"capture": "20121123034536"
+},
+"data.zombinoia.com/gfx/design/anim_upArrow.gif": {
+"url": "http://data.zombinoia.com/gfx/design/anim_upArrow.gif",
+"capture": "20121123033827"
+},
+"data.zombinoia.com/gfx/design/bg_big.jpg": {
+"url": "http://data.zombinoia.com/gfx/design/bg_big.jpg",
+"capture": "20121028142030"
+},
+"data.zombinoia.com/gfx/design/bg_big2.jpg": {
+"url": "http://data.zombinoia.com/gfx/design/bg_big2.jpg",
+"capture": "20130911112225"
+},
+"data.zombinoia.com/gfx/design/deco_footer.gif": {
+"url": "http://data.zombinoia.com/gfx/design/deco_footer.gif",
+"capture": "20121028142042"
+},
+"data.zombinoia.com/gfx/design/forumDesign_core.gif": {
+"url": "http://data.zombinoia.com/gfx/design/forumDesign_core.gif",
+"capture": "20121031210934"
+},
+"data.zombinoia.com/gfx/design/forumDesign_footer.gif": {
+"url": "http://data.zombinoia.com/gfx/design/forumDesign_footer.gif",
+"capture": "20121031210935"
+},
+"data.zombinoia.com/gfx/design/forumDesign_header.gif": {
+"url": "http://data.zombinoia.com/gfx/design/forumDesign_header.gif",
+"capture": "20121031210934"
+},
+"data.zombinoia.com/gfx/design/ghostDesign_header.gif": {
+"url": "http://data.zombinoia.com/gfx/design/ghostDesign_header.gif",
+"capture": "20121123033300"
+},
+"data.zombinoia.com/gfx/design/gloryhordes.png": {
+"url": "http://data.zombinoia.com/gfx/design/gloryhordes.png",
+"capture": "20121123034757"
+},
+"data.zombinoia.com/gfx/design/heroUp_front.gif": {
+"url": "http://data.zombinoia.com/gfx/design/heroUp_front.gif",
+"capture": "20121123033752"
+},
+"data.zombinoia.com/gfx/design/loading.gif": {
+"url": "http://data.zombinoia.com/gfx/design/loading.gif",
+"capture": "20120424073435"
+},
+"data.zombinoia.com/gfx/design/rankingSeasons.png": {
+"url": "http://data.zombinoia.com/gfx/design/rankingSeasons.png",
+"capture": "20121123033210"
+},
+"data.zombinoia.com/gfx/design/soul_night.jpg": {
+"url": "http://data.zombinoia.com/gfx/design/soul_night.jpg",
+"capture": "20121123034713"
+},
+"data.zombinoia.com/gfx/loc/es/cbbt01.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/cbbt01.png",
+"capture": "20121123034022"
+},
+"data.zombinoia.com/gfx/loc/es/cbbt02.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/cbbt02.png",
+"capture": "20121123034607"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s2es.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s2es.jpg",
+"capture": "20121123033312"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s4.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s4.jpg",
+"capture": "20121123033355"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s4es.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s4es.jpg",
+"capture": "20130315124349"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s5es.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s5es.jpg",
+"capture": "20130510043131"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s6es.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s6es.jpg",
+"capture": "20130911071954"
+},
+"data.zombinoia.com/gfx/loc/es/content_header_s7es.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/content_header_s7es.jpg",
+"capture": "20140417051241"
+},
+"data.zombinoia.com/gfx/loc/es/deco_logo_01_es.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/deco_logo_01_es.png",
+"capture": "20121028142045"
+},
+"data.zombinoia.com/gfx/loc/es/deco_logo_02_es.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/deco_logo_02_es.png",
+"capture": "20121123035318"
+},
+"data.zombinoia.com/gfx/loc/es/free.png": {
+"url": "http://data.zombinoia.com/gfx//loc/es/free.png",
+"capture": "20180129060919"
+},
+"data.zombinoia.com/gfx/loc/es/promo_panel.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/promo_panel.png",
+"capture": "20130911085858"
+},
+"data.zombinoia.com/gfx/loc/es/promo_panel_1.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/promo_panel_1.png",
+"capture": "20150110111337"
+},
+"data.zombinoia.com/gfx/loc/es/smsbt01.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/smsbt01.png",
+"capture": "20121123033736"
+},
+"data.zombinoia.com/gfx/loc/es/smsbt02.png": {
+"url": "http://data.zombinoia.com/gfx/loc/es/smsbt02.png",
+"capture": "20121123034750"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen1_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen1_small.jpg",
+"capture": "20180129060918"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen2_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen2_small.jpg",
+"capture": "20180129060920"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen3_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen3_small.jpg",
+"capture": "20180129060919"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen4_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen4_small.jpg",
+"capture": "20180129060919"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen5_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen5_small.jpg",
+"capture": "20180129060918"
+},
+"data.zombinoia.com/gfx/loc/es/thumbs/offline_screen6_small.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/thumbs/offline_screen6_small.jpg",
+"capture": "20180129060919"
+},
+"data.zombinoia.com/gfx/loc/es/zombinoia_header-t2.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/zombinoia_header-t2.jpg",
+"capture": "20121123035342"
+},
+"data.zombinoia.com/gfx/loc/es/zombinoia_header.jpg": {
+"url": "http://data.zombinoia.com/gfx/loc/es/zombinoia_header.jpg",
+"capture": "20121123035351"
+},
+"die2nite.com/gfx/icons/small_news.gif": {
+"url": "http://www.die2nite.com/gfx/icons/small_news.gif",
+"capture": "20140417071541"
+},
+"die2nite.com/gfx/screen/screen_ame.gif": {
+"url": "http://www.die2nite.com/gfx/screen/screen_ame.gif",
+"capture": "20140417061755"
+},
+"dieverdammten.de/gfx/icons/small_news.gif": {
+"url": "http://www.dieverdammten.de/gfx/icons/small_news.gif",
+"capture": "20121124225102"
+},
+"dieverdammten.de/gfx/loc/de/forum.gif": {
+"url": "http://www.dieverdammten.de/gfx/loc/de/forum.gif",
+"capture": "20121124043720"
+},
+"dieverdammten.de/gfx/screen/screen_ame.gif": {
+"url": "http://www.dieverdammten.de/gfx/screen/screen_ame.gif",
+"capture": "20121125084341"
+},
+"hordes.fr/gfx/screen/screen_ame.gif": {
+"url": "http://www.hordes.fr/gfx/screen/screen_ame.gif",
+"capture": "20160710181038"
+},
+"zombinoia.com/gfx/loc/es/heromsg.jpg": {
+"url": "http://www.zombinoia.com/gfx/loc/es/heromsg.jpg",
+"capture": "20160708013812"
+}
+}

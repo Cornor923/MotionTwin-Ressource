@@ -8,13 +8,14 @@
  "preuves": {
   "empreinte": "Identique (même empreinte SHA-1) au fichier qu'archive.org a relevé à cette adresse.",
   "ailleurs": "Identique (même empreinte SHA-1) au fichier qu'archive.org a relevé à cette adresse ; le dépôt d'Eternaltwin le range sous un autre nom.",
-  "code": "Adresse donnée par le code, les données ou la feuille de style du jeu. Copie de gfx/ du site de Hordes faite par BBH ; aucune image de ce dossier n'est contredite par la copie d'archive.org de son site à la même adresse.",
+  "code": "Adresse donnée par le code, les données ou la feuille de style du jeu. Copie de gfx/ du site de Hordes faite par BBH ; archive.org n'a rien d'autre à cette adresse.",
   "site": "Adresse d'origine non attestée. Copie de gfx/ du site de Hordes faite par BBH ; aucune image de ce dossier n'est contredite par la copie d'archive.org de son site à la même adresse.",
   "recoupe": "Nom donné par le code ou les données du jeu, et mêmes octets dans une seconde copie indépendante. Le dossier contient aussi des images refaites : il a été vérifié fichier par fichier.",
   "pixels": "Mêmes pixels qu'une image officielle déjà au catalogue (autre format ou autre nom).",
   "pub": "Bannière publicitaire officielle : le dépôt la donne pour une copie de pub.motion-twin.com/hordes/, où archive.org a gardé à l'identique la bannière voisine (200×150).",
   "probable_nom": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH, sous un nom cité par le code ou les données du jeu, mais sans seconde copie ; ajoutée sur décision de l'utilisateur, parce que le même dossier contient aussi quelques images refaites.",
-  "probable_copie": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH et à l'identique dans une seconde copie, mais sous un nom que rien n'atteste ; ajoutée sur décision de l'utilisateur, parce que le même dossier contient aussi quelques images refaites."
+  "probable_copie": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH et à l'identique dans une seconde copie, mais sous un nom que rien n'atteste ; ajoutée sur décision de l'utilisateur, parce que le même dossier contient aussi quelques images refaites.",
+  "autre_rendu": "Origine probable, pas prouvée : dans la copie de hordes.fr/gfx/ faite par BBH. Même dessin que l'image servie par le site de 2012 à 2023 (archive.org), dans un autre rendu : version plus ancienne ou retouche, rien ne le dit."
  },
  "fichiers": {
   "copie-du-site/gfx/arma/doomed1.gif": {
@@ -371,6 +372,12 @@
    "blob": "28dc3fe73c59529a39eacf7cada75ec3d18346c7",
    "preuve": "site"
   },
+  "copie-du-site/gfx/design/bg_big.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/bg_big.jpg",
+   "blob": "ed1d8ad85afd1b4915af572d9f4da6a3f7b07430",
+   "preuve": "autre_rendu"
+  },
   "copie-du-site/gfx/design/bggradient2.gif": {
    "depot": "assets",
    "source": "_Others/Dumped by BBH/design/bggradient2.gif",
@@ -436,6 +443,18 @@
    "source": "_Others/Dumped by BBH/design/deco_footer.jpg",
    "blob": "0d27cd0baf3fda42ef51eea349744e84c8766f0f",
    "preuve": "site"
+  },
+  "copie-du-site/gfx/design/deco_header.png": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/deco_header.png",
+   "blob": "73c6dce5c1b328ab5cc7aed3840b269ef6a25517",
+   "preuve": "autre_rendu"
+  },
+  "copie-du-site/gfx/design/electrik.gif": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/electrik.gif",
+   "blob": "6addbb97c3a55c0bc03757d1809de0edd33f12b7",
+   "preuve": "autre_rendu"
   },
   "copie-du-site/gfx/design/ghostBannerBg.gif": {
    "depot": "assets",
@@ -520,6 +539,24 @@
    "source": "_Others/Dumped by BBH/design/offline_main_top.png",
    "blob": "769aa72ab8ad10b8fb35ea13f8cf92af01683070",
    "preuve": "site"
+  },
+  "copie-du-site/gfx/design/offline_season_s4a.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/offline_season_s4a.jpg",
+   "blob": "bf9f2e15473cf488cc1973b82d942b2fa80df4f8",
+   "preuve": "autre_rendu"
+  },
+  "copie-du-site/gfx/design/offline_season_s4b.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/offline_season_s4b.jpg",
+   "blob": "f5a0851e268674750d82f6293c6ef4cfde04ad9d",
+   "preuve": "autre_rendu"
+  },
+  "copie-du-site/gfx/design/offline_season_s4c.jpg": {
+   "depot": "assets",
+   "source": "_Others/Dumped by BBH/design/offline_season_s4c.jpg",
+   "blob": "9a2101295943579701e3f1ea2a44312bd0525b2f",
+   "preuve": "autre_rendu"
   },
   "copie-du-site/gfx/design/pixelBorder.gif": {
    "depot": "assets",
@@ -3366,27 +3403,6 @@
    "preuve": "empreinte",
    "url": "http://data.hordes.fr/gfx/design/bank_error_bg.gif"
   },
-  "data.hordes.fr/gfx/design/bg_big.jpg": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/bg_big.jpg",
-   "blob": "ed1d8ad85afd1b4915af572d9f4da6a3f7b07430",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/bg_big.jpg"
-  },
-  "data.hordes.fr/gfx/design/deco_header.png": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/deco_header.png",
-   "blob": "73c6dce5c1b328ab5cc7aed3840b269ef6a25517",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/deco_header.png"
-  },
-  "data.hordes.fr/gfx/design/electrik.gif": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/electrik.gif",
-   "blob": "6addbb97c3a55c0bc03757d1809de0edd33f12b7",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/electrik.gif"
-  },
   "data.hordes.fr/gfx/design/footer_hordes.jpg": {
    "depot": "assets",
    "source": "_Others/Dumped by BBH/design/footer_hordes.jpg",
@@ -3491,27 +3507,6 @@
    "blob": "a2e7a4dc00470aa82fa2ef5fe145b8f77114da3e",
    "preuve": "empreinte",
    "url": "http://data.hordes.fr/gfx/design/offline_season_art.jpg"
-  },
-  "data.hordes.fr/gfx/design/offline_season_s4a.jpg": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/offline_season_s4a.jpg",
-   "blob": "bf9f2e15473cf488cc1973b82d942b2fa80df4f8",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/offline_season_s4a.jpg"
-  },
-  "data.hordes.fr/gfx/design/offline_season_s4b.jpg": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/offline_season_s4b.jpg",
-   "blob": "f5a0851e268674750d82f6293c6ef4cfde04ad9d",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/offline_season_s4b.jpg"
-  },
-  "data.hordes.fr/gfx/design/offline_season_s4c.jpg": {
-   "depot": "assets",
-   "source": "_Others/Dumped by BBH/design/offline_season_s4c.jpg",
-   "blob": "9a2101295943579701e3f1ea2a44312bd0525b2f",
-   "preuve": "code",
-   "url": "http://data.hordes.fr/gfx/design/offline_season_s4c.jpg"
   },
   "data.hordes.fr/gfx/design/rankingSeasons.png": {
    "depot": "assets",

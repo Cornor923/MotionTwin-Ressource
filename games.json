@@ -324,7 +324,7 @@
       "summary": "Combats automatiques de brutes, sur Muxxu.",
       "notes": [
         "Pas de son dans l'archive.",
-        "Corps des brutes : seulement dans des .fla, non lisibles."
+        "Corps des brutes : ici seulement dans des .fla non lisibles ; les SWF du jeu les ont, voir « La Brute (site) »."
       ],
       "scan": [
         "www/img",
@@ -1960,12 +1960,12 @@
       "fetch": [],
       "local": "extra/hordes",
       "section": "complements",
-      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : images du site copiées par l'équipe d'Eternaltwin (dépôt GitLab), sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : images du site copiées par l'équipe d'Eternaltwin (dépôt GitLab) ou par archive.org, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
       "summary": "Images du site de Hordes (Die2Nite, Zombinoia, Die Verdammten) : icônes d'objets, ville et carte, bandeaux, affiches et fonds d'écran.",
       "notes": [
-        "Complète le dossier Hordes de l'archive Motion Twin, qui n'a que les clients Flash : copies du GitLab public d'Eternaltwin (myhordes/assets), à un commit épinglé ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Complète le dossier Hordes de l'archive Motion Twin, qui n'a que les clients Flash : copies du GitLab public d'Eternaltwin (myhordes/assets), à un commit épinglé, et captures d'archive.org ; chaque fiche donne la copie et ce qui l'authentifie.",
         "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
-        "L'adresse d'origine n'est donnée que si archive.org ou le code du jeu l'atteste ; les autres fichiers sont rangés sous copie-du-site/. Captures de joueurs, wiki, envois de joueurs, retouches du remake et images de tiers écartés. 54 images d'origine probable, sans preuve complète, sont gardées : leur fiche le dit."
+        "L'adresse d'origine n'est donnée que si archive.org ou le code du jeu l'atteste ; les autres fichiers sont rangés sous copie-du-site/. Captures de joueurs, wiki, envois de joueurs, retouches du remake et images de tiers écartés. 60 images d'origine probable, sans preuve complète, sont gardées : leur fiche le dit."
       ],
       "scan": [""],
       "collections": {
@@ -2116,6 +2116,140 @@
         "copie-du-site/tiananman": "Tianan Man",
         "copie-du-site/xianxiang": "Xian-Xiang"
       }
+    },
+    {
+      "id": "hammerfest_site",
+      "name": "Hammerfest (site)",
+      "year": 2006,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/hammerfest",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Hammerfest : images du site (en-têtes, menus, icônes, aide) qui manquent au dossier de l'archive.",
+      "notes": [
+        "Complète le dossier Hammerfest de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "cafejeux_site",
+      "name": "CaféJeux (site)",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/cafejeux",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "CaféJeux : SWF du site absents de l'archive (jeu Magmax, avatars, coffrets cadeaux, visionneuse).",
+      "notes": [
+        "Complète le dossier CaféJeux de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "labrute_site",
+      "name": "La Brute (site)",
+      "year": 2010,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/labrute",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "La Brute : corps et mini-corps des brutes (SWF du jeu), absents de l'archive.",
+      "notes": [
+        "Complète le dossier La Brute de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "dinoparc_site",
+      "name": "Dinoparc (site)",
+      "year": 2005,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/dinoparc",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Dinoparc : bannière, marchand, prophète et icône du site, absents de l'archive.",
+      "notes": [
+        "Complète le dossier Dinoparc de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "miniville_site",
+      "name": "Miniville (site)",
+      "year": 2007,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/miniville",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Miniville : images de l'interface du site, panneau de ville et classement.",
+      "notes": [
+        "Complète le dossier Miniville de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "mush_site",
+      "name": "Mush (site)",
+      "year": 2012,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/mush",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Mush : bande-annonce du jeu et client isométrique (planche des personnages).",
+      "notes": [
+        "Complète le dossier Mush de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "exclude": [
+        "mush.twinoid.com/swf/trailer.swf#bitmap739",
+        "mush.twinoid.com/swf/trailer.swf#shape740",
+        "mush.twinoid.com/swf/trailer.swf#bitmap742",
+        "mush.twinoid.com/swf/trailer.swf#shape743",
+        "mush.twinoid.com/swf/trailer.swf#bitmap745",
+        "mush.twinoid.com/swf/trailer.swf#shape746"
+      ],
+      "scan": [""],
+      "collections": {}
+    },
+    {
+      "id": "socrate_site",
+      "name": "Socrate (site)",
+      "year": 2005,
+      "folder": "",
+      "fetch": [],
+      "local": "extra/socrate",
+      "section": "complements",
+      "license": {"name": "Licence Motion Twin", "note": "© Motion Twin, hors archive : copie du GitLab d'Eternaltwin, sous licence Motion Twin, pas sous CC BY-NC-SA 4.0"},
+      "summary": "Socrate : le SWF de l'oracle en ligne, absent de l'archive.",
+      "notes": [
+        "Complète le dossier Socrate de l'archive Motion Twin : fichiers publiés par le jeu et absents de l'archive, repris des copies que l'équipe d'Eternaltwin a mises sur son GitLab (commit épinglé) ; chaque fiche donne la copie et ce qui l'authentifie.",
+        "Sous licence Motion Twin (© Motion Twin), pas sous la licence CC BY-NC-SA 4.0 de l'archive.",
+        "Fichiers d'origine seulement, jamais modifiés : exports, redessins des remakes, envois des membres et éléments tiers écartés ; une image déjà dans l'archive est seulement notée sur sa fiche (« Aussi dans l'archive »)."
+      ],
+      "scan": [""],
+      "collections": {}
     },
     {
       "id": "majority",
